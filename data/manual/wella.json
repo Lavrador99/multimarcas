@@ -1,0 +1,2458 @@
+[
+  {
+    "line": "Koleston Perfect",
+    "category": "coloracao",
+    "name": "Koleston Perfect ME+ Tonos Base",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1340,
+        "unitsPerBox": 72,
+        "image": "koleston-perfect-me-plus-tonos-base.webp"
+      }
+    ]
+  },
+  {
+    "line": "Koleston Perfect",
+    "category": "coloracao",
+    "name": "Koleston Perfect ME+ Tonos Fashion",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1340,
+        "unitsPerBox": 72,
+        "image": "koleston-perfect-me-plus-tonos-fashion.webp"
+      }
+    ]
+  },
+  {
+    "line": "Illumina Color",
+    "category": "coloracao",
+    "name": "Illumina Color",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1540,
+        "unitsPerBox": 72,
+        "image": "illumina-color.webp"
+      }
+    ]
+  },
+  {
+    "line": "Illumina Color",
+    "category": "coloracao",
+    "name": "Opal Essence",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1540,
+        "unitsPerBox": 72
+      }
+    ]
+  },
+  {
+    "line": "Color Xpress",
+    "category": "coloracao",
+    "name": "Color Xpress",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1340,
+        "unitsPerBox": 72,
+        "image": "color-xpress.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pure Perfection",
+    "category": "coloracao",
+    "name": "Pure Perfection",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1540,
+        "unitsPerBox": 72,
+        "image": "pure-perfection.webp"
+      }
+    ]
+  },
+  {
+    "line": "Shinefinity",
+    "category": "coloracao",
+    "name": "Shinefinity",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1340,
+        "unitsPerBox": 45,
+        "image": "shinefinity.webp"
+      }
+    ]
+  },
+  {
+    "line": "Shinefinity",
+    "category": "coloracao",
+    "name": "Shinefinity 00/00",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 6250,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Shinefinity",
+    "category": "descoloracao-oxidantes",
+    "name": "Shinefinity Activador",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 1200,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "60 ml",
+        "priceCents": 150,
+        "unitsPerBox": 24
+      }
+    ]
+  },
+  {
+    "line": "Color Fresh",
+    "category": "coloracao",
+    "name": "Color Fresh Create",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1480,
+        "unitsPerBox": 72,
+        "image": "color-fresh-create.webp"
+      }
+    ]
+  },
+  {
+    "line": "Color Touch",
+    "category": "coloracao",
+    "name": "Color Touch Tonos Base",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1340,
+        "unitsPerBox": 72,
+        "image": "color-touch-tonos-base.webp"
+      }
+    ]
+  },
+  {
+    "line": "Color Touch",
+    "category": "coloracao",
+    "name": "Color Touch Tonos Fashion",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1340,
+        "unitsPerBox": 72,
+        "image": "color-touch-tonos-fashion.webp"
+      }
+    ]
+  },
+  {
+    "line": "Color Touch",
+    "category": "coloracao",
+    "name": "Color Touch Plus",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1340,
+        "unitsPerBox": 72
+      }
+    ]
+  },
+  {
+    "line": "Supernatural Color",
+    "category": "coloracao",
+    "name": "Supernatural Color",
+    "variants": [
+      {
+        "label": "120 g",
+        "priceCents": 6160,
+        "unitsPerBox": 6,
+        "image": "supernatural-color.webp"
+      }
+    ]
+  },
+  {
+    "line": "Blondor",
+    "category": "coloracao",
+    "name": "BlondorPlex Cream Toners",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1410,
+        "unitsPerBox": 72,
+        "image": "blondorplex-cream-toners.webp"
+      }
+    ]
+  },
+  {
+    "line": "Blondor",
+    "category": "coloracao",
+    "name": "BlondorPlex Cream Booster",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1410,
+        "unitsPerBox": 72
+      }
+    ]
+  },
+  {
+    "line": "Blondor",
+    "category": "descoloracao-oxidantes",
+    "name": "Blondor Multiblonde",
+    "variants": [
+      {
+        "label": "800 g",
+        "priceCents": 7600,
+        "unitsPerBox": 60
+      },
+      {
+        "label": "400 g",
+        "priceCents": 4530,
+        "unitsPerBox": 100
+      }
+    ]
+  },
+  {
+    "line": "Blondor",
+    "category": "descoloracao-oxidantes",
+    "name": "BlondorPlex 9",
+    "variants": [
+      {
+        "label": "800 g",
+        "priceCents": 8740,
+        "unitsPerBox": 6,
+        "image": "blondorplex-9.webp"
+      },
+      {
+        "label": "400 g",
+        "priceCents": 5210,
+        "unitsPerBox": 10,
+        "image": "blondorplex-9.webp"
+      },
+      {
+        "label": "30 g",
+        "priceCents": 590,
+        "unitsPerBox": 72,
+        "image": "blondorplex-9.webp"
+      }
+    ]
+  },
+  {
+    "line": "Blondor",
+    "category": "descoloracao-oxidantes",
+    "name": "BlondorPlex Nº 2",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 19290,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Blondor",
+    "category": "descoloracao-oxidantes",
+    "name": "Blondor Freelights Powder",
+    "variants": [
+      {
+        "label": "400 g",
+        "priceCents": 4420,
+        "unitsPerBox": 10
+      }
+    ]
+  },
+  {
+    "line": "Blondor",
+    "category": "descoloracao-oxidantes",
+    "name": "Magma by Blondor",
+    "variants": [
+      {
+        "label": "120 g",
+        "priceCents": 4890,
+        "unitsPerBox": 24
+      }
+    ]
+  },
+  {
+    "line": "Blondor",
+    "category": "descoloracao-oxidantes",
+    "name": "Blondor Extra Cool Blonde",
+    "variants": [
+      {
+        "label": "150 g",
+        "priceCents": 3320,
+        "unitsPerBox": 24,
+        "image": "blondor-extra-cool-blonde.webp"
+      }
+    ]
+  },
+  {
+    "line": "Blondor",
+    "category": "descoloracao-oxidantes",
+    "name": "Blondor Soft Blonde Cream",
+    "variants": [
+      {
+        "label": "200 g",
+        "priceCents": 2560,
+        "unitsPerBox": 36
+      }
+    ]
+  },
+  {
+    "line": "Blondor",
+    "category": "tratamento-cuidado",
+    "name": "Blondor Seal&Care",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 4110,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Blondor",
+    "category": "tratamento-cuidado",
+    "name": "Magma by Blondor Color Conditioner",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 4890,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Wellaplex",
+    "category": "descoloracao-oxidantes",
+    "name": "Wellaplex Big Passo 1+2",
+    "variants": [
+      {
+        "label": "3x500 ml",
+        "priceCents": 39700,
+        "unitsPerBox": 4
+      }
+    ]
+  },
+  {
+    "line": "Wellaplex",
+    "category": "descoloracao-oxidantes",
+    "name": "Wellaplex Passo 1",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 19500,
+        "unitsPerBox": 6,
+        "image": "wellaplex-passo-1.webp"
+      }
+    ]
+  },
+  {
+    "line": "Wellaplex",
+    "category": "tratamento-cuidado",
+    "name": "Wellaplex Passo 2",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 10100,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Wellaplex",
+    "category": "tratamento-cuidado",
+    "name": "Wellaplex Passo 3",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 2200,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Welloxon",
+    "category": "descoloracao-oxidantes",
+    "name": "Welloxon Perfect",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 1260,
+        "unitsPerBox": 6,
+        "image": "welloxon-perfect.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 820,
+        "unitsPerBox": 6,
+        "image": "welloxon-perfect.webp"
+      },
+      {
+        "label": "60 ml",
+        "priceCents": 170,
+        "unitsPerBox": 50,
+        "image": "welloxon-perfect.webp"
+      }
+    ]
+  },
+  {
+    "line": "Blondor",
+    "category": "descoloracao-oxidantes",
+    "name": "Freelights Emulsion",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 1300,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Color Touch",
+    "category": "descoloracao-oxidantes",
+    "name": "Color Touch Emulsion",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 1200,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "60 ml",
+        "priceCents": 170,
+        "unitsPerBox": 50
+      }
+    ]
+  },
+  {
+    "category": "descoloracao-oxidantes",
+    "name": "Crystal Powder",
+    "description": "Redutor de cor.",
+    "variants": [
+      {
+        "label": "5x9 g",
+        "priceCents": 3810,
+        "unitsPerBox": 24
+      }
+    ]
+  },
+  {
+    "category": "descoloracao-oxidantes",
+    "name": "Activator Liquid",
+    "description": "Ativador do redutor de cor.",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 1210,
+        "unitsPerBox": 6,
+        "image": "activator-liquid.webp"
+      }
+    ]
+  },
+  {
+    "line": "Curl Perform",
+    "category": "styling",
+    "name": "Curl Perform N",
+    "variants": [
+      {
+        "label": "75 ml",
+        "priceCents": 1200,
+        "unitsPerBox": 20,
+        "image": "curl-perform-n.webp"
+      }
+    ]
+  },
+  {
+    "line": "Curl Perform",
+    "category": "styling",
+    "name": "Curl Perform C",
+    "variants": [
+      {
+        "label": "75 ml",
+        "priceCents": 1200,
+        "unitsPerBox": 20
+      }
+    ]
+  },
+  {
+    "line": "Curl Perform",
+    "category": "styling",
+    "name": "Curl Perform Neutralizer",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 4070,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Straight Perform",
+    "category": "styling",
+    "name": "Straight Perform N",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 2820,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Straight Perform",
+    "category": "styling",
+    "name": "Straight Perform C",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 2820,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Straight Perform",
+    "category": "styling",
+    "name": "Straight Perform S",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 2820,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Straight Perform",
+    "category": "styling",
+    "name": "Straight Perform Neutralizer",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 4070,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Smooth Filler",
+    "category": "tratamento-cuidado",
+    "name": "Smooth Filler",
+    "description": "Tratamento demi permanente anti-frizz, até 90 dias.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 6600,
+        "unitsPerBox": 6,
+        "image": "smooth-filler.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 15600,
+        "unitsPerBox": 6,
+        "image": "smooth-filler.webp"
+      }
+    ]
+  },
+  {
+    "line": "Smooth Filler",
+    "category": "aparelhos-acessorios",
+    "name": "Alisador Smooth Filler",
+    "variants": [
+      {
+        "priceCents": 9900,
+        "unitsPerBox": 1
+      }
+    ]
+  },
+  {
+    "line": "Ultimate Color",
+    "category": "tratamento-cuidado",
+    "name": "Ultimate Color Shampoo",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 2150,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "1.000 ml",
+        "priceCents": 5080,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Ultimate Color",
+    "category": "tratamento-cuidado",
+    "name": "Ultimate Color Conditioner",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 2460,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "1.000 ml",
+        "priceCents": 5270,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Ultimate Color",
+    "category": "tratamento-cuidado",
+    "name": "Ultimate Color Miracle Leave-in Mask",
+    "variants": [
+      {
+        "label": "30 ml",
+        "priceCents": 2100,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "95 ml",
+        "priceCents": 4200,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Ultimate Color",
+    "category": "styling",
+    "name": "Ultimate Color Shine Spray",
+    "variants": [
+      {
+        "label": "95 ml",
+        "priceCents": 2390,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Ultimate Color",
+    "category": "tratamento-cuidado",
+    "name": "Ultimate Color Color Sealer",
+    "description": "Uso exclusivo em salões.",
+    "variants": [
+      {
+        "label": "185 ml",
+        "priceCents": 8840,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Ultimate Color",
+    "category": "tratamento-cuidado",
+    "name": "Ultimate Color Blonde Shampoo",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 2150,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "1.000 ml",
+        "priceCents": 5080,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Ultimate Color",
+    "category": "tratamento-cuidado",
+    "name": "Ultimate Color Blonde Conditioner",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 2460,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Ultimate Smooth",
+    "category": "tratamento-cuidado",
+    "name": "Ultimate Smooth Shampoo",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 2150,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "1.000 ml",
+        "priceCents": 5080,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Ultimate Smooth",
+    "category": "tratamento-cuidado",
+    "name": "Ultimate Smooth Conditioner",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 2460,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "1.000 ml",
+        "priceCents": 5270,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Ultimate Smooth",
+    "category": "tratamento-cuidado",
+    "name": "Ultimate Smooth Mask",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 3070,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 4950,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Ultimate Smooth",
+    "category": "tratamento-cuidado",
+    "name": "Ultimate Smooth Miracle Oil Serum",
+    "variants": [
+      {
+        "label": "30 ml",
+        "priceCents": 2100,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "100 ml",
+        "priceCents": 4200,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Ultimate Smooth",
+    "category": "tratamento-cuidado",
+    "name": "Ultimate Smooth 24/7 Silky Milk",
+    "variants": [
+      {
+        "label": "30 ml",
+        "priceCents": 2100,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "100 ml",
+        "priceCents": 4200,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Ultimate Smooth",
+    "category": "tratamento-cuidado",
+    "name": "Ultimate Smooth Glass Liquid Layer",
+    "description": "Uso exclusivo em salões.",
+    "variants": [
+      {
+        "label": "185 ml",
+        "priceCents": 8840,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Ultimate Repair",
+    "category": "tratamento-cuidado",
+    "name": "Ultimate Repair Shampoo",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 2150,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "1.000 ml",
+        "priceCents": 5080,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Ultimate Repair",
+    "category": "tratamento-cuidado",
+    "name": "Ultimate Repair Conditioner",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 2460,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 3850,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Ultimate Repair",
+    "category": "tratamento-cuidado",
+    "name": "Ultimate Repair Mask",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 3070,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 4950,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Ultimate Repair",
+    "category": "tratamento-cuidado",
+    "name": "Ultimate Repair Miracle Hair Rescue",
+    "variants": [
+      {
+        "label": "30 ml",
+        "priceCents": 2630,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "95 ml",
+        "priceCents": 5670,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "185 ml",
+        "priceCents": 8840,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Ultimate Repair",
+    "category": "tratamento-cuidado",
+    "name": "Ultimate Repair Night Serum",
+    "variants": [
+      {
+        "label": "30 ml",
+        "priceCents": 1850,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "95 ml",
+        "priceCents": 4370,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Ultimate Repair",
+    "category": "tratamento-cuidado",
+    "name": "Ultimate Repair Protective Leave-in",
+    "description": "O formato de 185 ml é de uso exclusivo em salões.",
+    "variants": [
+      {
+        "label": "95 ml",
+        "priceCents": 2390,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "185 ml",
+        "priceCents": 3540,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Ultimate Repair",
+    "category": "tratamento-cuidado",
+    "name": "Ultimate Repair Recovery Liquid Layer",
+    "description": "Uso exclusivo em salões.",
+    "variants": [
+      {
+        "label": "185 ml",
+        "priceCents": 8840,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Fusion",
+    "category": "tratamento-cuidado",
+    "name": "Fusion Shampoo",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 3710,
+        "unitsPerBox": 6,
+        "image": "fusion-shampoo.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2630,
+        "unitsPerBox": 6,
+        "image": "fusion-shampoo.webp"
+      },
+      {
+        "label": "250 ml",
+        "priceCents": 1580,
+        "unitsPerBox": 6,
+        "image": "fusion-shampoo.webp"
+      },
+      {
+        "label": "100 ml",
+        "priceCents": 970,
+        "unitsPerBox": 12,
+        "image": "fusion-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Fusion",
+    "category": "tratamento-cuidado",
+    "name": "Fusion Conditioner",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 5170,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "200 ml",
+        "priceCents": 2190,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Fusion",
+    "category": "tratamento-cuidado",
+    "name": "Fusion Mask",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 4040,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "150 ml",
+        "priceCents": 2350,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "75 ml",
+        "priceCents": 1360,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Fusion",
+    "category": "tratamento-cuidado",
+    "name": "Fusion Amino Refiller",
+    "variants": [
+      {
+        "label": "70 ml",
+        "priceCents": 3770,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Fusion",
+    "category": "tratamento-cuidado",
+    "name": "Fusion Emulsion",
+    "variants": [
+      {
+        "label": "50 ml",
+        "priceCents": 1490,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Oil Reflections",
+    "category": "tratamento-cuidado",
+    "name": "Oil Reflections Shampoo",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 3710,
+        "unitsPerBox": 6,
+        "image": "oil-reflections-shampoo.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2630,
+        "unitsPerBox": 6,
+        "image": "oil-reflections-shampoo.webp"
+      },
+      {
+        "label": "250 ml",
+        "priceCents": 1580,
+        "unitsPerBox": 6,
+        "image": "oil-reflections-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Oil Reflections",
+    "category": "tratamento-cuidado",
+    "name": "Oil Reflections Conditioner",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 2190,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Oil Reflections",
+    "category": "tratamento-cuidado",
+    "name": "Oil Reflections Mask",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 4040,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "150 ml",
+        "priceCents": 2350,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Oil Reflections",
+    "category": "tratamento-cuidado",
+    "name": "Oil Reflections",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 2430,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "30 ml",
+        "priceCents": 990,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Oil Reflections",
+    "category": "tratamento-cuidado",
+    "name": "Oil Reflections Light",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 2430,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "30 ml",
+        "priceCents": 990,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Oil Reflections",
+    "category": "tratamento-cuidado",
+    "name": "Oil Reflections Emulsion",
+    "variants": [
+      {
+        "label": "50 ml",
+        "priceCents": 1490,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Color Motion+",
+    "category": "tratamento-cuidado",
+    "name": "Color Motion+ Shampoo",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 3710,
+        "unitsPerBox": 6,
+        "image": "color-motion-plus-shampoo.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2630,
+        "unitsPerBox": 6,
+        "image": "color-motion-plus-shampoo.webp"
+      },
+      {
+        "label": "250 ml",
+        "priceCents": 1580,
+        "unitsPerBox": 6,
+        "image": "color-motion-plus-shampoo.webp"
+      },
+      {
+        "label": "100 ml",
+        "priceCents": 970,
+        "unitsPerBox": 12,
+        "image": "color-motion-plus-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Color Motion+",
+    "category": "tratamento-cuidado",
+    "name": "Color Motion+ Conditioner",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 2190,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Color Motion+",
+    "category": "tratamento-cuidado",
+    "name": "Color Motion+ Mask",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 4040,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "150 ml",
+        "priceCents": 2350,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "75 ml",
+        "priceCents": 1360,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Color Motion+",
+    "category": "tratamento-cuidado",
+    "name": "Color Motion+ Emulsion",
+    "variants": [
+      {
+        "label": "50 ml",
+        "priceCents": 1490,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Elements",
+    "category": "tratamento-cuidado",
+    "name": "Elements Shampoo Renew / Calming",
+    "description": "Disponível nas versões Renew e Calming: indique a pretendida no carrinho.",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 3710,
+        "unitsPerBox": 6,
+        "image": "elements-shampoo-renew-calming.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2630,
+        "unitsPerBox": 6,
+        "image": "elements-shampoo-renew-calming.webp"
+      },
+      {
+        "label": "250 ml",
+        "priceCents": 1580,
+        "unitsPerBox": 6,
+        "image": "elements-shampoo-renew-calming.webp"
+      },
+      {
+        "label": "100 ml",
+        "priceCents": 970,
+        "unitsPerBox": 12,
+        "image": "elements-shampoo-renew-calming.webp"
+      }
+    ]
+  },
+  {
+    "line": "Elements",
+    "category": "tratamento-cuidado",
+    "name": "Elements Conditioner",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 5170,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "200 ml",
+        "priceCents": 2190,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Elements",
+    "category": "tratamento-cuidado",
+    "name": "Elements Leave-in",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 2620,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Elements",
+    "category": "tratamento-cuidado",
+    "name": "Elements Mask Renew",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 4040,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "150 ml",
+        "priceCents": 2350,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "75 ml",
+        "priceCents": 1360,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Elements",
+    "category": "tratamento-cuidado",
+    "name": "Elements Shampoo Renew Pouch",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 3340,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Elements",
+    "category": "tratamento-cuidado",
+    "name": "Elements Conditioner Renew Pouch",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 4810,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Elements",
+    "category": "tratamento-cuidado",
+    "name": "Elements Mask Renew Pouch",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 3860,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Elements",
+    "category": "tratamento-cuidado",
+    "name": "Elements Shampoo Calm Pouch",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 3340,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Nutricurls",
+    "category": "tratamento-cuidado",
+    "name": "Nutricurls Shampoo Waves",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 3710,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "250 ml",
+        "priceCents": 1580,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Nutricurls",
+    "category": "tratamento-cuidado",
+    "name": "Nutricurls Shampoo Curls",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 3710,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "250 ml",
+        "priceCents": 1580,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Nutricurls",
+    "category": "tratamento-cuidado",
+    "name": "Nutricurls Conditioner",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 5170,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "200 ml",
+        "priceCents": 2190,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Nutricurls",
+    "category": "tratamento-cuidado",
+    "name": "Nutricurls Cleansing Conditioner",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 2180,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Nutricurls",
+    "category": "tratamento-cuidado",
+    "name": "Nutricurls Mask",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 4040,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "150 ml",
+        "priceCents": 2350,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Nutricurls",
+    "category": "tratamento-cuidado",
+    "name": "Nutricurls Curlixir Balm",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 2620,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Nutricurls",
+    "category": "tratamento-cuidado",
+    "name": "Nutricurls Milky Waves",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 2620,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Brilliance Shampoo Coarse",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 3070,
+        "unitsPerBox": 6,
+        "image": "invigo-brilliance-shampoo-coarse.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2050,
+        "unitsPerBox": 6,
+        "image": "invigo-brilliance-shampoo-coarse.webp"
+      },
+      {
+        "label": "300 ml",
+        "priceCents": 1470,
+        "unitsPerBox": 6,
+        "image": "invigo-brilliance-shampoo-coarse.webp"
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Brilliance Shampoo Fine",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 3070,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2050,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "300 ml",
+        "priceCents": 1470,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "100 ml",
+        "priceCents": 820,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Brilliance Conditioner Coarse",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 4550,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "200 ml",
+        "priceCents": 1820,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Brilliance Conditioner Fine",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 4550,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "200 ml",
+        "priceCents": 1820,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Brilliance Mask Coarse",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 3570,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "150 ml",
+        "priceCents": 1930,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Brilliance Mask Fine",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 3570,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "150 ml",
+        "priceCents": 1930,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "75 ml",
+        "priceCents": 940,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Brilliance Balm",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 2210,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Nutri-Enrich Shampoo",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 3070,
+        "unitsPerBox": 6,
+        "image": "invigo-nutri-enrich-shampoo.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2050,
+        "unitsPerBox": 6,
+        "image": "invigo-nutri-enrich-shampoo.webp"
+      },
+      {
+        "label": "300 ml",
+        "priceCents": 1470,
+        "unitsPerBox": 6,
+        "image": "invigo-nutri-enrich-shampoo.webp"
+      },
+      {
+        "label": "100 ml",
+        "priceCents": 820,
+        "unitsPerBox": 12,
+        "image": "invigo-nutri-enrich-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Nutri-Enrich Conditioner",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 4550,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "200 ml",
+        "priceCents": 1820,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Nutri-Enrich Mask",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 3570,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "150 ml",
+        "priceCents": 1930,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "75 ml",
+        "priceCents": 940,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Nutri-Enrich Wonder Balm",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 2210,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Nutri-Enrich Self Warm Mask",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 1990,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Nutri-Enrich Cream",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 2210,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Balance Calm Shampoo",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 3070,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "300 ml",
+        "priceCents": 1470,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Balance Pure Shampoo",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 3070,
+        "unitsPerBox": 6,
+        "image": "invigo-balance-pure-shampoo.webp"
+      },
+      {
+        "label": "300 ml",
+        "priceCents": 1470,
+        "unitsPerBox": 6,
+        "image": "invigo-balance-pure-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Balance Clean Shampoo",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1470,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Balance Calm Mask",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 1930,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Balance Hair Loss Treatment",
+    "variants": [
+      {
+        "label": "8x6 ml",
+        "priceCents": 3710,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Blonde Recharge Cool Blonde Shampoo",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 3070,
+        "unitsPerBox": 6,
+        "image": "invigo-blonde-recharge-cool-blonde-shampoo.webp"
+      },
+      {
+        "label": "300 ml",
+        "priceCents": 1470,
+        "unitsPerBox": 6,
+        "image": "invigo-blonde-recharge-cool-blonde-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Blonde Recharge Cool Blonde Conditioner",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1820,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Sun Hair and Body Shampoo",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1470,
+        "unitsPerBox": 6,
+        "image": "invigo-sun-hair-and-body-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Sun Express Conditioner",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1820,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Sun Protection Spray",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 1960,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Volume Boost Shampoo",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 3070,
+        "unitsPerBox": 6,
+        "image": "invigo-volume-boost-shampoo.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2050,
+        "unitsPerBox": 6,
+        "image": "invigo-volume-boost-shampoo.webp"
+      },
+      {
+        "label": "300 ml",
+        "priceCents": 1470,
+        "unitsPerBox": 6,
+        "image": "invigo-volume-boost-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Volume Boost Clear Treat",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 3930,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "145 ml",
+        "priceCents": 2190,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "styling",
+    "name": "Invigo Volume Boost Volume Spray",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 2150,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Service Pre Color Treatment",
+    "variants": [
+      {
+        "label": "18 ml",
+        "priceCents": 560,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "185 ml",
+        "priceCents": 4390,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Service Express Post Color Treatment",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 2880,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "tratamento-cuidado",
+    "name": "Invigo Service Color Post Treatment",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 4240,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "250 ml",
+        "priceCents": 1340,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Invigo",
+    "category": "coloracao",
+    "name": "Invigo Service Skin Protection Cream",
+    "description": "Creme de proteção da pele para serviços de coloração.",
+    "variants": [
+      {
+        "label": "75 ml",
+        "priceCents": 1510,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "EIMI",
+    "category": "styling",
+    "name": "Dry Me",
+    "variants": [
+      {
+        "label": "180 ml",
+        "priceCents": 1710,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "65 ml",
+        "priceCents": 810,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "EIMI",
+    "category": "styling",
+    "name": "Natural Volume",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 2900,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "300 ml",
+        "priceCents": 1880,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "EIMI",
+    "category": "styling",
+    "name": "Body Crafter",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 1640,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "EIMI",
+    "category": "styling",
+    "name": "Perfect Setting",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 1640,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "EIMI",
+    "category": "styling",
+    "name": "Sugar Lift",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 1800,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "EIMI",
+    "category": "styling",
+    "name": "Extra Volume",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 2900,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "300 ml",
+        "priceCents": 1880,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "EIMI",
+    "category": "styling",
+    "name": "Shape Control",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 2900,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "300 ml",
+        "priceCents": 1880,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "EIMI",
+    "category": "styling",
+    "name": "Ocean Spritz",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 1640,
+        "unitsPerBox": 6,
+        "image": "ocean-spritz.webp"
+      }
+    ]
+  },
+  {
+    "line": "EIMI",
+    "category": "styling",
+    "name": "Bold Move",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 1800,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "EIMI",
+    "category": "styling",
+    "name": "Shape Shift",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 1800,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "EIMI",
+    "category": "styling",
+    "name": "Pearl Styler",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 1680,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "30 ml",
+        "priceCents": 580,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "EIMI",
+    "category": "styling",
+    "name": "Sculpt Force",
+    "variants": [
+      {
+        "label": "125 ml",
+        "priceCents": 1770,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "28 ml",
+        "priceCents": 540,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "EIMI",
+    "category": "styling",
+    "name": "Shape Me",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 1670,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "EIMI",
+    "category": "styling",
+    "name": "Flowing Form",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 1640,
+        "unitsPerBox": 6,
+        "image": "flowing-form.webp"
+      }
+    ]
+  },
+  {
+    "line": "EIMI",
+    "category": "styling",
+    "name": "Thermal Image",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 1740,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "EIMI",
+    "category": "styling",
+    "name": "Glam Mist",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1760,
+        "unitsPerBox": 6,
+        "image": "glam-mist.webp"
+      }
+    ]
+  },
+  {
+    "line": "EIMI",
+    "category": "styling",
+    "name": "Flexible Finish",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1760,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "EIMI",
+    "category": "styling",
+    "name": "Dynamic Fix",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 2450,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "300 ml",
+        "priceCents": 1640,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "EIMI",
+    "category": "styling",
+    "name": "Mistify Me Light",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 2450,
+        "unitsPerBox": 6,
+        "image": "mistify-me-light.webp"
+      },
+      {
+        "label": "300 ml",
+        "priceCents": 1640,
+        "unitsPerBox": 6,
+        "image": "mistify-me-light.webp"
+      },
+      {
+        "label": "75 ml",
+        "priceCents": 550,
+        "unitsPerBox": 12,
+        "image": "mistify-me-light.webp"
+      }
+    ]
+  },
+  {
+    "line": "EIMI",
+    "category": "styling",
+    "name": "Mistify Me Strong",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 2450,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "300 ml",
+        "priceCents": 1640,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "EIMI",
+    "category": "styling",
+    "name": "Super Set",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 2450,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "300 ml",
+        "priceCents": 1640,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "EIMI",
+    "category": "styling",
+    "name": "Nutricurls Soft Twirl",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1560,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "EIMI",
+    "category": "styling",
+    "name": "Nutricurls Boost Bounce",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 2040,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "category": "styling",
+    "name": "Laca Profissional Performance",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 1920,
+        "unitsPerBox": 6,
+        "image": "laca-profissional-performance.webp"
+      }
+    ]
+  },
+  {
+    "category": "aparelhos-acessorios",
+    "name": "Trincha Cor Pequena",
+    "variants": [
+      {
+        "priceCents": 110,
+        "unitsPerBox": 168
+      }
+    ]
+  },
+  {
+    "category": "aparelhos-acessorios",
+    "name": "Trincha Illuminage",
+    "variants": [
+      {
+        "priceCents": 280,
+        "unitsPerBox": 168
+      }
+    ]
+  },
+  {
+    "category": "aparelhos-acessorios",
+    "name": "Trincha Cor Grande",
+    "variants": [
+      {
+        "priceCents": 280,
+        "unitsPerBox": 168
+      }
+    ]
+  },
+  {
+    "category": "aparelhos-acessorios",
+    "name": "Trincha de Cor com Pente",
+    "variants": [
+      {
+        "priceCents": 170,
+        "unitsPerBox": 216
+      }
+    ]
+  },
+  {
+    "category": "aparelhos-acessorios",
+    "name": "Trincha Shinefinity",
+    "variants": [
+      {
+        "priceCents": 450,
+        "unitsPerBox": 96
+      }
+    ]
+  },
+  {
+    "category": "descartaveis-texteis",
+    "name": "Lâminas Transparentes para Coloração",
+    "variants": [
+      {
+        "priceCents": 370,
+        "unitsPerBox": 48
+      }
+    ]
+  },
+  {
+    "category": "descartaveis-texteis",
+    "name": "Lâminas de Prata em Papel Rígido",
+    "variants": [
+      {
+        "priceCents": 640,
+        "unitsPerBox": 24
+      }
+    ]
+  },
+  {
+    "category": "descartaveis-texteis",
+    "name": "Lâminas de Prata em Papel Rígido Large",
+    "variants": [
+      {
+        "priceCents": 1230,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "category": "descartaveis-texteis",
+    "name": "Foil Transparente XXL",
+    "variants": [
+      {
+        "priceCents": 2750,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "category": "descartaveis-texteis",
+    "name": "Avental Cor Wella",
+    "variants": [
+      {
+        "priceCents": 1710,
+        "unitsPerBox": 42
+      }
+    ]
+  },
+  {
+    "category": "descartaveis-texteis",
+    "name": "Toalha Wella",
+    "variants": [
+      {
+        "priceCents": 860,
+        "unitsPerBox": 50
+      }
+    ]
+  },
+  {
+    "category": "descartaveis-texteis",
+    "name": "Luvas",
+    "variants": [
+      {
+        "priceCents": 810,
+        "unitsPerBox": 100,
+        "image": "luvas.webp"
+      }
+    ]
+  },
+  {
+    "category": "aparelhos-acessorios",
+    "name": "Xpert",
+    "variants": [
+      {
+        "priceCents": 9100
+      }
+    ]
+  },
+  {
+    "category": "aparelhos-acessorios",
+    "name": "Sahira Color",
+    "variants": [
+      {
+        "priceCents": 6420
+      }
+    ]
+  },
+  {
+    "category": "aparelhos-acessorios",
+    "name": "Pro Curl Conical",
+    "variants": [
+      {
+        "priceCents": 3540
+      }
+    ]
+  },
+  {
+    "category": "aparelhos-acessorios",
+    "name": "Climazon",
+    "description": "Disponível em preto ou prateado: indique a cor pretendida no carrinho.",
+    "variants": [
+      {
+        "label": "Lote pé",
+        "priceCents": 182920,
+        "image": "climazon.webp"
+      },
+      {
+        "label": "Cabeça",
+        "priceCents": 165800,
+        "image": "climazon.webp"
+      },
+      {
+        "label": "Pé",
+        "priceCents": 17120,
+        "image": "climazon.webp"
+      },
+      {
+        "label": "Lote parede",
+        "priceCents": 207530,
+        "image": "climazon.webp"
+      },
+      {
+        "label": "Cabeça parede",
+        "priceCents": 165800,
+        "image": "climazon.webp"
+      },
+      {
+        "label": "Braço",
+        "priceCents": 35310,
+        "image": "climazon.webp"
+      },
+      {
+        "label": "Suporte parede",
+        "priceCents": 6420,
+        "image": "climazon.webp"
+      }
+    ]
+  }
+]

@@ -1,0 +1,6439 @@
+[
+  {
+    "line": "Gota Dourada Fortalecimento de Cabelos",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Fortalecimento",
+    "variants": [
+      {
+        "label": "430 ml",
+        "reference": "G0001",
+        "ean": "7897158701575",
+        "priceCents": 724,
+        "unitsPerBox": 12,
+        "image": "shampoo-fortalecimento.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento de Cabelos",
+    "category": "tratamento-cuidado",
+    "name": "Condicionador Fortalecimento",
+    "variants": [
+      {
+        "label": "430 ml",
+        "reference": "G0002",
+        "ean": "7897158701582",
+        "priceCents": 724,
+        "unitsPerBox": 12,
+        "image": "condicionador-fortalecimento.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento de Cabelos",
+    "category": "styling",
+    "name": "Creme para Pentear Fortalecimento",
+    "variants": [
+      {
+        "label": "320 ml",
+        "reference": "G0003",
+        "ean": "7897158703005",
+        "priceCents": 589,
+        "unitsPerBox": 12,
+        "image": "creme-para-pentear-fortalecimento.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento de Cabelos",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Fortalecimento",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "G0004",
+        "ean": "7897158702329",
+        "priceCents": 935,
+        "unitsPerBox": 12,
+        "image": "mascara-fortalecimento.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento de Cabelos",
+    "category": "tratamento-cuidado",
+    "name": "Tónico Fortalecimento c/ Alho",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "G0005",
+        "ean": "7897158702138",
+        "priceCents": 630,
+        "unitsPerBox": 24,
+        "image": "tonico-fortalecimento-c-alho.webp"
+      },
+      {
+        "label": "30 ml",
+        "reference": "G0006",
+        "ean": "7897158700011",
+        "priceCents": 305,
+        "unitsPerBox": 288,
+        "image": "tonico-fortalecimento-c-alho.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento de Cabelos",
+    "category": "tratamento-cuidado",
+    "name": "Kit 3 Tónicos Fortalecimento c/ Alho",
+    "variants": [
+      {
+        "label": "3 x 100 ml",
+        "reference": "G0212",
+        "ean": "7897158727193",
+        "priceCents": 1707,
+        "unitsPerBox": 12,
+        "image": "kit-3-tonicos-fortalecimento-c-alho.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento de Cabelos",
+    "category": "tratamento-cuidado",
+    "name": "Tónico Biotina",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "G0007",
+        "ean": "7897158700196",
+        "priceCents": 642,
+        "unitsPerBox": 24,
+        "image": "tonico-biotina.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento de Cabelos",
+    "category": "tratamento-cuidado",
+    "name": "Tónico Rícino",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "G0008",
+        "ean": "7897158700219",
+        "priceCents": 642,
+        "unitsPerBox": 24,
+        "image": "tonico-ricino.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento de Cabelos",
+    "category": "tratamento-cuidado",
+    "name": "Tónico Cabelo & Barba Biotina",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "G0009",
+        "ean": "7897158726509",
+        "priceCents": 642,
+        "unitsPerBox": 24,
+        "image": "tonico-cabelo-barba-biotina.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Recarga de Queratina",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Fortalecimento Recarga de Queratina",
+    "variants": [
+      {
+        "label": "430 ml",
+        "reference": "G0011",
+        "ean": "7897158709267",
+        "priceCents": 724,
+        "unitsPerBox": 12,
+        "image": "shampoo-fortalecimento-recarga-de-queratina.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Recarga de Queratina",
+    "category": "tratamento-cuidado",
+    "name": "Condicionador Fortalecimento Recarga de Queratina",
+    "variants": [
+      {
+        "label": "430 ml",
+        "reference": "G0012",
+        "ean": "7897158710058",
+        "priceCents": 724,
+        "unitsPerBox": 12,
+        "image": "condicionador-fortalecimento-recarga-de-queratina.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Recarga de Queratina",
+    "category": "styling",
+    "name": "Creme para Pentear Fortalecimento Recarga de Queratina",
+    "variants": [
+      {
+        "label": "320 ml",
+        "reference": "G0013",
+        "ean": "7897158710140",
+        "priceCents": 589,
+        "unitsPerBox": 12,
+        "image": "creme-para-pentear-fortalecimento-recarga-de-queratina.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Recarga de Queratina",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Fortalecimento Recarga de Queratina",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "G0014",
+        "ean": "7897158712151",
+        "priceCents": 935,
+        "unitsPerBox": 12,
+        "image": "mascara-fortalecimento-recarga-de-queratina.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Cabelos com Escova",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Fortalecimento Cabelos c/ Escova",
+    "variants": [
+      {
+        "label": "430 ml",
+        "reference": "G0021",
+        "ean": "7897158716562",
+        "priceCents": 724,
+        "unitsPerBox": 12,
+        "image": "shampoo-fortalecimento-cabelos-c-escova.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Cabelos com Escova",
+    "category": "tratamento-cuidado",
+    "name": "Condicionador Fortalecimento Cabelos c/ Escova",
+    "variants": [
+      {
+        "label": "430 ml",
+        "reference": "G0022",
+        "ean": "7897158716579",
+        "priceCents": 724,
+        "unitsPerBox": 12,
+        "image": "condicionador-fortalecimento-cabelos-c-escova.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Cabelos com Escova",
+    "category": "styling",
+    "name": "Creme para Pentear Fortalecimento Cabelos c/ Escova",
+    "variants": [
+      {
+        "label": "320 ml",
+        "reference": "G0023",
+        "ean": "7897158716586",
+        "priceCents": 589,
+        "unitsPerBox": 12,
+        "image": "creme-para-pentear-fortalecimento-cabelos-c-escova.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Cabelos com Escova",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Fortalecimento Cabelos c/ Escova",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "G0024",
+        "ean": "7897158716616",
+        "priceCents": 935,
+        "unitsPerBox": 12,
+        "image": "mascara-fortalecimento-cabelos-c-escova.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Anti-Queda Queratrix",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Fortalecimento Anti-Queda Queratrix",
+    "variants": [
+      {
+        "label": "430 ml",
+        "reference": "G0031",
+        "ean": "7897158717651",
+        "priceCents": 724,
+        "unitsPerBox": 12,
+        "image": "shampoo-fortalecimento-anti-queda-queratrix.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Anti-Queda Queratrix",
+    "category": "tratamento-cuidado",
+    "name": "Condicionador Fortalecimento Anti-Queda Queratrix",
+    "variants": [
+      {
+        "label": "430 ml",
+        "reference": "G0032",
+        "ean": "7897158717668",
+        "priceCents": 724,
+        "unitsPerBox": 12,
+        "image": "condicionador-fortalecimento-anti-queda-queratrix.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Anti-Queda Queratrix",
+    "category": "styling",
+    "name": "Creme para Pentear Fortalecimento Anti-Queda Queratrix",
+    "variants": [
+      {
+        "label": "320 ml",
+        "reference": "G0033",
+        "ean": "7897158717675",
+        "priceCents": 589,
+        "unitsPerBox": 12,
+        "image": "creme-para-pentear-fortalecimento-anti-queda-queratrix.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Anti-Queda Queratrix",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Fortalecimento Anti-Queda Queratrix",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "G0034",
+        "ean": "7897158717682",
+        "priceCents": 935,
+        "unitsPerBox": 12,
+        "image": "mascara-fortalecimento-anti-queda-queratrix.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Desamarelador",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Fortalecimento Desamarelador",
+    "variants": [
+      {
+        "label": "430 ml",
+        "reference": "G0041",
+        "ean": "7897158722013",
+        "priceCents": 724,
+        "unitsPerBox": 12,
+        "image": "shampoo-fortalecimento-desamarelador.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Desamarelador",
+    "category": "tratamento-cuidado",
+    "name": "Condicionador Fortalecimento Desamarelador",
+    "variants": [
+      {
+        "label": "430 ml",
+        "reference": "G0042",
+        "ean": "7897158722020",
+        "priceCents": 724,
+        "unitsPerBox": 12,
+        "image": "condicionador-fortalecimento-desamarelador.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Desamarelador",
+    "category": "styling",
+    "name": "Creme para Pentear Fortalecimento Desamarelador",
+    "variants": [
+      {
+        "label": "320 ml",
+        "reference": "G0043",
+        "ean": "7897158722037",
+        "priceCents": 589,
+        "unitsPerBox": 12,
+        "image": "creme-para-pentear-fortalecimento-desamarelador.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Desamarelador",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Fortalecimento Desamarelador",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "G0044",
+        "ean": "7897158722044",
+        "priceCents": 711,
+        "unitsPerBox": 12,
+        "image": "mascara-fortalecimento-desamarelador.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Extraordinário",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Fortalecimento Extraordinário",
+    "variants": [
+      {
+        "label": "430 ml",
+        "reference": "G0061",
+        "ean": "7897158722228",
+        "priceCents": 724,
+        "unitsPerBox": 12,
+        "image": "shampoo-fortalecimento-extraordinario.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Extraordinário",
+    "category": "tratamento-cuidado",
+    "name": "Condicionador Fortalecimento Extraordinário",
+    "variants": [
+      {
+        "label": "430 ml",
+        "reference": "G0062",
+        "ean": "7897158722235",
+        "priceCents": 724,
+        "unitsPerBox": 12,
+        "image": "condicionador-fortalecimento-extraordinario.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Extraordinário",
+    "category": "styling",
+    "name": "Creme para Pentear Fortalecimento Extraordinário",
+    "variants": [
+      {
+        "label": "320 ml",
+        "reference": "G0063",
+        "ean": "7897158722242",
+        "priceCents": 589,
+        "unitsPerBox": 12,
+        "image": "creme-para-pentear-fortalecimento-extraordinario.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Extraordinário",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Fortalecimento Extraordinário",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "G0064",
+        "ean": "7897158722259",
+        "priceCents": 711,
+        "unitsPerBox": 12,
+        "image": "mascara-fortalecimento-extraordinario.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Extraordinário",
+    "category": "tratamento-cuidado",
+    "name": "Tónico Fortalecimento Extraordinário c/ Alho",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "G0065",
+        "ean": "7897158722266",
+        "priceCents": 642,
+        "unitsPerBox": 24,
+        "image": "tonico-fortalecimento-extraordinario-c-alho.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Biotina",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Fortalecimento Biotina",
+    "variants": [
+      {
+        "label": "430 ml",
+        "reference": "G0231",
+        "ean": "7897158727520",
+        "priceCents": 724,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Biotina",
+    "category": "tratamento-cuidado",
+    "name": "Condicionador Fortalecimento Biotina",
+    "variants": [
+      {
+        "label": "430 ml",
+        "reference": "G0232",
+        "ean": "7897158727537",
+        "priceCents": 724,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Biotina",
+    "category": "styling",
+    "name": "Creme para Pentear Fortalecimento Biotina",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "G0233",
+        "ean": "7897158727544",
+        "priceCents": 589,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Biotina",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Fortalecimento Biotina",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "G0234",
+        "ean": "7897158727551",
+        "priceCents": 711,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Matizadores 3D",
+    "category": "coloracao",
+    "name": "Matizador 3D",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 935,
+        "unitsPerBox": 12,
+        "image": "matizador-3d.webp"
+      },
+      {
+        "label": "120 ml",
+        "priceCents": 565,
+        "unitsPerBox": 12,
+        "image": "matizador-3d.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Cacheados",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Fortalecimento Cacheados",
+    "variants": [
+      {
+        "label": "430 ml",
+        "reference": "G0121",
+        "ean": "7897158719129",
+        "priceCents": 724,
+        "unitsPerBox": 12,
+        "image": "shampoo-fortalecimento-cacheados.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Cacheados",
+    "category": "tratamento-cuidado",
+    "name": "Condicionador Fortalecimento Cacheados",
+    "variants": [
+      {
+        "label": "430 ml",
+        "reference": "G0122",
+        "ean": "7897158719136",
+        "priceCents": 724,
+        "unitsPerBox": 12,
+        "image": "condicionador-fortalecimento-cacheados.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Cacheados",
+    "category": "styling",
+    "name": "Creme para Pentear Fortalecimento Cacheados",
+    "variants": [
+      {
+        "label": "320 g",
+        "reference": "G0123",
+        "ean": "7897158719150",
+        "priceCents": 589,
+        "unitsPerBox": 12,
+        "image": "creme-para-pentear-fortalecimento-cacheados.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Cacheados",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Fortalecimento Cacheados",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "G0124",
+        "ean": "7897158719167",
+        "priceCents": 935,
+        "unitsPerBox": 12,
+        "image": "mascara-fortalecimento-cacheados.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Fortalecimento Cacheados",
+    "category": "styling",
+    "name": "Óleo Finalizador Fortalecimento Cacheados",
+    "variants": [
+      {
+        "label": "60 ml",
+        "reference": "G0125",
+        "ean": "7897158725120",
+        "priceCents": 528,
+        "unitsPerBox": 12,
+        "image": "oleo-finalizador-fortalecimento-cacheados.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Meu Cacho Perfeito",
+    "category": "styling",
+    "name": "Creme para Pentear Meu Cacho Perfeito Óleo de Coco",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "G0145",
+        "ean": "7897158726370",
+        "priceCents": 1130,
+        "unitsPerBox": 12,
+        "image": "creme-para-pentear-meu-cacho-perfeito-oleo-de-coco.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Meu Cacho Perfeito",
+    "category": "styling",
+    "name": "Creme para Pentear Meu Cacho Perfeito Óleo Babosa",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "G0146",
+        "ean": "7897158726394",
+        "priceCents": 1130,
+        "unitsPerBox": 12,
+        "image": "creme-para-pentear-meu-cacho-perfeito-oleo-babosa.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Meu Cacho Perfeito",
+    "category": "styling",
+    "name": "Creme para Pentear Meu Cacho Perfeito 3 Óleos Vegetais",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "G0147",
+        "ean": "7897158726417",
+        "priceCents": 1130,
+        "unitsPerBox": 12,
+        "image": "creme-para-pentear-meu-cacho-perfeito-3-oleos-vegetais.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Meu Cacho Perfeito",
+    "category": "styling",
+    "name": "Ativador de Cachos Meu Cacho Perfeito 2 em 1",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "G0148",
+        "ean": "7897158726363",
+        "priceCents": 1130,
+        "unitsPerBox": 12,
+        "image": "ativador-de-cachos-meu-cacho-perfeito-2-em-1.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Meu Cacho Perfeito",
+    "category": "styling",
+    "name": "Creme para Pentear Meu Cacho Perfeito Queratina Vegetal",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "G0149",
+        "ean": "7897158727032",
+        "priceCents": 1130,
+        "unitsPerBox": 12,
+        "image": "creme-para-pentear-meu-cacho-perfeito-queratina-vegetal.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Meu Cacho Perfeito",
+    "category": "styling",
+    "name": "Creme para Pentear Meu Cacho Perfeito Vitamina E e Quinoa",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "G0150",
+        "ean": "7897158727025",
+        "priceCents": 1130,
+        "unitsPerBox": 12,
+        "image": "creme-para-pentear-meu-cacho-perfeito-vitamina-e-e-quinoa.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Meu Cacho Perfeito",
+    "category": "styling",
+    "name": "Creme para Pentear Meu Cacho Perfeito Ora-Pró-Nobis e Calêndula",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "G0181",
+        "ean": "7897158727056",
+        "priceCents": 1081,
+        "unitsPerBox": 12,
+        "image": "creme-para-pentear-meu-cacho-perfeito-ora-pro-nobis-e-calendula.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Meu Cacho Perfeito",
+    "category": "styling",
+    "name": "Creme para Pentear Meu Cacho Perfeito Uva",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "G0182",
+        "ean": "7897158727278",
+        "priceCents": 1130,
+        "unitsPerBox": 12,
+        "image": "creme-para-pentear-meu-cacho-perfeito-uva.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Meu Cacho Perfeito",
+    "category": "styling",
+    "name": "Creme para Pentear Meu Cacho Perfeito Melancia",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "G0183",
+        "ean": "7897158727285",
+        "priceCents": 1130,
+        "unitsPerBox": 12,
+        "image": "creme-para-pentear-meu-cacho-perfeito-melancia.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Meu Cacho Perfeito",
+    "category": "styling",
+    "name": "Ativador Meu Cacho Perfeito Morango",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "G0184",
+        "ean": "7897158727261",
+        "priceCents": 1130,
+        "unitsPerBox": 12,
+        "image": "ativador-meu-cacho-perfeito-morango.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Meu Cacho Perfeito",
+    "category": "tratamento-cuidado",
+    "name": "Kit Shampoo + Condicionador Meu Cacho Perfeito 2 em 1 Argan e Queratina",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "G0185",
+        "ean": "7897158727421",
+        "priceCents": 1130,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Meu Cacho Perfeito",
+    "category": "tratamento-cuidado",
+    "name": "Kit Shampoo + Condicionador Meu Cacho Perfeito Óleo Babosa",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "G0186",
+        "ean": "7897158727438",
+        "priceCents": 1130,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Clubinho Cacheados",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Clubinho Cacheados",
+    "variants": [
+      {
+        "label": "340 ml",
+        "reference": "G0151",
+        "ean": "7897158700127",
+        "priceCents": 549,
+        "unitsPerBox": 12,
+        "image": "shampoo-clubinho-cacheados.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Clubinho Cacheados",
+    "category": "tratamento-cuidado",
+    "name": "Condicionador Clubinho Cacheados",
+    "variants": [
+      {
+        "label": "340 ml",
+        "reference": "G0152",
+        "ean": "7897158700141",
+        "priceCents": 549,
+        "unitsPerBox": 12,
+        "image": "condicionador-clubinho-cacheados.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Clubinho Cacheados",
+    "category": "styling",
+    "name": "Creme para Pentear Clubinho Cacheados",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "G0153",
+        "ean": "7897158700165",
+        "priceCents": 549,
+        "unitsPerBox": 12,
+        "image": "creme-para-pentear-clubinho-cacheados.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Hialurônico Preenchedor Capilar",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Preenchedor Hialurônico",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "G0171",
+        "ean": "7897158726677",
+        "priceCents": 711,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Hialurônico Preenchedor Capilar",
+    "category": "tratamento-cuidado",
+    "name": "Condicionador Preenchedor Hialurônico",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "G0172",
+        "ean": "7897158726684",
+        "priceCents": 711,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Hialurônico Preenchedor Capilar",
+    "category": "styling",
+    "name": "Creme de Pentear Preenchedor Hialurônico",
+    "variants": [
+      {
+        "label": "120 ml",
+        "reference": "G0173",
+        "ean": "7897158726691",
+        "priceCents": 528,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Hialurônico Preenchedor Capilar",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Preenchedor Hialurônico",
+    "variants": [
+      {
+        "label": "250 g",
+        "reference": "G0174",
+        "ean": "7897158726714",
+        "priceCents": 691,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Hialurônico Preenchedor Capilar",
+    "category": "tratamento-cuidado",
+    "name": "Spray Uso Essencial Preenchedor Hialurônico",
+    "variants": [
+      {
+        "label": "120 ml",
+        "reference": "G0175",
+        "ean": "7897158726707",
+        "priceCents": 691,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Hialurônico Preenchedor Capilar",
+    "category": "tratamento-cuidado",
+    "name": "Tónico Preenchedor Hialurônico",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "G0176",
+        "ean": "7897158726585",
+        "priceCents": 642,
+        "unitsPerBox": 24
+      },
+      {
+        "label": "30 ml",
+        "reference": "G0177",
+        "ean": "7897158726592",
+        "priceCents": 276
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Hialurônico Preenchedor Capilar",
+    "category": "tratamento-cuidado",
+    "name": "Kit Shampoo + Condicionador Preenchedor Hialurônico",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "G0178",
+        "ean": "7897158726721",
+        "priceCents": 1293,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Tónico Milagroso Capilar",
+    "category": "tratamento-cuidado",
+    "name": "Tónico Milagroso Capilar",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "G0211",
+        "ean": "7897158727186",
+        "priceCents": 809,
+        "unitsPerBox": 12,
+        "image": "tonico-milagroso-capilar.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Gelatinas Capilares",
+    "category": "styling",
+    "name": "Gelatina Capilar Melancia - Fixação Hidratante",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "G0221",
+        "ean": "7897158727315",
+        "priceCents": 854,
+        "unitsPerBox": 12,
+        "image": "gelatina-capilar-melancia-fixacao-hidratante.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Gelatinas Capilares",
+    "category": "styling",
+    "name": "Gelatina Capilar Melão - Fixação Nutritiva",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "G0222",
+        "ean": "7897158727339",
+        "priceCents": 854,
+        "unitsPerBox": 12,
+        "image": "gelatina-capilar-melao-fixacao-nutritiva.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Gelatinas Capilares",
+    "category": "styling",
+    "name": "Gelatina Capilar Amora - Fixação Forte",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "G0223",
+        "ean": "7897158727292",
+        "priceCents": 854,
+        "unitsPerBox": 12,
+        "image": "gelatina-capilar-amora-fixacao-forte.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Gelatinas Capilares",
+    "category": "styling",
+    "name": "Gelatina Capilar Uva - Fixação Antioxidante",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "G0224",
+        "ean": "7897158727308",
+        "priceCents": 854,
+        "unitsPerBox": 12,
+        "image": "gelatina-capilar-uva-fixacao-antioxidante.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Gelatinas Capilares",
+    "category": "styling",
+    "name": "Gelatina Capilar Morango - Efeito Teia",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "G0225",
+        "ean": "7897158727322",
+        "priceCents": 854,
+        "unitsPerBox": 12,
+        "image": "gelatina-capilar-morango-efeito-teia.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Gelatinas Capilares",
+    "category": "styling",
+    "name": "Gelatina Capilar Kids Tutti-Fruti - Fixação e Proteção",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "G0226",
+        "ean": "7897158727346",
+        "priceCents": 854,
+        "unitsPerBox": 12,
+        "image": "gelatina-capilar-kids-tutti-fruti-fixacao-e-protecao.webp"
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Meu Cabelo Perfeito",
+    "category": "tratamento-cuidado",
+    "name": "Creme+Máscara 2 em 1 Meu Cabelo Perfeito Ácido Glicólico",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "G0241",
+        "ean": "7897158727506",
+        "priceCents": 1130,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Meu Cabelo Perfeito",
+    "category": "tratamento-cuidado",
+    "name": "Creme+Máscara 2 em 1 Meu Cabelo Perfeito Creatina",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "G0242",
+        "ean": "7897158727513",
+        "priceCents": 1130,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Gota Dourada Meu Cabelo Perfeito",
+    "category": "tratamento-cuidado",
+    "name": "Creme+Máscara 2 em 1 Meu Cabelo Perfeito Vitamina C",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "G0243",
+        "ean": "7897158727490",
+        "priceCents": 1130,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Óleo de Manga Tradicional",
+    "category": "tratamento-cuidado",
+    "name": "SOS Shampoo Óleo Manga Tradicional",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0001",
+        "ean": "7898623959880",
+        "priceCents": 691,
+        "unitsPerBox": 12,
+        "image": "sos-shampoo-oleo-manga-tradicional.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Óleo de Manga Tradicional",
+    "category": "tratamento-cuidado",
+    "name": "SOS Condicionador Óleo Manga Tradicional",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0002",
+        "ean": "7898623959897",
+        "priceCents": 691,
+        "unitsPerBox": 12,
+        "image": "sos-condicionador-oleo-manga-tradicional.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Óleo de Manga Tradicional",
+    "category": "styling",
+    "name": "SOS Creme para Pentear Óleo Manga Tradicional",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0003",
+        "ean": "7898623959903",
+        "priceCents": 650,
+        "unitsPerBox": 6,
+        "image": "sos-creme-para-pentear-oleo-manga-tradicional.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Óleo de Manga Tradicional",
+    "category": "styling",
+    "name": "SOS Ativador de Cachos Óleo de Manga Tradicional",
+    "variants": [
+      {
+        "label": "500 ml (frasco)",
+        "reference": "SL0004",
+        "ean": "7898623959910",
+        "priceCents": 935,
+        "unitsPerBox": 6,
+        "image": "sos-ativador-de-cachos-oleo-de-manga-tradicional.webp"
+      },
+      {
+        "label": "1 kg",
+        "reference": "SL0005",
+        "ean": "7898623959927",
+        "priceCents": 1341,
+        "unitsPerBox": 6,
+        "image": "sos-ativador-de-cachos-oleo-de-manga-tradicional.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Mix Óleos Nutritivo",
+    "category": "tratamento-cuidado",
+    "name": "SOS Shampoo Mix Óleos Nutritivo",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0011",
+        "ean": "7898009430248",
+        "priceCents": 691,
+        "unitsPerBox": 12,
+        "image": "sos-shampoo-mix-oleos-nutritivo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Mix Óleos Nutritivo",
+    "category": "tratamento-cuidado",
+    "name": "SOS Condicionador Mix Óleos Nutritivo",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0012",
+        "ean": "7898009430224",
+        "priceCents": 691,
+        "unitsPerBox": 12,
+        "image": "sos-condicionador-mix-oleos-nutritivo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Mix Óleos Nutritivo",
+    "category": "styling",
+    "name": "SOS Creme para Pentear Mix Óleos Nutritivo",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0013",
+        "ean": "7898009430231",
+        "priceCents": 650,
+        "unitsPerBox": 6,
+        "image": "sos-creme-para-pentear-mix-oleos-nutritivo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Mix Óleos Nutritivo",
+    "category": "styling",
+    "name": "SOS Ativador Cachos Mix Óleos Nutritivo",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0014",
+        "ean": "7898009430217",
+        "priceCents": 691,
+        "unitsPerBox": 12,
+        "image": "sos-ativador-cachos-mix-oleos-nutritivo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Mix Óleos Nutritivo",
+    "category": "styling",
+    "name": "SOS Gelatina Mix Óleos",
+    "variants": [
+      {
+        "label": "400 g",
+        "reference": "SL0015",
+        "ean": "7908458325436",
+        "priceCents": 805,
+        "unitsPerBox": 6,
+        "image": "sos-gelatina-mix-oleos.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Mix Óleos Nutritivo",
+    "category": "tratamento-cuidado",
+    "name": "SOS Cremascara 2x1 Mix Óleos Nutritivo",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "SL0016",
+        "ean": "7908458325443",
+        "priceCents": 1341,
+        "unitsPerBox": 6,
+        "image": "sos-cremascara-2x1-mix-oleos-nutritivo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Mix Óleos Nutritivo",
+    "category": "tratamento-cuidado",
+    "name": "SOS Óleo Nutrição Extraordinária Mix Óleos",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "SL0017",
+        "ean": "7908458325849",
+        "priceCents": 1293,
+        "unitsPerBox": 12,
+        "image": "sos-oleo-nutricao-extraordinaria-mix-oleos.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Coco Tratamento Profundo",
+    "category": "tratamento-cuidado",
+    "name": "SOS Shampoo Coco Tratamento Profundo",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0021",
+        "ean": "7898623959989",
+        "priceCents": 691,
+        "unitsPerBox": 12,
+        "image": "sos-shampoo-coco-tratamento-profundo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Coco Tratamento Profundo",
+    "category": "tratamento-cuidado",
+    "name": "SOS Condicionador Coco Tratamento Profundo",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0022",
+        "ean": "7898623959996",
+        "priceCents": 691,
+        "unitsPerBox": 12,
+        "image": "sos-condicionador-coco-tratamento-profundo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Coco Tratamento Profundo",
+    "category": "styling",
+    "name": "SOS Creme para Pentear Coco Tratamento Profundo",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0023",
+        "ean": "7898009430057",
+        "priceCents": 650,
+        "unitsPerBox": 12,
+        "image": "sos-creme-para-pentear-coco-tratamento-profundo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Coco Tratamento Profundo",
+    "category": "tratamento-cuidado",
+    "name": "SOS Máscara Coco Tratamento Profundo",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "SL0024",
+        "ean": "7898009430040",
+        "priceCents": 793,
+        "unitsPerBox": 6,
+        "image": "sos-mascara-coco-tratamento-profundo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Coco Tratamento Profundo",
+    "category": "styling",
+    "name": "SOS Ativador Cachos Coco Tratamento Profundo",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0025",
+        "ean": "7898009430064",
+        "priceCents": 691,
+        "unitsPerBox": 12,
+        "image": "sos-ativador-cachos-coco-tratamento-profundo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Coco Tratamento Profundo",
+    "category": "styling",
+    "name": "SOS Gelatina Óleo de Coco",
+    "variants": [
+      {
+        "label": "400 g",
+        "reference": "SL0026",
+        "ean": "7908458325412",
+        "priceCents": 805,
+        "unitsPerBox": 6,
+        "image": "sos-gelatina-oleo-de-coco.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Coco Tratamento Profundo",
+    "category": "tratamento-cuidado",
+    "name": "SOS Óleo Hidratação Absoluta Óleo de Coco",
+    "variants": [
+      {
+        "label": "42 ml",
+        "reference": "SL0027",
+        "ean": "7908458325856",
+        "priceCents": 691,
+        "unitsPerBox": 12,
+        "image": "sos-oleo-hidratacao-absoluta-oleo-de-coco.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Mel Cachos Intensos",
+    "category": "tratamento-cuidado",
+    "name": "SOS Shampoo Mel Cachos Intensos",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0031",
+        "ean": "7898623959934",
+        "priceCents": 691,
+        "unitsPerBox": 6,
+        "image": "sos-shampoo-mel-cachos-intensos.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Mel Cachos Intensos",
+    "category": "tratamento-cuidado",
+    "name": "SOS Condicionador Mel Cachos Intensos",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0032",
+        "ean": "7898623959941",
+        "priceCents": 691,
+        "unitsPerBox": 6,
+        "image": "sos-condicionador-mel-cachos-intensos.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Mel Cachos Intensos",
+    "category": "styling",
+    "name": "SOS Creme para Pentear Mel Cachos Intensos",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0033",
+        "ean": "7898623959958",
+        "priceCents": 650,
+        "unitsPerBox": 6,
+        "image": "sos-creme-para-pentear-mel-cachos-intensos.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Mel Cachos Intensos",
+    "category": "styling",
+    "name": "SOS Ativador Mel Cachos Intensos",
+    "variants": [
+      {
+        "label": "500 ml (frasco)",
+        "reference": "SL0034",
+        "ean": "7898623959965",
+        "priceCents": 935,
+        "unitsPerBox": 6,
+        "image": "sos-ativador-mel-cachos-intensos.webp"
+      },
+      {
+        "label": "500 g (pote)",
+        "reference": "SL0035",
+        "ean": "7898623959972",
+        "priceCents": 935,
+        "unitsPerBox": 6,
+        "image": "sos-ativador-mel-cachos-intensos.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Cachos Rícino e Queratina",
+    "category": "styling",
+    "name": "SOS Creme para Pentear Rícino e Queratina",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0063",
+        "ean": "7898009430170",
+        "priceCents": 630,
+        "unitsPerBox": 6,
+        "image": "sos-creme-para-pentear-ricino-e-queratina.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Cachos Rícino e Queratina",
+    "category": "styling",
+    "name": "SOS Ativador Rícino e Queratina",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0065",
+        "ean": "7898009430187",
+        "priceCents": 691,
+        "unitsPerBox": 6,
+        "image": "sos-ativador-ricino-e-queratina.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Cachos De Repente Pronta",
+    "category": "tratamento-cuidado",
+    "name": "SOS Shampoo de Repente Pronta",
+    "variants": [
+      {
+        "label": "500 ml",
+        "reference": "SL0261",
+        "ean": "7908458327300",
+        "priceCents": 886,
+        "unitsPerBox": 6,
+        "image": "sos-shampoo-de-repente-pronta.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Cachos De Repente Pronta",
+    "category": "tratamento-cuidado",
+    "name": "SOS Condicionador de Repente Pronta",
+    "variants": [
+      {
+        "label": "500 ml",
+        "reference": "SL0262",
+        "ean": "7908458327317",
+        "priceCents": 886,
+        "unitsPerBox": 6,
+        "image": "sos-condicionador-de-repente-pronta.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Cachos De Repente Pronta",
+    "category": "styling",
+    "name": "SOS Creme para Pentear de Repente Pronta",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "SL0263",
+        "ean": "7908458327331",
+        "priceCents": 886,
+        "unitsPerBox": 6,
+        "image": "sos-creme-para-pentear-de-repente-pronta.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Cachos De Repente Pronta",
+    "category": "tratamento-cuidado",
+    "name": "SOS Máscara de Repente Pronta",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "SL0264",
+        "ean": "7908458327324",
+        "priceCents": 935,
+        "unitsPerBox": 6,
+        "image": "sos-mascara-de-repente-pronta.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Cachos De Repente Pronta",
+    "category": "styling",
+    "name": "SOS Spray de Pentear de Repente Pronta",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0265",
+        "ean": "7908458327348",
+        "priceCents": 935,
+        "unitsPerBox": 6,
+        "image": "sos-spray-de-pentear-de-repente-pronta.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Cachos De Repente Pronta",
+    "category": "tratamento-cuidado",
+    "name": "SOS Acidificante Antiporosidade de Repente Pronta",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0266",
+        "ean": "7908458327362",
+        "priceCents": 724,
+        "unitsPerBox": 6,
+        "image": "sos-acidificante-antiporosidade-de-repente-pronta.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Cachos De Repente Pronta",
+    "category": "tratamento-cuidado",
+    "name": "SOS Óleo de Repente Pronta",
+    "variants": [
+      {
+        "label": "42 ml",
+        "reference": "SL0267",
+        "ean": "7908458327355",
+        "priceCents": 691,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Finalizadores",
+    "category": "styling",
+    "name": "SOS Ativador Cachos Arginina Reparação",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "SL0042",
+        "ean": "7898009430200",
+        "priceCents": 1341,
+        "unitsPerBox": 6,
+        "image": "sos-ativador-cachos-arginina-reparacao.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Finalizadores",
+    "category": "styling",
+    "name": "SOS Ativador Óleo Amêndoas Cachos Leves",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0043",
+        "ean": "7908458323630",
+        "priceCents": 691,
+        "unitsPerBox": 6,
+        "image": "sos-ativador-oleo-amendoas-cachos-leves.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Finalizadores",
+    "category": "styling",
+    "name": "SOS Creme para Pentear Arginina",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "SL0044",
+        "ean": "7908458325481",
+        "priceCents": 1341,
+        "unitsPerBox": 6,
+        "image": "sos-creme-para-pentear-arginina.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Kids Hidratação",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Kids Hidratação SOS Cachos",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0181",
+        "ean": "7908458317783",
+        "priceCents": 691,
+        "unitsPerBox": 12,
+        "image": "shampoo-kids-hidratacao-sos-cachos.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Kids Hidratação",
+    "category": "tratamento-cuidado",
+    "name": "Condicionador Kids Hidratação SOS Cachos",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0182",
+        "ean": "7908458317790",
+        "priceCents": 691,
+        "unitsPerBox": 12,
+        "image": "condicionador-kids-hidratacao-sos-cachos.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Kids Hidratação",
+    "category": "styling",
+    "name": "Creme para Pentear Kids Hidratação SOS Cachos",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0183",
+        "ean": "7908458317806",
+        "priceCents": 650,
+        "unitsPerBox": 12,
+        "image": "creme-para-pentear-kids-hidratacao-sos-cachos.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Kids Hidratação",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Kids Hidratação SOS Cachos",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "SL0184",
+        "ean": "7908458317820",
+        "priceCents": 691,
+        "unitsPerBox": 6,
+        "image": "mascara-kids-hidratacao-sos-cachos.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Kids Hidratação",
+    "category": "styling",
+    "name": "Ativador de Cachos Kids Hidratação SOS Cachos",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0185",
+        "ean": "7908458317813",
+        "priceCents": 691,
+        "unitsPerBox": 12,
+        "image": "ativador-de-cachos-kids-hidratacao-sos-cachos.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Kids Hidratação",
+    "category": "styling",
+    "name": "Gelatina Kids Hidratação SOS Cachos",
+    "variants": [
+      {
+        "label": "400 g",
+        "reference": "SL0186",
+        "ean": "7908458325498",
+        "priceCents": 805,
+        "unitsPerBox": 6,
+        "image": "gelatina-kids-hidratacao-sos-cachos.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Cremes para Pentear",
+    "category": "styling",
+    "name": "Creme para Pentear Brilho Intenso",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "SL0051",
+        "ean": "7898009430859",
+        "priceCents": 1321,
+        "unitsPerBox": 6,
+        "image": "creme-para-pentear-brilho-intenso.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Cremes para Pentear",
+    "category": "styling",
+    "name": "Creme para Pentear Brilho Molhado",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "SL0052",
+        "ean": "7898009430866",
+        "priceCents": 1321,
+        "unitsPerBox": 6,
+        "image": "creme-para-pentear-brilho-molhado.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Cremes para Pentear",
+    "category": "styling",
+    "name": "Creme para Pentear Definição Intensa",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "SL0053",
+        "ean": "7898009430873",
+        "priceCents": 1321,
+        "unitsPerBox": 6,
+        "image": "creme-para-pentear-definicao-intensa.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Cremes para Pentear",
+    "category": "styling",
+    "name": "Creme para Pentear Kids Cachinhos Brilhantes",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "SL0054",
+        "ean": "7908458325559",
+        "priceCents": 1362,
+        "unitsPerBox": 6,
+        "image": "creme-para-pentear-kids-cachinhos-brilhantes.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Cremes para Pentear",
+    "category": "styling",
+    "name": "Gelatina+Creme Definição Extraordinária",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "SL0055",
+        "ean": "7908458325702",
+        "priceCents": 1362,
+        "unitsPerBox": 6,
+        "image": "gelatina-creme-definicao-extraordinaria.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Cremes para Pentear",
+    "category": "styling",
+    "name": "Creme para Pentear Definição Volumosa",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "SL0056",
+        "ean": "7908458325719",
+        "priceCents": 1362,
+        "unitsPerBox": 6,
+        "image": "creme-para-pentear-definicao-volumosa.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Cremes para Pentear",
+    "category": "styling",
+    "name": "Creme para Pentear Kids Melancia Cachinhos Definidos",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "SL0057",
+        "ean": "7908458327171",
+        "priceCents": 1362,
+        "unitsPerBox": 6,
+        "image": "creme-para-pentear-kids-melancia-cachinhos-definidos.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Cremes para Pentear",
+    "category": "styling",
+    "name": "Creme para Pentear Kids Chocolate Cachinhos Nutridos",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "SL0058",
+        "ean": "7908458327164",
+        "priceCents": 1362,
+        "unitsPerBox": 6,
+        "image": "creme-para-pentear-kids-chocolate-cachinhos-nutridos.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Cremes para Pentear",
+    "category": "styling",
+    "name": "Creme para Pentear Hidratação Intensa",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "SL0059",
+        "ean": "7908458331451",
+        "priceCents": 1362,
+        "unitsPerBox": 6,
+        "image": "creme-para-pentear-hidratacao-intensa.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Cremes para Pentear",
+    "category": "styling",
+    "name": "Creme para Pentear Definição Máxima",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "SL0060",
+        "ean": "7908458331468",
+        "priceCents": 1362,
+        "unitsPerBox": 6,
+        "image": "creme-para-pentear-definicao-maxima.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Meu Liso Muito+Liso",
+    "category": "tratamento-cuidado",
+    "name": "Meu Liso Shampoo Muito+Liso",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0081",
+        "ean": "7898009430897",
+        "priceCents": 691,
+        "unitsPerBox": 6,
+        "image": "meu-liso-shampoo-muito-liso.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Meu Liso Muito+Liso",
+    "category": "tratamento-cuidado",
+    "name": "Meu Liso Condicionador Muito+Liso",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0082",
+        "ean": "7898009430910",
+        "priceCents": 691,
+        "unitsPerBox": 6,
+        "image": "meu-liso-condicionador-muito-liso.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Meu Liso Muito+Liso",
+    "category": "tratamento-cuidado",
+    "name": "Meu Liso Máscara Muito+Liso",
+    "variants": [
+      {
+        "label": "300 g",
+        "reference": "SL0083",
+        "ean": "7898009430927",
+        "priceCents": 691,
+        "unitsPerBox": 6,
+        "image": "meu-liso-mascara-muito-liso.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Meu Liso Muito+Liso",
+    "category": "styling",
+    "name": "Meu Liso Defrizante Proteção Térmica Muito+Liso",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "SL0084",
+        "ean": "7908458311569",
+        "priceCents": 691,
+        "unitsPerBox": 6,
+        "image": "meu-liso-defrizante-protecao-termica-muito-liso.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Meu Liso Muito+Liso",
+    "category": "styling",
+    "name": "Meu Liso Spray Defrizante Protetor Térmico Muito+Liso",
+    "variants": [
+      {
+        "label": "240 ml",
+        "reference": "SL0085",
+        "ean": "7908458325788",
+        "priceCents": 793,
+        "unitsPerBox": 6,
+        "image": "meu-liso-spray-defrizante-protetor-termico-muito-liso.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Meu Liso Muito+Liso",
+    "category": "tratamento-cuidado",
+    "name": "Meu Liso Óleo Multifuncional Muito+Liso",
+    "variants": [
+      {
+        "label": "60 ml",
+        "reference": "SL0086",
+        "priceCents": 935,
+        "unitsPerBox": 12,
+        "image": "meu-liso-oleo-multifuncional-muito-liso.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Meu Liso Demais",
+    "category": "tratamento-cuidado",
+    "name": "Meu Liso Shampoo Demais",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0091",
+        "ean": "7898009431108",
+        "priceCents": 691,
+        "unitsPerBox": 6,
+        "image": "meu-liso-shampoo-demais.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Meu Liso Demais",
+    "category": "tratamento-cuidado",
+    "name": "Meu Liso Condicionador Demais",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0092",
+        "ean": "7898009431115",
+        "priceCents": 691,
+        "unitsPerBox": 6,
+        "image": "meu-liso-condicionador-demais.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Meu Liso Demais",
+    "category": "tratamento-cuidado",
+    "name": "Meu Liso Máscara Demais",
+    "variants": [
+      {
+        "label": "300 g",
+        "reference": "SL0093",
+        "ean": "7898009430996",
+        "priceCents": 691,
+        "unitsPerBox": 6,
+        "image": "meu-liso-mascara-demais.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Meu Liso Demais",
+    "category": "styling",
+    "name": "Meu Liso Defrizante Proteção Térmica Demais",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "SL0094",
+        "ean": "7908458311552",
+        "priceCents": 691,
+        "unitsPerBox": 6,
+        "image": "meu-liso-defrizante-protecao-termica-demais.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Meu Liso Demais",
+    "category": "tratamento-cuidado",
+    "name": "Meu Liso Óleo Multifuncional Demais",
+    "variants": [
+      {
+        "label": "60 ml",
+        "reference": "SL0095",
+        "ean": "7908458325665",
+        "priceCents": 935,
+        "unitsPerBox": 12,
+        "image": "meu-liso-oleo-multifuncional-demais.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Meu Liso Restauração Intensa",
+    "category": "tratamento-cuidado",
+    "name": "Meu Liso Restauração Intensa Recarga Queratina",
+    "variants": [
+      {
+        "label": "80 g",
+        "reference": "SL0201",
+        "ean": "7908458320844",
+        "priceCents": 561,
+        "unitsPerBox": 6,
+        "image": "meu-liso-restauracao-intensa-recarga-queratina.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Meu Liso Matizador",
+    "category": "tratamento-cuidado",
+    "name": "Meu Liso Shampoo Matizador",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0231",
+        "ean": "7908458325634",
+        "priceCents": 724,
+        "unitsPerBox": 6,
+        "image": "meu-liso-shampoo-matizador.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Meu Liso Matizador",
+    "category": "tratamento-cuidado",
+    "name": "Meu Liso Condicionador Matizador",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0232",
+        "ean": "7908458325641",
+        "priceCents": 772,
+        "unitsPerBox": 6,
+        "image": "meu-liso-condicionador-matizador.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Meu Liso Matizador",
+    "category": "tratamento-cuidado",
+    "name": "Meu Liso Máscara Matizador",
+    "variants": [
+      {
+        "label": "300 g",
+        "reference": "SL0233",
+        "ean": "7908458325658",
+        "priceCents": 805,
+        "unitsPerBox": 6,
+        "image": "meu-liso-mascara-matizador.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Bomba",
+    "category": "tratamento-cuidado",
+    "name": "SOS Bomba Shampoo Original",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0131",
+        "ean": "7908458303915",
+        "priceCents": 667,
+        "unitsPerBox": 6,
+        "image": "sos-bomba-shampoo-original.webp"
+      },
+      {
+        "label": "500 ml",
+        "reference": "SL0136",
+        "ean": "7898623959873",
+        "priceCents": 935,
+        "unitsPerBox": 6,
+        "image": "sos-bomba-shampoo-original.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Bomba",
+    "category": "tratamento-cuidado",
+    "name": "SOS Bomba Condicionador Original",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0132",
+        "ean": "7908458303557",
+        "priceCents": 667,
+        "unitsPerBox": 6,
+        "image": "sos-bomba-condicionador-original.webp"
+      },
+      {
+        "label": "500 ml",
+        "reference": "SL0137",
+        "ean": "7898009430675",
+        "priceCents": 935,
+        "unitsPerBox": 6,
+        "image": "sos-bomba-condicionador-original.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Bomba",
+    "category": "styling",
+    "name": "SOS Bomba Creme para Pentear Original",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0133",
+        "ean": "7908458303571",
+        "priceCents": 642,
+        "unitsPerBox": 6,
+        "image": "sos-bomba-creme-para-pentear-original.webp"
+      },
+      {
+        "label": "500 ml",
+        "reference": "SL0138",
+        "ean": "7898009430682",
+        "priceCents": 935,
+        "unitsPerBox": 6,
+        "image": "sos-bomba-creme-para-pentear-original.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Bomba",
+    "category": "tratamento-cuidado",
+    "name": "SOS Bomba Máscara Original",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "SL0134",
+        "ean": "7908458303564",
+        "priceCents": 805,
+        "unitsPerBox": 6,
+        "image": "sos-bomba-mascara-original.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Bomba",
+    "category": "tratamento-cuidado",
+    "name": "SOS Bomba Kit Shampoo + Condicionador Original",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "SL0135",
+        "ean": "7908458303540",
+        "priceCents": 874,
+        "unitsPerBox": 6,
+        "image": "sos-bomba-kit-shampoo-condicionador-original.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Bomba",
+    "category": "styling",
+    "name": "SOS Bomba Ativador Original",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0139",
+        "ean": "7908458305636",
+        "priceCents": 691,
+        "unitsPerBox": 6,
+        "image": "sos-bomba-ativador-original.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Bomba",
+    "category": "tratamento-cuidado",
+    "name": "SOS Bomba Tónico Fortalecedor",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "SL0241",
+        "ean": "7908458325689",
+        "priceCents": 630,
+        "unitsPerBox": 12,
+        "image": "sos-bomba-tonico-fortalecedor.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line SOS Bomba",
+    "category": "tratamento-cuidado",
+    "name": "SOS Bomba Tónico Fortalecedor Noturno",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "SL0242",
+        "ean": "7908458325696",
+        "priceCents": 630,
+        "unitsPerBox": 12,
+        "image": "sos-bomba-tonico-fortalecedor-noturno.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line #todecacho Gelatinas",
+    "category": "styling",
+    "name": "#todecacho Gelatina Alta Definição",
+    "variants": [
+      {
+        "label": "320 g",
+        "reference": "SL0142",
+        "ean": "7908458307425",
+        "priceCents": 793,
+        "unitsPerBox": 6,
+        "image": "todecacho-gelatina-alta-definicao.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line #todecacho Gelatinas",
+    "category": "styling",
+    "name": "#todecacho Gelatina Super Fixação",
+    "variants": [
+      {
+        "label": "300 g",
+        "reference": "SL0143",
+        "ean": "7908458307418",
+        "priceCents": 793,
+        "unitsPerBox": 6,
+        "image": "todecacho-gelatina-super-fixacao.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line #todecacho Gelatinas",
+    "category": "styling",
+    "name": "#todecacho Gelatina Super Volume",
+    "variants": [
+      {
+        "label": "550 g",
+        "reference": "SL0144",
+        "ean": "7908458307449",
+        "priceCents": 935,
+        "unitsPerBox": 6,
+        "image": "todecacho-gelatina-super-volume.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line #todecacho Gelatinas",
+    "category": "styling",
+    "name": "#todecacho Gelatina Super Definição",
+    "variants": [
+      {
+        "label": "550 g",
+        "reference": "SL0145",
+        "ean": "7908458307432",
+        "priceCents": 935,
+        "unitsPerBox": 6,
+        "image": "todecacho-gelatina-super-definicao.webp"
+      },
+      {
+        "label": "1 kg",
+        "reference": "SL0146",
+        "ean": "7908458308477",
+        "priceCents": 1293,
+        "unitsPerBox": 6,
+        "image": "todecacho-gelatina-super-definicao.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line #todecacho Gelatinas",
+    "category": "styling",
+    "name": "#todecacho Gelatina Ativadora Kids Melancia",
+    "variants": [
+      {
+        "label": "550 g",
+        "reference": "SL0147",
+        "ean": "7908458325542",
+        "priceCents": 935,
+        "unitsPerBox": 6,
+        "image": "todecacho-gelatina-ativadora-kids-melancia.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line #todecacho Gelatinas",
+    "category": "styling",
+    "name": "#todecacho Gelatina Modeladora Kids Uva",
+    "variants": [
+      {
+        "label": "550 g",
+        "reference": "SL0148",
+        "ean": "7908458325535",
+        "priceCents": 935,
+        "unitsPerBox": 6,
+        "image": "todecacho-gelatina-modeladora-kids-uva.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line #todecacho Finalizadores",
+    "category": "styling",
+    "name": "#todecacho Creme para Pentear Crespo Divino",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0211",
+        "ean": "7908458323623",
+        "priceCents": 772,
+        "unitsPerBox": 6,
+        "image": "todecacho-creme-para-pentear-crespo-divino.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line #todecacho Finalizadores",
+    "category": "styling",
+    "name": "#todecacho Gelatina Brilho Gloss Intenso Pro Styling",
+    "variants": [
+      {
+        "label": "310 g",
+        "reference": "SL0216",
+        "ean": "7908458325825",
+        "priceCents": 793,
+        "unitsPerBox": 6,
+        "image": "todecacho-gelatina-brilho-gloss-intenso-pro-styling.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line #todecacho Finalizadores",
+    "category": "styling",
+    "name": "#todecacho Creme Modelador Forte Cachos dos Sonhos",
+    "variants": [
+      {
+        "label": "500 ml",
+        "reference": "SL0217",
+        "ean": "7908458325573",
+        "priceCents": 890,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Salon Line #todecacho Finalizadores",
+    "category": "styling",
+    "name": "#todecacho Creme Modelador Natural Cachos dos Sonhos",
+    "variants": [
+      {
+        "label": "500 ml",
+        "reference": "SL0218",
+        "ean": "7908458325597",
+        "priceCents": 890,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Salon Line #todecacho Finalizadores",
+    "category": "tratamento-cuidado",
+    "name": "#todecacho Óleo Reparador Extra Forte",
+    "variants": [
+      {
+        "label": "60 ml",
+        "reference": "SL0251",
+        "ean": "7908458325566",
+        "priceCents": 935,
+        "unitsPerBox": 12,
+        "image": "todecacho-oleo-reparador-extra-forte.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line #todecacho Máscaras Matizadoras",
+    "category": "coloracao",
+    "name": "#todecacho Máscara Matizadora",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "500 g",
+        "priceCents": 1301,
+        "unitsPerBox": 6,
+        "image": "todecacho-mascara-matizadora.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Transformação",
+    "category": "styling",
+    "name": "Guanidina Tradicional Regular (A+N)",
+    "variants": [
+      {
+        "label": "218 g",
+        "reference": "SL0221",
+        "ean": "7908458325221",
+        "priceCents": 976,
+        "unitsPerBox": 6,
+        "image": "guanidina-tradicional-regular-a-n.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Transformação",
+    "category": "styling",
+    "name": "Guanidina Tradicional Super (A+N)",
+    "variants": [
+      {
+        "label": "215 g",
+        "reference": "SL0222",
+        "ean": "7908458325238",
+        "priceCents": 976,
+        "unitsPerBox": 6,
+        "image": "guanidina-tradicional-super-a-n.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Transformação",
+    "category": "styling",
+    "name": "Professional Cera Keratin Hair Food",
+    "variants": [
+      {
+        "label": "195 g",
+        "reference": "SL0223",
+        "ean": "7908458325214",
+        "priceCents": 1037,
+        "unitsPerBox": 6,
+        "image": "professional-cera-keratin-hair-food.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Transformação",
+    "category": "styling",
+    "name": "Creme Relax Cachos Definidos e Soltos Coco/Avelã",
+    "variants": [
+      {
+        "label": "200 g",
+        "reference": "SL0224",
+        "priceCents": 1098,
+        "unitsPerBox": 6,
+        "image": "creme-relax-cachos-definidos-e-soltos-coco-avela.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Definição Natural",
+    "category": "tratamento-cuidado",
+    "name": "Kit Shampoo + Creme Multifuncional Definição Natural",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0271",
+        "ean": "7908458335220",
+        "priceCents": 1134,
+        "unitsPerBox": 6,
+        "image": "kit-shampoo-creme-multifuncional-definicao-natural.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Definição Natural",
+    "category": "styling",
+    "name": "Creme para Pentear Definição Natural",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0272",
+        "ean": "7908458335206",
+        "priceCents": 671,
+        "unitsPerBox": 6,
+        "image": "creme-para-pentear-definicao-natural.webp"
+      },
+      {
+        "label": "1 kg",
+        "reference": "SL0273",
+        "ean": "7908458335091",
+        "priceCents": 1362,
+        "unitsPerBox": 6,
+        "image": "creme-para-pentear-definicao-natural.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Definição Natural",
+    "category": "styling",
+    "name": "#todecacho Gelatina Definição Natural",
+    "variants": [
+      {
+        "label": "550 g",
+        "reference": "SL0274",
+        "ean": "7908458335084",
+        "priceCents": 1130,
+        "unitsPerBox": 6,
+        "image": "todecacho-gelatina-definicao-natural.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Vanilla Vibes Kids",
+    "category": "tratamento-cuidado",
+    "name": "Kit Shampoo + Creme Multifuncional Vanilla Vibes Kids",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "SL0281",
+        "ean": "7908458335565",
+        "priceCents": 1134,
+        "unitsPerBox": 6,
+        "image": "kit-shampoo-creme-multifuncional-vanilla-vibes-kids.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Vanilla Vibes Kids",
+    "category": "styling",
+    "name": "Creme para Pentear Vanilla Vibes Kids",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "SL0282",
+        "ean": "7908458335237",
+        "priceCents": 1362,
+        "unitsPerBox": 6,
+        "image": "creme-para-pentear-vanilla-vibes-kids.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Xêrosa Vibes Pop",
+    "category": "tratamento-cuidado",
+    "name": "Kit Shampoo + Condicionador Xêrosa Vibes Pop",
+    "variants": [
+      {
+        "label": "300 ml + 200 ml",
+        "reference": "SL0291",
+        "ean": "7908458335695",
+        "priceCents": 1215,
+        "unitsPerBox": 6,
+        "image": "kit-shampoo-condicionador-xerosa-vibes-pop.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Xêrosa Vibes Pop",
+    "category": "styling",
+    "name": "Creme para Pentear Xêrosa Vibes Pop",
+    "variants": [
+      {
+        "label": "800 g",
+        "reference": "SL0292",
+        "ean": "7908458335718",
+        "priceCents": 1362,
+        "unitsPerBox": 6,
+        "image": "creme-para-pentear-xerosa-vibes-pop.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Xêrosa Vibes Pop",
+    "category": "styling",
+    "name": "Gelatina Xêrosa Vibes Pop",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "SL0293",
+        "ean": "7908458335725",
+        "priceCents": 1130,
+        "unitsPerBox": 6,
+        "image": "gelatina-xerosa-vibes-pop.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Xêrosa Vibes Pop",
+    "category": "estetica-pele",
+    "name": "Hair & Body Splash Xêrosa Vibes Pop",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "SL0294",
+        "ean": "7908458335701",
+        "priceCents": 1211,
+        "unitsPerBox": 6,
+        "image": "hair-body-splash-xerosa-vibes-pop.webp"
+      }
+    ]
+  },
+  {
+    "line": "Salon Line Cachos dos Sonhos",
+    "category": "styling",
+    "name": "Creme Multy 3 em 1 Pink Fatal Cachos dos Sonhos",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "SL0301",
+        "ean": "7908458335787",
+        "priceCents": 1321,
+        "unitsPerBox": 6,
+        "image": "creme-multy-3-em-1-pink-fatal-cachos-dos-sonhos.webp"
+      }
+    ]
+  },
+  {
+    "line": "Lowell Bioplastia Clinic Pro Performance",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Reconstrutor Bioplastia Clinic Step 1",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "reference": "LW0001",
+        "ean": "7898556754972",
+        "priceCents": 1293,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Lowell Bioplastia Clinic Pro Performance",
+    "category": "tratamento-cuidado",
+    "name": "Proteína Reconstrutora Bioplastia Clinic Step 2",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "LW0002",
+        "ean": "7898556754996",
+        "priceCents": 3894,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Lowell Bioplastia Clinic Pro Performance",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Selante Bioplastia Clinic Step 3",
+    "variants": [
+      {
+        "label": "900 ml",
+        "reference": "LW0003",
+        "ean": "7898556754989",
+        "priceCents": 5285,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Lowell Bioplastia Clinic Pro Performance",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Bioplastia Clinic",
+    "variants": [
+      {
+        "label": "240 ml",
+        "reference": "LW0004",
+        "ean": "7898556755009",
+        "priceCents": 805,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Lowell Bioplastia Clinic Pro Performance",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Bioplastia Clinic",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "LW0005",
+        "ean": "7898556756563",
+        "priceCents": 805,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Lowell Bioplastia Clinic Pro Performance",
+    "category": "tratamento-cuidado",
+    "name": "Bio Shock Bioplastia Clinic",
+    "variants": [
+      {
+        "label": "25 ml",
+        "reference": "LW0006",
+        "ean": "7898556756556",
+        "priceCents": 691,
+        "unitsPerBox": 200
+      }
+    ]
+  },
+  {
+    "line": "Lowell Nutrição Pro Performance",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Nutrição Pro Performance",
+    "variants": [
+      {
+        "label": "450 g",
+        "reference": "LW0113",
+        "ean": "7898556756501",
+        "priceCents": 1443,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "240 g",
+        "reference": "LW0116",
+        "ean": "7898556756495",
+        "priceCents": 886,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Lowell Nutrição Pro Performance",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Nutrição Pro Performance",
+    "variants": [
+      {
+        "label": "240 ml",
+        "reference": "LW0114",
+        "ean": "7898556756471",
+        "priceCents": 805,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Lowell Nutrição Pro Performance",
+    "category": "tratamento-cuidado",
+    "name": "Condicionador Nutrição Pro Performance",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "LW0115",
+        "ean": "7898556756488",
+        "priceCents": 805,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Lowell Nutrição Pro Performance",
+    "category": "tratamento-cuidado",
+    "name": "Óleo Nutrição Pro Performance",
+    "variants": [
+      {
+        "label": "60 ml",
+        "reference": "LW0117",
+        "ean": "7898556756518",
+        "priceCents": 886,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Lowell Liso Mágico",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Lowell Liso Mágico",
+    "variants": [
+      {
+        "label": "240 ml",
+        "reference": "LW0031",
+        "ean": "7898556752381",
+        "priceCents": 772,
+        "unitsPerBox": 12,
+        "image": "shampoo-lowell-liso-magico.webp"
+      }
+    ]
+  },
+  {
+    "line": "Lowell Liso Mágico",
+    "category": "tratamento-cuidado",
+    "name": "Condicionador Lowell Liso Mágico",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "LW0032",
+        "ean": "7898556752398",
+        "priceCents": 772,
+        "unitsPerBox": 12,
+        "image": "condicionador-lowell-liso-magico.webp"
+      }
+    ]
+  },
+  {
+    "line": "Lowell Liso Mágico",
+    "category": "tratamento-cuidado",
+    "name": "Fluido 14 em 1 Lowell Liso Mágico",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "LW0033",
+        "ean": "7898556751551",
+        "priceCents": 1016,
+        "unitsPerBox": 12,
+        "image": "fluido-14-em-1-lowell-liso-magico.webp"
+      },
+      {
+        "label": "60 ml",
+        "reference": "LW0036",
+        "ean": "7898556756341",
+        "priceCents": 691,
+        "unitsPerBox": 12,
+        "image": "fluido-14-em-1-lowell-liso-magico.webp"
+      }
+    ]
+  },
+  {
+    "line": "Lowell Liso Mágico",
+    "category": "tratamento-cuidado",
+    "name": "Óleo Disciplinante Lowell Liso Mágico",
+    "variants": [
+      {
+        "label": "30 ml",
+        "reference": "LW0034",
+        "ean": "7898556752473",
+        "priceCents": 691,
+        "unitsPerBox": 12,
+        "image": "oleo-disciplinante-lowell-liso-magico.webp"
+      }
+    ]
+  },
+  {
+    "line": "Lowell Liso Mágico",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Hidratante Lowell Liso Mágico",
+    "variants": [
+      {
+        "label": "240 g",
+        "reference": "LW0035",
+        "ean": "7898556756082",
+        "priceCents": 886,
+        "unitsPerBox": 12,
+        "image": "mascara-hidratante-lowell-liso-magico.webp"
+      }
+    ]
+  },
+  {
+    "line": "Lowell Equilibrante Mirtilo",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Lowell Equilibrante Mirtilo",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "reference": "LW0131",
+        "ean": "7898556756686",
+        "priceCents": 1260,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "240 ml",
+        "reference": "LW0135",
+        "ean": "7898556756679",
+        "priceCents": 854,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Lowell Equilibrante Mirtilo",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Lowell Equilibrante Mirtilo",
+    "variants": [
+      {
+        "label": "450 g",
+        "reference": "LW0132",
+        "ean": "7898556756723",
+        "priceCents": 1260,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "240 g",
+        "reference": "LW0136",
+        "ean": "7898556756716",
+        "priceCents": 854,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Lowell Cacho Mágico",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Funcional Lowell Cacho Mágico",
+    "variants": [
+      {
+        "label": "500 ml",
+        "reference": "LW0061",
+        "ean": "7898556752961",
+        "priceCents": 1130,
+        "unitsPerBox": 12,
+        "image": "shampoo-funcional-lowell-cacho-magico.webp"
+      },
+      {
+        "label": "240 ml",
+        "reference": "LW0065",
+        "ean": "7898556754309",
+        "priceCents": 854,
+        "unitsPerBox": 12,
+        "image": "shampoo-funcional-lowell-cacho-magico.webp"
+      }
+    ]
+  },
+  {
+    "line": "Lowell Cacho Mágico",
+    "category": "styling",
+    "name": "Creme Modelador Lowell Cacho Mágico",
+    "variants": [
+      {
+        "label": "500 ml",
+        "reference": "LW0062",
+        "ean": "7898556752978",
+        "priceCents": 1130,
+        "unitsPerBox": 12,
+        "image": "creme-modelador-lowell-cacho-magico.webp"
+      },
+      {
+        "label": "240 ml",
+        "reference": "LW0066",
+        "ean": "7898556754316",
+        "priceCents": 854,
+        "unitsPerBox": 12,
+        "image": "creme-modelador-lowell-cacho-magico.webp"
+      }
+    ]
+  },
+  {
+    "line": "Lowell Cacho Mágico",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Umectante Lowell Cacho Mágico",
+    "variants": [
+      {
+        "label": "450 g",
+        "reference": "LW0063",
+        "ean": "7898556752992",
+        "priceCents": 1130,
+        "unitsPerBox": 12,
+        "image": "mascara-umectante-lowell-cacho-magico.webp"
+      },
+      {
+        "label": "240 g",
+        "reference": "LW0067",
+        "ean": "7898556754354",
+        "priceCents": 854,
+        "unitsPerBox": 12,
+        "image": "mascara-umectante-lowell-cacho-magico.webp"
+      }
+    ]
+  },
+  {
+    "line": "Lowell Cacho Mágico",
+    "category": "styling",
+    "name": "Gelatina Modeladora Lowell Cacho Mágico",
+    "variants": [
+      {
+        "label": "450 g",
+        "reference": "LW0064",
+        "ean": "7898556752985",
+        "priceCents": 1130,
+        "unitsPerBox": 12,
+        "image": "gelatina-modeladora-lowell-cacho-magico.webp"
+      },
+      {
+        "label": "240 g",
+        "reference": "LW0068",
+        "ean": "7898556754361",
+        "priceCents": 854,
+        "unitsPerBox": 12,
+        "image": "gelatina-modeladora-lowell-cacho-magico.webp"
+      }
+    ]
+  },
+  {
+    "line": "Lowell Cacho Mágico",
+    "category": "styling",
+    "name": "Fluido Ativador Lowell Cacho Mágico",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "LW0069",
+        "ean": "7898556752947",
+        "priceCents": 1077,
+        "unitsPerBox": 12,
+        "image": "fluido-ativador-lowell-cacho-magico.webp"
+      }
+    ]
+  },
+  {
+    "line": "Lowell Cacho Mágico",
+    "category": "tratamento-cuidado",
+    "name": "Óleo Umectante Cacho Mágico",
+    "variants": [
+      {
+        "label": "60 ml",
+        "reference": "LW0070",
+        "ean": "7898556752954",
+        "priceCents": 752,
+        "unitsPerBox": 12,
+        "image": "oleo-umectante-cacho-magico.webp"
+      }
+    ]
+  },
+  {
+    "line": "Lowell Pro Violet",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Lowell Violet",
+    "variants": [
+      {
+        "label": "240 ml",
+        "reference": "LW0091",
+        "ean": "7898556752374",
+        "priceCents": 833,
+        "unitsPerBox": 12,
+        "image": "shampoo-lowell-violet.webp"
+      }
+    ]
+  },
+  {
+    "line": "Lowell Pro Violet",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Lowell Violet",
+    "variants": [
+      {
+        "label": "200 g",
+        "reference": "LW0092",
+        "ean": "7898556752343",
+        "priceCents": 833,
+        "unitsPerBox": 12,
+        "image": "mascara-lowell-violet.webp"
+      }
+    ]
+  },
+  {
+    "line": "Lowell Pro Silver Slim",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Lowell Silver Slim",
+    "variants": [
+      {
+        "label": "240 ml",
+        "reference": "LW0101",
+        "ean": "7898556750165",
+        "priceCents": 955,
+        "unitsPerBox": 12,
+        "image": "shampoo-lowell-silver-slim.webp"
+      }
+    ]
+  },
+  {
+    "line": "Lowell Pro Silver Slim",
+    "category": "tratamento-cuidado",
+    "name": "Condicionador Lowell Silver",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "LW0102",
+        "ean": "7898556750196",
+        "priceCents": 955,
+        "unitsPerBox": 12,
+        "image": "condicionador-lowell-silver.webp"
+      }
+    ]
+  },
+  {
+    "line": "Lowell Blinda Cor",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Blinda Cor",
+    "variants": [
+      {
+        "label": "240 ml",
+        "reference": "LW0121",
+        "ean": "7898556756747",
+        "priceCents": 1130,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Lowell Blinda Cor",
+    "category": "tratamento-cuidado",
+    "name": "Condicionador Blinda Cor",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "LW0122",
+        "ean": "7898556756761",
+        "priceCents": 1130,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Lowell Blinda Cor",
+    "category": "tratamento-cuidado",
+    "name": "Leave-In Blinda Cor",
+    "variants": [
+      {
+        "label": "120 ml",
+        "reference": "LW0123",
+        "ean": "7898556756778",
+        "priceCents": 1130,
+        "unitsPerBox": 40
+      }
+    ]
+  },
+  {
+    "line": "Lowell Blinda Cor",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Blinda Cor",
+    "variants": [
+      {
+        "label": "240 ml",
+        "reference": "LW0124",
+        "ean": "7898556756785",
+        "priceCents": 1130,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Higienizando a Juba",
+    "variants": [
+      {
+        "label": "500 ml",
+        "reference": "WD0001",
+        "ean": "7898623241046",
+        "priceCents": 1240,
+        "unitsPerBox": 6,
+        "image": "shampoo-higienizando-a-juba.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba",
+    "category": "tratamento-cuidado",
+    "name": "Co Wash Juba",
+    "variants": [
+      {
+        "label": "500 ml",
+        "reference": "WD0002",
+        "ean": "7898623240858",
+        "priceCents": 1293,
+        "unitsPerBox": 6,
+        "image": "co-wash-juba.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba",
+    "category": "tratamento-cuidado",
+    "name": "Condicionador Hidratante Juba",
+    "variants": [
+      {
+        "label": "500 ml",
+        "reference": "WD0002C",
+        "ean": "7898623242012",
+        "priceCents": 1240,
+        "unitsPerBox": 6,
+        "image": "condicionador-hidratante-juba.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba",
+    "category": "styling",
+    "name": "Creme de Pentear Ondulando a Juba",
+    "variants": [
+      {
+        "label": "500 ml",
+        "reference": "WD0003",
+        "ean": "7898623241435",
+        "priceCents": 1240,
+        "unitsPerBox": 6,
+        "image": "creme-de-pentear-ondulando-a-juba.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba",
+    "category": "styling",
+    "name": "Creme de Pentear Encaracolando a Juba",
+    "variants": [
+      {
+        "label": "500 ml",
+        "reference": "WD0004",
+        "ean": "7898623240827",
+        "priceCents": 1240,
+        "unitsPerBox": 6,
+        "image": "creme-de-pentear-encaracolando-a-juba.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba",
+    "category": "styling",
+    "name": "Creme de Pentear Encrespando a Juba",
+    "variants": [
+      {
+        "label": "500 ml",
+        "reference": "WD0005",
+        "ean": "7898623240834",
+        "priceCents": 1240,
+        "unitsPerBox": 6,
+        "image": "creme-de-pentear-encrespando-a-juba.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Hidro-Nutritiva Juba",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "WD0006",
+        "ean": "7898623241695",
+        "priceCents": 1260,
+        "unitsPerBox": 6,
+        "image": "mascara-hidro-nutritiva-juba.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Reparação Juba",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "WD0006R",
+        "ean": "7898623243248",
+        "priceCents": 1260,
+        "unitsPerBox": 6,
+        "image": "mascara-reparacao-juba.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Butter Oil Juba",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "WD0006N",
+        "ean": "7898623242883",
+        "priceCents": 1260,
+        "unitsPerBox": 6,
+        "image": "mascara-butter-oil-juba.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba",
+    "category": "styling",
+    "name": "Geleia Seladora Modelando a Juba",
+    "variants": [
+      {
+        "label": "300 g",
+        "reference": "WD0007",
+        "ean": "7898623241237",
+        "priceCents": 805,
+        "unitsPerBox": 6,
+        "image": "geleia-seladora-modelando-a-juba.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba",
+    "category": "styling",
+    "name": "Mousse Criadora de Cachos Juba",
+    "variants": [
+      {
+        "label": "180 ml",
+        "reference": "WD0008",
+        "ean": "7898623240841",
+        "priceCents": 1037,
+        "unitsPerBox": 6,
+        "image": "mousse-criadora-de-cachos-juba.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba",
+    "category": "tratamento-cuidado",
+    "name": "Acidificante Juba",
+    "variants": [
+      {
+        "label": "500 ml",
+        "reference": "WD0009",
+        "ean": "7898623243231",
+        "priceCents": 1260,
+        "unitsPerBox": 6,
+        "image": "acidificante-juba.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba",
+    "category": "tratamento-cuidado",
+    "name": "Revitalizando a Juba Bruma",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "WD0010",
+        "ean": "7898623241541",
+        "priceCents": 854,
+        "unitsPerBox": 6,
+        "image": "revitalizando-a-juba-bruma.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba",
+    "category": "styling",
+    "name": "Gelatina Ativando a Juba Fortalecedora",
+    "variants": [
+      {
+        "label": "300 g",
+        "reference": "WD0091",
+        "ean": "7898623244160",
+        "priceCents": 854,
+        "unitsPerBox": 6,
+        "image": "gelatina-ativando-a-juba-fortalecedora.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba",
+    "category": "styling",
+    "name": "Gelatina Ativando a Juba Super-Hidratante",
+    "variants": [
+      {
+        "label": "300 g",
+        "reference": "WD0092",
+        "ean": "7898623244146",
+        "priceCents": 854,
+        "unitsPerBox": 6,
+        "image": "gelatina-ativando-a-juba-super-hidratante.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba",
+    "category": "styling",
+    "name": "Gelatina Estilizando a Juba Superdefinição",
+    "variants": [
+      {
+        "label": "300 g",
+        "reference": "WD0093",
+        "ean": "7898623244221",
+        "priceCents": 854,
+        "unitsPerBox": 6,
+        "image": "gelatina-estilizando-a-juba-superdefinicao.webp"
+      },
+      {
+        "label": "500 g",
+        "reference": "WD0094",
+        "ean": "7898623244177",
+        "priceCents": 1260,
+        "unitsPerBox": 6,
+        "image": "gelatina-estilizando-a-juba-superdefinicao.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba",
+    "category": "styling",
+    "name": "Gelatina Modelando a Juba Supervolume",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "WD0095",
+        "ean": "7898623244207",
+        "priceCents": 1260,
+        "unitsPerBox": 6,
+        "image": "gelatina-modelando-a-juba-supervolume.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba",
+    "category": "tratamento-cuidado",
+    "name": "Butter Oil Juba Fortalecedora",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "WD0096",
+        "ean": "7898623244108",
+        "priceCents": 1260,
+        "unitsPerBox": 6,
+        "image": "butter-oil-juba-fortalecedora.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba",
+    "category": "tratamento-cuidado",
+    "name": "Butter Oil Juba Super-Hidratante",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "WD0097",
+        "ean": "7898623244115",
+        "priceCents": 1260,
+        "unitsPerBox": 6,
+        "image": "butter-oil-juba-super-hidratante.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba",
+    "category": "tratamento-cuidado",
+    "name": "Butter Oil Juba Umectação Intensa",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "WD0098",
+        "ean": "7898623244139",
+        "priceCents": 1260,
+        "unitsPerBox": 6,
+        "image": "butter-oil-juba-umectacao-intensa.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba",
+    "category": "tratamento-cuidado",
+    "name": "Butter Oil Juba Antiporosidade",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "WD0099",
+        "ean": "7898623244122",
+        "priceCents": 1260,
+        "unitsPerBox": 6,
+        "image": "butter-oil-juba-antiporosidade.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Jubinha",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Higienizando a Jubinha",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "WD0061",
+        "ean": "7898623243095",
+        "priceCents": 935,
+        "unitsPerBox": 6,
+        "image": "shampoo-higienizando-a-jubinha.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Jubinha",
+    "category": "tratamento-cuidado",
+    "name": "Condicionador Hidratante a Jubinha",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "WD0062",
+        "ean": "7898623243101",
+        "priceCents": 935,
+        "unitsPerBox": 6,
+        "image": "condicionador-hidratante-a-jubinha.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Jubinha",
+    "category": "styling",
+    "name": "Creme para Pentear Finalizando a Jubinha - Efeito Pesadinho",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "WD0063",
+        "ean": "7898623243118",
+        "priceCents": 935,
+        "unitsPerBox": 6,
+        "image": "creme-para-pentear-finalizando-a-jubinha-efeito-pesadinho.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Jubinha",
+    "category": "styling",
+    "name": "Creme para Pentear Finalizando a Jubinha - Efeito Levinho",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "WD0064",
+        "ean": "7898623243125",
+        "priceCents": 935,
+        "unitsPerBox": 6,
+        "image": "creme-para-pentear-finalizando-a-jubinha-efeito-levinho.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Jubinha",
+    "category": "styling",
+    "name": "Gelatinha Capilar Modelando a Jubinha",
+    "variants": [
+      {
+        "label": "300 g",
+        "reference": "WD0065",
+        "ean": "7898623243132",
+        "priceCents": 935,
+        "unitsPerBox": 6,
+        "image": "gelatinha-capilar-modelando-a-jubinha.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Jubinha",
+    "category": "tratamento-cuidado",
+    "name": "Spray Desembaraçante Penteando a Jubinha",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "WD0066",
+        "ean": "7898623243149",
+        "priceCents": 935,
+        "unitsPerBox": 6,
+        "image": "spray-desembaracante-penteando-a-jubinha.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba Transição Capilar",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Transição Capilar Juba",
+    "variants": [
+      {
+        "label": "500 ml",
+        "reference": "WD0071",
+        "ean": "7898623243514",
+        "priceCents": 1260,
+        "unitsPerBox": 6,
+        "image": "shampoo-transicao-capilar-juba.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba Transição Capilar",
+    "category": "tratamento-cuidado",
+    "name": "Condicionador Transição Capilar Juba",
+    "variants": [
+      {
+        "label": "500 ml",
+        "reference": "WD0072",
+        "ean": "7898623243521",
+        "priceCents": 1260,
+        "unitsPerBox": 6,
+        "image": "condicionador-transicao-capilar-juba.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba Transição Capilar",
+    "category": "styling",
+    "name": "Creme para Pentear Transição Capilar Juba - Textura Leve",
+    "variants": [
+      {
+        "label": "500 ml",
+        "reference": "WD0073",
+        "ean": "7898623243538",
+        "priceCents": 1260,
+        "unitsPerBox": 6,
+        "image": "creme-para-pentear-transicao-capilar-juba-textura-leve.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba Transição Capilar",
+    "category": "styling",
+    "name": "Creme para Pentear Transição Capilar Juba - Textura Densa",
+    "variants": [
+      {
+        "label": "500 ml",
+        "reference": "WD0074",
+        "ean": "7898623243545",
+        "priceCents": 1260,
+        "unitsPerBox": 6,
+        "image": "creme-para-pentear-transicao-capilar-juba-textura-densa.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba Transição Capilar",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Transição Capilar Juba",
+    "variants": [
+      {
+        "label": "500 g",
+        "reference": "WD0075",
+        "ean": "7898623243552",
+        "priceCents": 1260,
+        "unitsPerBox": 6,
+        "image": "mascara-transicao-capilar-juba.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Juba Transição Capilar",
+    "category": "tratamento-cuidado",
+    "name": "Tónico Transição Capilar Juba",
+    "variants": [
+      {
+        "label": "120 ml",
+        "reference": "WD0076",
+        "ean": "7898623243569",
+        "priceCents": 1049,
+        "unitsPerBox": 6,
+        "image": "tonico-transicao-capilar-juba.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Blindando a Juba",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Blindando a Juba",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "WD0111",
+        "ean": "7898623244443",
+        "priceCents": 1130,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Blindando a Juba",
+    "category": "tratamento-cuidado",
+    "name": "Condicionador Blindando a Juba",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "WD0112",
+        "ean": "7898623244450",
+        "priceCents": 1130,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Blindando a Juba",
+    "category": "styling",
+    "name": "Creme para Pentear Blindando a Juba",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "WD0113",
+        "ean": "7898623244474",
+        "priceCents": 1179,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Blindando a Juba",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Blindando a Juba",
+    "variants": [
+      {
+        "label": "300 g",
+        "reference": "WD0114",
+        "ean": "7898623244467",
+        "priceCents": 1130,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Blindando a Juba",
+    "category": "styling",
+    "name": "Pudding Ativador Blindando a Juba",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "WD0115",
+        "ean": "7898623244481",
+        "priceCents": 1130,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Blindando a Juba",
+    "category": "tratamento-cuidado",
+    "name": "Óleo Nutritivo Blindando a Juba",
+    "variants": [
+      {
+        "label": "60 ml",
+        "reference": "WD0116",
+        "ean": "7898623244498",
+        "priceCents": 1130,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Phytomanga",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Reparador Phytomanga",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "WD0011",
+        "ean": "7898623240322",
+        "priceCents": 805,
+        "unitsPerBox": 6,
+        "image": "shampoo-reparador-phytomanga.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Phytomanga",
+    "category": "tratamento-cuidado",
+    "name": "Condicionador Reparador Phytomanga",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "WD0012",
+        "ean": "7898623240339",
+        "priceCents": 805,
+        "unitsPerBox": 6,
+        "image": "condicionador-reparador-phytomanga.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Phytomanga",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Nutritiva Phytomanga",
+    "variants": [
+      {
+        "label": "300 g",
+        "reference": "WD0013",
+        "ean": "7898623241732",
+        "priceCents": 805,
+        "unitsPerBox": 6,
+        "image": "mascara-nutritiva-phytomanga.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Phytomanga",
+    "category": "styling",
+    "name": "Gelatina Ativadora Ultra Nutritiva Phytomanga",
+    "variants": [
+      {
+        "label": "300 g",
+        "reference": "WD0014",
+        "ean": "7898623244184",
+        "priceCents": 805,
+        "unitsPerBox": 6,
+        "image": "gelatina-ativadora-ultra-nutritiva-phytomanga.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Phytomanga",
+    "category": "tratamento-cuidado",
+    "name": "Butter Oil Ultra Nutritiva Phytomanga",
+    "variants": [
+      {
+        "label": "300 g",
+        "reference": "WD0015",
+        "ean": "7898623244047",
+        "priceCents": 805,
+        "unitsPerBox": 6,
+        "image": "butter-oil-ultra-nutritiva-phytomanga.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Sete Óleos",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Nutritivo Sete Óleos",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "WD0021",
+        "ean": "7898623240094",
+        "priceCents": 805,
+        "unitsPerBox": 6,
+        "image": "shampoo-nutritivo-sete-oleos.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Sete Óleos",
+    "category": "tratamento-cuidado",
+    "name": "Condicionador Nutritivo Sete Óleos",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "WD0022",
+        "ean": "7898623240100",
+        "priceCents": 805,
+        "unitsPerBox": 6,
+        "image": "condicionador-nutritivo-sete-oleos.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Sete Óleos",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Nutritiva Sete Óleos",
+    "variants": [
+      {
+        "label": "300 g",
+        "reference": "WD0023",
+        "ean": "7898623241725",
+        "priceCents": 854,
+        "unitsPerBox": 6,
+        "image": "mascara-nutritiva-sete-oleos.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Operação Resgate",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Reconstrutor Operação Resgate",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "WD0031",
+        "ean": "7898623241053",
+        "priceCents": 886,
+        "unitsPerBox": 6,
+        "image": "shampoo-reconstrutor-operacao-resgate.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Operação Resgate",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Reconstrutor Operação Resgate",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "WD0032",
+        "ean": "7898623240681",
+        "priceCents": 886,
+        "unitsPerBox": 6,
+        "image": "mascara-reconstrutor-operacao-resgate.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Operação Resgate",
+    "category": "tratamento-cuidado",
+    "name": "Leave-In Operação Resgate",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "WD0033",
+        "ean": "7898623241060",
+        "priceCents": 772,
+        "unitsPerBox": 6,
+        "image": "leave-in-operacao-resgate.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Banho de Colágeno",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Banho de Colágeno",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "WD0041",
+        "ean": "7898623241886",
+        "priceCents": 805,
+        "unitsPerBox": 6,
+        "image": "shampoo-banho-de-colageno.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Banho de Colágeno",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Banho de Colágeno",
+    "variants": [
+      {
+        "label": "280 ml",
+        "reference": "WD0042",
+        "ean": "7898623241183",
+        "priceCents": 805,
+        "unitsPerBox": 6,
+        "image": "mascara-banho-de-colageno.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Phyto Keratin",
+    "category": "tratamento-cuidado",
+    "name": "Carga de Queratina Phyto Keratin",
+    "variants": [
+      {
+        "label": "250 ml",
+        "reference": "WD0051",
+        "ean": "7898623241893",
+        "priceCents": 805,
+        "unitsPerBox": 6,
+        "image": "carga-de-queratina-phyto-keratin.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Phyto Keratin",
+    "category": "tratamento-cuidado",
+    "name": "Queratina Líquida Phyto Keratin",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "WD0052",
+        "ean": "7898623241909",
+        "priceCents": 886,
+        "unitsPerBox": 6,
+        "image": "queratina-liquida-phyto-keratin.webp"
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Infusão 2.0",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Revitalizante Infusão 2.0",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "WD0081",
+        "ean": "7898623241664",
+        "priceCents": 935,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Infusão 2.0",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Revitalizante Infusão 2.0",
+    "variants": [
+      {
+        "label": "300 g",
+        "reference": "WD0082",
+        "ean": "7898623241671",
+        "priceCents": 935,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Infusão 2.0",
+    "category": "tratamento-cuidado",
+    "name": "Acidificante Controlo de pH Infusão 2.0",
+    "variants": [
+      {
+        "label": "300 g",
+        "reference": "WD0083",
+        "ean": "7898623241589",
+        "priceCents": 935,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Bond Gloss Repair",
+    "category": "tratamento-cuidado",
+    "name": "Shampoo Bond Gloss Repair",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "WD0101",
+        "ean": "7898623244375",
+        "priceCents": 935,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Bond Gloss Repair",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Lamelar Líquida Bond Gloss Repair",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "WD0102",
+        "ean": "7898623244382",
+        "priceCents": 1215,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Bond Gloss Repair",
+    "category": "tratamento-cuidado",
+    "name": "Leave-In 2 em 1 Bond Gloss Repair",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "WD0103",
+        "ean": "7898623244399",
+        "priceCents": 972,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Hair & Body Splash",
+    "category": "estetica-pele",
+    "name": "Hair & Body Splash Ipanema",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "WD0121",
+        "ean": "7898623244559",
+        "priceCents": 1049,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Widi Care Hair & Body Splash",
+    "category": "estetica-pele",
+    "name": "Hair & Body Splash Leblon",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "WD0122",
+        "ean": "7898623244566",
+        "priceCents": 1049,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Capicilin Ampolas",
+    "category": "tratamento-cuidado",
+    "name": "Ampola Tónico Anticaspa Capicilin",
+    "variants": [
+      {
+        "label": "Display 12 x 20 ml",
+        "reference": "CP0001",
+        "ean": "7896522035049",
+        "priceCents": 2878,
+        "unitsPerBox": 4,
+        "image": "ampola-tonico-anticaspa-capicilin.webp"
+      }
+    ]
+  },
+  {
+    "line": "Capicilin Ampolas",
+    "category": "tratamento-cuidado",
+    "name": "Ampola Tónico Antiqueda Capicilin",
+    "variants": [
+      {
+        "label": "Display 12 x 20 ml",
+        "reference": "CP0002",
+        "ean": "7896522035032",
+        "priceCents": 2878,
+        "unitsPerBox": 4,
+        "image": "ampola-tonico-antiqueda-capicilin.webp"
+      }
+    ]
+  },
+  {
+    "line": "Capicilin Ampolas",
+    "category": "tratamento-cuidado",
+    "name": "Ampola Tónico Cresce Forte Capicilin",
+    "variants": [
+      {
+        "label": "Display 12 x 20 ml",
+        "reference": "CP0003",
+        "ean": "7896522035056",
+        "priceCents": 2878,
+        "unitsPerBox": 4,
+        "image": "ampola-tonico-cresce-forte-capicilin.webp"
+      }
+    ]
+  },
+  {
+    "line": "Capicilin Ampolas",
+    "category": "tratamento-cuidado",
+    "name": "Ampola Tónico Fortalecedor Capicilin",
+    "variants": [
+      {
+        "label": "Display 12 x 20 ml",
+        "reference": "CP0004",
+        "ean": "7896522037869",
+        "priceCents": 2878,
+        "unitsPerBox": 4,
+        "image": "ampola-tonico-fortalecedor-capicilin.webp"
+      }
+    ]
+  },
+  {
+    "line": "Capicilin Ampolas",
+    "category": "tratamento-cuidado",
+    "name": "Ampola Tónico Jaborandi Capicilin",
+    "variants": [
+      {
+        "label": "Display 12 x 20 ml",
+        "reference": "CP0005",
+        "ean": "7896522035070",
+        "priceCents": 2878,
+        "unitsPerBox": 4,
+        "image": "ampola-tonico-jaborandi-capicilin.webp"
+      }
+    ]
+  },
+  {
+    "line": "Capicilin Ampolas",
+    "category": "tratamento-cuidado",
+    "name": "Ampola Violeta Desamarelador Capicilin",
+    "variants": [
+      {
+        "label": "Display 12 x 20 ml",
+        "reference": "CP0006",
+        "ean": "7896522033960",
+        "priceCents": 2878,
+        "unitsPerBox": 4,
+        "image": "ampola-violeta-desamarelador-capicilin.webp"
+      }
+    ]
+  },
+  {
+    "line": "Capicilin Ampolas",
+    "category": "tratamento-cuidado",
+    "name": "Ampola Óleo de Coco Capicilin",
+    "variants": [
+      {
+        "label": "Display 12 x 13 ml",
+        "reference": "CP0007",
+        "ean": "7896522041088",
+        "priceCents": 2878,
+        "unitsPerBox": 4,
+        "image": "ampola-oleo-de-coco-capicilin.webp"
+      }
+    ]
+  },
+  {
+    "line": "Capicilin Ampolas",
+    "category": "tratamento-cuidado",
+    "name": "Ampola Babosa Capicilin",
+    "variants": [
+      {
+        "label": "Display 12 x 20 ml",
+        "reference": "CP0008",
+        "ean": "7896522037005",
+        "priceCents": 2878,
+        "unitsPerBox": 4,
+        "image": "ampola-babosa-capicilin.webp"
+      }
+    ]
+  },
+  {
+    "line": "Capicilin Ampolas",
+    "category": "tratamento-cuidado",
+    "name": "Ampola Super Bomba Capicilin",
+    "variants": [
+      {
+        "label": "Display 12 x 20 ml",
+        "reference": "CP0009",
+        "ean": "7896522033670",
+        "priceCents": 2878,
+        "unitsPerBox": 4,
+        "image": "ampola-super-bomba-capicilin.webp"
+      }
+    ]
+  },
+  {
+    "line": "Capicilin Finalizadores",
+    "category": "tratamento-cuidado",
+    "name": "Queratina Líquida Capicilin",
+    "variants": [
+      {
+        "label": "120 ml",
+        "reference": "CP0010",
+        "ean": "7896522038071",
+        "priceCents": 691,
+        "unitsPerBox": 12,
+        "image": "queratina-liquida-capicilin.webp"
+      }
+    ]
+  },
+  {
+    "line": "Capicilin Finalizadores",
+    "category": "tratamento-cuidado",
+    "name": "Sérum SOS Cicatrihelp Capicilin",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "CP0011",
+        "ean": "7896522038095",
+        "priceCents": 772,
+        "unitsPerBox": 12,
+        "image": "serum-sos-cicatrihelp-capicilin.webp"
+      }
+    ]
+  },
+  {
+    "line": "Capicilin Finalizadores",
+    "category": "tratamento-cuidado",
+    "name": "Selagem Gradativa Brasileira Capicilin",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "CP0012",
+        "ean": "7896522038200",
+        "priceCents": 772,
+        "unitsPerBox": 9,
+        "image": "selagem-gradativa-brasileira-capicilin.webp"
+      }
+    ]
+  },
+  {
+    "line": "Casco de Cavalo Professional Nail Care",
+    "category": "unhas-pestanas",
+    "name": "Base Fortalecedora com Vitamina B5 e Mirra",
+    "variants": [
+      {
+        "label": "8 ml",
+        "reference": "CC0001",
+        "ean": "7898583471293",
+        "priceCents": 366,
+        "unitsPerBox": 12,
+        "image": "base-fortalecedora-com-vitamina-b5-e-mirra.webp"
+      }
+    ]
+  },
+  {
+    "line": "Casco de Cavalo Professional Nail Care",
+    "category": "unhas-pestanas",
+    "name": "Base Endurecedora com Cálcio e D-Pantenol",
+    "variants": [
+      {
+        "label": "8 ml",
+        "reference": "CC0002",
+        "ean": "7898583471194",
+        "priceCents": 366,
+        "unitsPerBox": 12,
+        "image": "base-endurecedora-com-calcio-e-d-pantenol.webp"
+      }
+    ]
+  },
+  {
+    "line": "Casco de Cavalo Professional Nail Care",
+    "category": "unhas-pestanas",
+    "name": "Óleo de Cravo",
+    "variants": [
+      {
+        "label": "8 ml",
+        "reference": "CC0003",
+        "ean": "7898583471996",
+        "priceCents": 402,
+        "unitsPerBox": 12,
+        "image": "oleo-de-cravo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Casco de Cavalo Professional Nail Care",
+    "category": "unhas-pestanas",
+    "name": "Vitalizante Extra Forte",
+    "variants": [
+      {
+        "label": "8 ml",
+        "reference": "CC0004",
+        "ean": "7898583471897",
+        "priceCents": 366,
+        "unitsPerBox": 12,
+        "image": "vitalizante-extra-forte.webp"
+      }
+    ]
+  },
+  {
+    "line": "Casco de Cavalo Professional Nail Care",
+    "category": "unhas-pestanas",
+    "name": "Base Pró-Crescimento c/ Queratina e Mirra",
+    "variants": [
+      {
+        "label": "8 ml",
+        "reference": "CC0005",
+        "ean": "7898583471590",
+        "priceCents": 386,
+        "unitsPerBox": 12,
+        "image": "base-pro-crescimento-c-queratina-e-mirra.webp"
+      }
+    ]
+  },
+  {
+    "line": "Casco de Cavalo Professional Nail Care",
+    "category": "unhas-pestanas",
+    "name": "Base Pró-Recuperação c/ Óleo Melaleuca e Vitamina E",
+    "variants": [
+      {
+        "label": "8 ml",
+        "reference": "CC0006",
+        "ean": "7898583471798",
+        "priceCents": 386,
+        "unitsPerBox": 12,
+        "image": "base-pro-recuperacao-c-oleo-melaleuca-e-vitamina-e.webp"
+      }
+    ]
+  },
+  {
+    "line": "Casco de Cavalo Professional Nail Care",
+    "category": "unhas-pestanas",
+    "name": "Base Pró-Fortalecimento Argan e Vitamina B5",
+    "variants": [
+      {
+        "label": "8 ml",
+        "reference": "CC0007",
+        "ean": "7898583471699",
+        "priceCents": 386,
+        "unitsPerBox": 12,
+        "image": "base-pro-fortalecimento-argan-e-vitamina-b5.webp"
+      }
+    ]
+  },
+  {
+    "line": "Casco de Cavalo Professional Nail Care",
+    "category": "unhas-pestanas",
+    "name": "Amolecedor Cutículas Banana Tropical",
+    "variants": [
+      {
+        "label": "30 ml",
+        "reference": "CC0008",
+        "ean": "7898583474294",
+        "priceCents": 366,
+        "unitsPerBox": 12,
+        "image": "amolecedor-cuticulas-banana-tropical.webp"
+      }
+    ]
+  },
+  {
+    "line": "Casco de Cavalo Professional Nail Care",
+    "category": "unhas-pestanas",
+    "name": "Amolecedor Verniz Banana Tropical",
+    "variants": [
+      {
+        "label": "30 ml",
+        "reference": "CC0009",
+        "ean": "7898583474096",
+        "priceCents": 366,
+        "unitsPerBox": 12,
+        "image": "amolecedor-verniz-banana-tropical.webp"
+      }
+    ]
+  },
+  {
+    "line": "Casco de Cavalo Professional Nail Care",
+    "category": "unhas-pestanas",
+    "name": "Luvas Kit Express Manicure Casco de Cavalo",
+    "variants": [
+      {
+        "reference": "CC0010",
+        "ean": "7898583475093",
+        "priceCents": 142,
+        "unitsPerBox": 150,
+        "image": "luvas-kit-express-manicure-casco-de-cavalo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Casco de Cavalo Professional Nail Care",
+    "category": "unhas-pestanas",
+    "name": "Sapatilhas Kit Express Pedicure Casco de Cavalo",
+    "variants": [
+      {
+        "reference": "CC0011",
+        "ean": "7898583475192",
+        "priceCents": 142,
+        "unitsPerBox": 150,
+        "image": "sapatilhas-kit-express-pedicure-casco-de-cavalo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Casco de Cavalo Professional Nail Care",
+    "category": "unhas-pestanas",
+    "name": "Base Niveladora Casco Cavalo Trop Care",
+    "variants": [
+      {
+        "label": "8 ml",
+        "reference": "CC0012",
+        "ean": "7898583472290",
+        "priceCents": 386,
+        "unitsPerBox": 12,
+        "image": "base-niveladora-casco-cavalo-trop-care.webp"
+      }
+    ]
+  },
+  {
+    "line": "Casco de Cavalo Professional Nail Care",
+    "category": "unhas-pestanas",
+    "name": "Nutre Unhas Casco Cavalo Trop Care",
+    "variants": [
+      {
+        "label": "9 ml",
+        "reference": "CC0013",
+        "ean": "7898583473396",
+        "priceCents": 402,
+        "unitsPerBox": 12,
+        "image": "nutre-unhas-casco-cavalo-trop-care.webp"
+      }
+    ]
+  },
+  {
+    "line": "Casco de Cavalo Professional Nail Care",
+    "category": "unhas-pestanas",
+    "name": "Cutícula Repair Casco Cavalo Trop Care",
+    "variants": [
+      {
+        "label": "9 ml",
+        "reference": "CC0014",
+        "ean": "7898583473297",
+        "priceCents": 402,
+        "unitsPerBox": 12,
+        "image": "cuticula-repair-casco-cavalo-trop-care.webp"
+      }
+    ]
+  },
+  {
+    "line": "Casco de Cavalo Professional Nail Care",
+    "category": "unhas-pestanas",
+    "name": "Kit Selagem das Unhas Casco Cavalo Trop Care",
+    "variants": [
+      {
+        "label": "2 x 9 ml",
+        "reference": "CC0015",
+        "ean": "7898583473495",
+        "priceCents": 752,
+        "unitsPerBox": 12,
+        "image": "kit-selagem-das-unhas-casco-cavalo-trop-care.webp"
+      }
+    ]
+  },
+  {
+    "line": "Johnnie Black",
+    "category": "barbearia",
+    "name": "Shampoo 3 em 1 Cabelo, Barba e Corpo",
+    "variants": [
+      {
+        "label": "240 ml",
+        "reference": "J0001",
+        "ean": "7898449220829",
+        "priceCents": 805,
+        "unitsPerBox": 24,
+        "image": "shampoo-3-em-1-cabelo-barba-e-corpo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Johnnie Black",
+    "category": "barbearia",
+    "name": "Condicionador Efeito Refrescante",
+    "variants": [
+      {
+        "label": "180 ml",
+        "reference": "J0003",
+        "ean": "7898449220843",
+        "priceCents": 854,
+        "unitsPerBox": 12,
+        "image": "condicionador-efeito-refrescante.webp"
+      }
+    ]
+  },
+  {
+    "line": "Johnnie Black",
+    "category": "barbearia",
+    "name": "Creme Hidratante Barba (Beard Moisturising)",
+    "variants": [
+      {
+        "label": "180 ml",
+        "reference": "J0004",
+        "ean": "7898449220867",
+        "priceCents": 1016,
+        "unitsPerBox": 12,
+        "image": "creme-hidratante-barba-beard-moisturising.webp"
+      },
+      {
+        "label": "500 ml",
+        "reference": "J0008",
+        "ean": "7898449221086",
+        "priceCents": 1455,
+        "unitsPerBox": 9,
+        "image": "creme-hidratante-barba-beard-moisturising.webp"
+      }
+    ]
+  },
+  {
+    "line": "Johnnie Black",
+    "category": "barbearia",
+    "name": "Óleo Barba (Beard Oil)",
+    "variants": [
+      {
+        "label": "30 ml",
+        "reference": "J0005",
+        "ean": "7898449220966",
+        "priceCents": 724,
+        "unitsPerBox": 24,
+        "image": "oleo-barba-beard-oil.webp"
+      }
+    ]
+  },
+  {
+    "line": "Johnnie Black",
+    "category": "barbearia",
+    "name": "Creme de Barbear (Shave Cream)",
+    "variants": [
+      {
+        "label": "180 g",
+        "reference": "J0006",
+        "ean": "7898449220850",
+        "priceCents": 1211,
+        "unitsPerBox": 12,
+        "image": "creme-de-barbear-shave-cream.webp"
+      },
+      {
+        "label": "500 ml",
+        "reference": "J0009",
+        "ean": "7898449221246",
+        "priceCents": 1667,
+        "unitsPerBox": 9,
+        "image": "creme-de-barbear-shave-cream.webp"
+      }
+    ]
+  },
+  {
+    "line": "Johnnie Black",
+    "category": "barbearia",
+    "name": "Pomada/Cera Mate (Matte Pomade)",
+    "variants": [
+      {
+        "label": "77 g",
+        "reference": "J0007",
+        "ean": "7898449220898",
+        "priceCents": 805,
+        "unitsPerBox": 24,
+        "image": "pomada-cera-mate-matte-pomade.webp"
+      },
+      {
+        "label": "150 g",
+        "reference": "J0010",
+        "ean": "7898449221291",
+        "priceCents": 1211,
+        "unitsPerBox": 24,
+        "image": "pomada-cera-mate-matte-pomade.webp"
+      }
+    ]
+  },
+  {
+    "line": "Johnnie Black",
+    "category": "barbearia",
+    "name": "Pomada Modeladora Shake It Up",
+    "variants": [
+      {
+        "label": "77 g",
+        "reference": "J0011",
+        "priceCents": 805,
+        "unitsPerBox": 24,
+        "image": "pomada-modeladora-shake-it-up.webp"
+      },
+      {
+        "label": "150 g",
+        "reference": "J0012",
+        "ean": "7898449221284",
+        "priceCents": 1211,
+        "unitsPerBox": 24,
+        "image": "pomada-modeladora-shake-it-up.webp"
+      }
+    ]
+  },
+  {
+    "line": "Johnnie Black",
+    "category": "barbearia",
+    "name": "Pó Modelador Snow Flakes",
+    "variants": [
+      {
+        "label": "4,5 g",
+        "reference": "J0015",
+        "ean": "7898449221154",
+        "priceCents": 809,
+        "unitsPerBox": 48,
+        "image": "po-modelador-snow-flakes.webp"
+      }
+    ]
+  },
+  {
+    "line": "Johnnie Black",
+    "category": "barbearia",
+    "name": "Shampoo Iceberg",
+    "variants": [
+      {
+        "label": "500 ml",
+        "reference": "J0016",
+        "ean": "7898449221352",
+        "priceCents": 1341,
+        "unitsPerBox": 9,
+        "image": "shampoo-iceberg.webp"
+      }
+    ]
+  },
+  {
+    "line": "Johnnie Black",
+    "category": "barbearia",
+    "name": "Gel de Barbear (Shave Gel)",
+    "variants": [
+      {
+        "label": "180 ml",
+        "reference": "J0017",
+        "ean": "7898449221307",
+        "priceCents": 1049,
+        "unitsPerBox": 12,
+        "image": "gel-de-barbear-shave-gel.webp"
+      },
+      {
+        "label": "500 ml",
+        "reference": "J0018",
+        "ean": "7898449221314",
+        "priceCents": 1443,
+        "unitsPerBox": 9,
+        "image": "gel-de-barbear-shave-gel.webp"
+      }
+    ]
+  },
+  {
+    "line": "Johnnie Black",
+    "category": "barbearia",
+    "name": "Grooming Tonic",
+    "variants": [
+      {
+        "label": "180 ml",
+        "reference": "J0019",
+        "ean": "7898449220287",
+        "priceCents": 935,
+        "unitsPerBox": 12,
+        "image": "grooming-tonic.webp"
+      }
+    ]
+  },
+  {
+    "line": "Marco Boni Thermal Ceramic Yellow",
+    "category": "aparelhos-acessorios",
+    "name": "Escova Profissional Thermal Ceramic Yellow",
+    "variants": [
+      {
+        "label": "12 mm",
+        "reference": "MB0001",
+        "ean": "7896025543362",
+        "priceCents": 1098,
+        "unitsPerBox": 12,
+        "image": "escova-profissional-thermal-ceramic-yellow.webp"
+      },
+      {
+        "label": "19 mm",
+        "reference": "MB0002",
+        "ean": "7896025543379",
+        "priceCents": 1179,
+        "unitsPerBox": 12,
+        "image": "escova-profissional-thermal-ceramic-yellow.webp"
+      },
+      {
+        "label": "28 mm",
+        "reference": "MB0003",
+        "ean": "7896025543386",
+        "priceCents": 1537,
+        "unitsPerBox": 12,
+        "image": "escova-profissional-thermal-ceramic-yellow.webp"
+      },
+      {
+        "label": "34 mm",
+        "reference": "MB0004",
+        "ean": "7896025543393",
+        "priceCents": 1618,
+        "unitsPerBox": 12,
+        "image": "escova-profissional-thermal-ceramic-yellow.webp"
+      }
+    ]
+  },
+  {
+    "line": "Marco Boni Thermal Ceramic Yellow",
+    "category": "aparelhos-acessorios",
+    "name": "Kit Promo 3 Escovas Thermal Ceramic + 1 Raquete Desembaraçante",
+    "variants": [
+      {
+        "reference": "MB0005",
+        "ean": "7896025536241",
+        "priceCents": 4057,
+        "unitsPerBox": 12,
+        "image": "kit-promo-3-escovas-thermal-ceramic-1-raquete-desembaracante.webp"
+      }
+    ]
+  },
+  {
+    "line": "Marco Boni Thermal Ceramic Orange",
+    "category": "aparelhos-acessorios",
+    "name": "Escova Profissional Thermal Ceramic Orange",
+    "variants": [
+      {
+        "label": "15 mm",
+        "reference": "MB0011",
+        "ean": "7896025536968",
+        "priceCents": 886,
+        "unitsPerBox": 12,
+        "image": "escova-profissional-thermal-ceramic-orange.webp"
+      },
+      {
+        "label": "25 mm",
+        "reference": "MB0012",
+        "ean": "7896025536982",
+        "priceCents": 1049,
+        "unitsPerBox": 12,
+        "image": "escova-profissional-thermal-ceramic-orange.webp"
+      },
+      {
+        "label": "34 mm",
+        "reference": "MB0013",
+        "ean": "7896025536975",
+        "priceCents": 1293,
+        "unitsPerBox": 12,
+        "image": "escova-profissional-thermal-ceramic-orange.webp"
+      }
+    ]
+  },
+  {
+    "line": "Marco Boni Escovas Uso Diário",
+    "category": "aparelhos-acessorios",
+    "name": "Escova Uso Diário Polvo",
+    "variants": [
+      {
+        "label": "Cores diversas",
+        "reference": "MB0021",
+        "ean": "7896025536432",
+        "priceCents": 447,
+        "unitsPerBox": 12,
+        "image": "escova-uso-diario-polvo.webp"
+      },
+      {
+        "label": "Rosa",
+        "reference": "MB0021R",
+        "ean": "7896025543423",
+        "priceCents": 447,
+        "unitsPerBox": 12,
+        "image": "escova-uso-diario-polvo.webp"
+      },
+      {
+        "label": "Verde",
+        "reference": "MB0021V",
+        "ean": "7896025543430",
+        "priceCents": 447,
+        "unitsPerBox": 12,
+        "image": "escova-uso-diario-polvo.webp"
+      },
+      {
+        "label": "Azul",
+        "reference": "MB0021A",
+        "ean": "7896025543447",
+        "priceCents": 447,
+        "unitsPerBox": 12,
+        "image": "escova-uso-diario-polvo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Marco Boni Escovas Uso Diário",
+    "category": "aparelhos-acessorios",
+    "name": "Escova Espiral",
+    "variants": [
+      {
+        "label": "Cores diversas",
+        "reference": "MB0022",
+        "ean": "7896025530232",
+        "priceCents": 528,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "Azul",
+        "reference": "MB0022A",
+        "ean": "7896025543560",
+        "priceCents": 528,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "Rosa",
+        "reference": "MB0022R",
+        "ean": "7896025543577",
+        "priceCents": 528,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Marco Boni Escovas Uso Diário",
+    "category": "aparelhos-acessorios",
+    "name": "Escova Espiral de Bolsa",
+    "variants": [
+      {
+        "label": "Cores diversas",
+        "reference": "MB0023",
+        "ean": "7896025531543",
+        "priceCents": 447,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "Dourada",
+        "reference": "MB0023D",
+        "ean": "7896025543584",
+        "priceCents": 447,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "Branca",
+        "reference": "MB0023B",
+        "ean": "7896025543591",
+        "priceCents": 447,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Marco Boni Escovas Uso Diário",
+    "category": "aparelhos-acessorios",
+    "name": "Escova Raquete Free Flex",
+    "variants": [
+      {
+        "label": "Cores diversas",
+        "reference": "MB0024",
+        "ean": "7896025539594",
+        "priceCents": 561,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "Roxa",
+        "reference": "MB0024R",
+        "ean": "7896025543409",
+        "priceCents": 561,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "Azul",
+        "reference": "MB0024A",
+        "ean": "7896025543416",
+        "priceCents": 561,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Marco Boni Escovas Uso Diário",
+    "category": "aparelhos-acessorios",
+    "name": "Escova Raquete Breeze",
+    "variants": [
+      {
+        "label": "Cores diversas",
+        "reference": "MB0025",
+        "ean": "7896025539990",
+        "priceCents": 447,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "Verde",
+        "reference": "MB0025V",
+        "ean": "7896025543607",
+        "priceCents": 447,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "Rosa",
+        "reference": "MB0025R",
+        "ean": "7896025543614",
+        "priceCents": 447,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Marco Boni Escovas Uso Diário",
+    "category": "aparelhos-acessorios",
+    "name": "Escova Oval Almofadada Ventilada Transparente Perolizada",
+    "variants": [
+      {
+        "label": "Cores diversas",
+        "reference": "MB0026",
+        "ean": "7896025507982",
+        "priceCents": 447,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "Rosa",
+        "reference": "MB0026R",
+        "ean": "7896025543454",
+        "priceCents": 447,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "Lilás",
+        "reference": "MB0026L",
+        "ean": "7896025543461",
+        "priceCents": 447,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Marco Boni Escovas Uso Diário",
+    "category": "aparelhos-acessorios",
+    "name": "Escova Raquete Almofadada Ventilada Transparente Perolizada",
+    "variants": [
+      {
+        "label": "2 cores",
+        "reference": "MB0027",
+        "ean": "7896025507999",
+        "priceCents": 528,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "Rosa",
+        "reference": "MB0027R",
+        "ean": "7896025543478",
+        "priceCents": 528,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "Lilás",
+        "reference": "MB0027L",
+        "ean": "7896025543485",
+        "priceCents": 528,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Marco Boni Escovas Uso Diário",
+    "category": "aparelhos-acessorios",
+    "name": "Escova c/ Corpo Cilíndrico Preta",
+    "variants": [
+      {
+        "reference": "MB0028",
+        "ean": "7896025543492",
+        "priceCents": 317,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Marco Boni Escovas Uso Diário",
+    "category": "aparelhos-acessorios",
+    "name": "Escova Curly Definidora",
+    "variants": [
+      {
+        "label": "Rosa",
+        "reference": "MB0029R",
+        "ean": "7896025545625",
+        "priceCents": 528,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "Bege",
+        "reference": "MB0029B",
+        "ean": "7896025545632",
+        "priceCents": 528,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Marco Boni Escovas Uso Diário",
+    "category": "aparelhos-acessorios",
+    "name": "Escova Desembaraçante Árvore",
+    "variants": [
+      {
+        "label": "Rosa",
+        "reference": "MB0030R",
+        "ean": "7896025545649",
+        "priceCents": 569,
+        "unitsPerBox": 12,
+        "image": "escova-desembaracante-arvore.webp"
+      },
+      {
+        "label": "Bege",
+        "reference": "MB0030B",
+        "ean": "7896025545656",
+        "priceCents": 569,
+        "unitsPerBox": 12,
+        "image": "escova-desembaracante-arvore.webp"
+      }
+    ]
+  },
+  {
+    "line": "Marco Boni Pentes",
+    "category": "aparelhos-acessorios",
+    "name": "Pente Profissional Carbono Cabo Pontiagudo e Dentes Finos Preto",
+    "variants": [
+      {
+        "reference": "MB0031",
+        "ean": "7896025543508",
+        "priceCents": 118,
+        "unitsPerBox": 12,
+        "image": "pente-profissional-carbono-cabo-pontiagudo-e-dentes-finos-preto.webp"
+      }
+    ]
+  },
+  {
+    "line": "Marco Boni Pentes",
+    "category": "aparelhos-acessorios",
+    "name": "Pente Profissional Carbono Barbeiro Tamanho Médio",
+    "variants": [
+      {
+        "label": "13 cm",
+        "reference": "MB0032",
+        "ean": "7896025543515",
+        "priceCents": 130,
+        "unitsPerBox": 12,
+        "image": "pente-profissional-carbono-barbeiro-tamanho-medio.webp"
+      }
+    ]
+  },
+  {
+    "line": "Marco Boni Pentes",
+    "category": "aparelhos-acessorios",
+    "name": "Pente Profissional c/ Cabo Pontiagudo Separador de Mechas",
+    "variants": [
+      {
+        "reference": "MB0033",
+        "ean": "7896025543522",
+        "priceCents": 118,
+        "unitsPerBox": 12,
+        "image": "pente-profissional-c-cabo-pontiagudo-separador-de-mechas.webp"
+      }
+    ]
+  },
+  {
+    "line": "Marco Boni Pentes",
+    "category": "aparelhos-acessorios",
+    "name": "Pente Profissional c/ Ponta de Metal",
+    "variants": [
+      {
+        "reference": "MB0034",
+        "ean": "7896025543539",
+        "priceCents": 236,
+        "unitsPerBox": 12,
+        "image": "pente-profissional-c-ponta-de-metal.webp"
+      }
+    ]
+  },
+  {
+    "line": "Marco Boni Pentes",
+    "category": "aparelhos-acessorios",
+    "name": "Pente Profissional c/ Dentes Espaçados",
+    "variants": [
+      {
+        "reference": "MB0035",
+        "ean": "7896025543546",
+        "priceCents": 134,
+        "unitsPerBox": 12,
+        "image": "pente-profissional-c-dentes-espacados.webp"
+      }
+    ]
+  },
+  {
+    "line": "Marco Boni Pentes",
+    "category": "aparelhos-acessorios",
+    "name": "Pente Black Power",
+    "variants": [
+      {
+        "label": "Cores diversas",
+        "reference": "MB0036",
+        "ean": "7896025505087",
+        "priceCents": 159,
+        "unitsPerBox": 12,
+        "image": "pente-black-power.webp"
+      },
+      {
+        "label": "Bordô",
+        "reference": "MB0036B",
+        "ean": "7896025543553",
+        "priceCents": 159,
+        "unitsPerBox": 12,
+        "image": "pente-black-power.webp"
+      }
+    ]
+  },
+  {
+    "line": "Marco Boni Acessórios",
+    "category": "aparelhos-acessorios",
+    "name": "Touca de Cetim",
+    "variants": [
+      {
+        "label": "Cores diversas",
+        "reference": "MB0041",
+        "ean": "7896025538283",
+        "priceCents": 528,
+        "image": "touca-de-cetim.webp"
+      },
+      {
+        "label": "Azul",
+        "reference": "MB0041A",
+        "ean": "7896025543300",
+        "priceCents": 528,
+        "image": "touca-de-cetim.webp"
+      },
+      {
+        "label": "Rosa",
+        "reference": "MB0041R",
+        "ean": "7896025543317",
+        "priceCents": 528,
+        "image": "touca-de-cetim.webp"
+      },
+      {
+        "label": "Preto",
+        "reference": "MB0041P",
+        "ean": "7896025543324",
+        "priceCents": 528,
+        "image": "touca-de-cetim.webp"
+      }
+    ]
+  },
+  {
+    "line": "Marco Boni Acessórios",
+    "category": "aparelhos-acessorios",
+    "name": "Touca de Cetim Dupla Face",
+    "variants": [
+      {
+        "label": "Estampagem diversa",
+        "reference": "MB0042",
+        "ean": "7896025538290",
+        "priceCents": 642,
+        "image": "touca-de-cetim-dupla-face.webp"
+      },
+      {
+        "label": "Estampagem A",
+        "reference": "MB0042A",
+        "ean": "7896025543331",
+        "priceCents": 642,
+        "image": "touca-de-cetim-dupla-face.webp"
+      },
+      {
+        "label": "Estampagem B",
+        "reference": "MB0042B",
+        "ean": "7896025543348",
+        "priceCents": 642,
+        "image": "touca-de-cetim-dupla-face.webp"
+      },
+      {
+        "label": "Estampagem C",
+        "reference": "MB0042C",
+        "ean": "7896025543355",
+        "priceCents": 642,
+        "image": "touca-de-cetim-dupla-face.webp"
+      }
+    ]
+  },
+  {
+    "line": "Marco Boni Acessórios",
+    "category": "aparelhos-acessorios",
+    "name": "Bucha Vegetal",
+    "variants": [
+      {
+        "reference": "MB0043",
+        "ean": "7896025543294",
+        "priceCents": 240,
+        "image": "bucha-vegetal.webp"
+      }
+    ]
+  },
+  {
+    "line": "Mundial Personal Care",
+    "category": "unhas-pestanas",
+    "name": "Alicate para Cutículas 522-C",
+    "variants": [
+      {
+        "reference": "M001-522C",
+        "ean": "7891060679724",
+        "priceCents": 996,
+        "unitsPerBox": 12,
+        "image": "alicate-para-cuticulas-522-c.webp"
+      }
+    ]
+  },
+  {
+    "line": "Mundial Personal Care",
+    "category": "unhas-pestanas",
+    "name": "Alicate para Cutículas 577-C Cores Diversas",
+    "variants": [
+      {
+        "reference": "M003-577C",
+        "ean": "7891060996722",
+        "priceCents": 1179,
+        "unitsPerBox": 12,
+        "image": "alicate-para-cuticulas-577-c-cores-diversas.webp"
+      }
+    ]
+  },
+  {
+    "line": "Mundial Personal Care",
+    "category": "unhas-pestanas",
+    "name": "Alicate para Cutículas 722-PR",
+    "variants": [
+      {
+        "reference": "M004-722PR",
+        "ean": "7891060800401",
+        "priceCents": 1504,
+        "unitsPerBox": 12,
+        "image": "alicate-para-cuticulas-722-pr.webp"
+      }
+    ]
+  },
+  {
+    "line": "Mundial Personal Care",
+    "category": "unhas-pestanas",
+    "name": "Alicate para Cutículas 772-PR",
+    "variants": [
+      {
+        "reference": "M005-772PR",
+        "ean": "7891060773200",
+        "priceCents": 1585,
+        "unitsPerBox": 12,
+        "image": "alicate-para-cuticulas-772-pr.webp"
+      }
+    ]
+  },
+  {
+    "line": "Mundial Personal Care",
+    "category": "unhas-pestanas",
+    "name": "Alicate para Cutículas 777",
+    "variants": [
+      {
+        "reference": "M006-777",
+        "ean": "7891060969504",
+        "priceCents": 1179,
+        "unitsPerBox": 12,
+        "image": "alicate-para-cuticulas-777.webp"
+      }
+    ]
+  },
+  {
+    "line": "Mundial Personal Care",
+    "category": "unhas-pestanas",
+    "name": "Alicate para Cutículas c/ Espátula Dupla 778-E",
+    "variants": [
+      {
+        "reference": "M007-778E",
+        "ean": "7891060996708",
+        "priceCents": 1585,
+        "unitsPerBox": 12,
+        "image": "alicate-para-cuticulas-c-espatula-dupla-778-e.webp"
+      }
+    ]
+  },
+  {
+    "line": "Mundial Personal Care",
+    "category": "unhas-pestanas",
+    "name": "Alicate para Cutículas c/ Espátula e Palito 778-EP",
+    "variants": [
+      {
+        "reference": "M012-778EP",
+        "ean": "7891060996753",
+        "priceCents": 1699,
+        "unitsPerBox": 12,
+        "image": "alicate-para-cuticulas-c-espatula-e-palito-778-ep.webp"
+      }
+    ]
+  },
+  {
+    "line": "Mundial Personal Care",
+    "category": "unhas-pestanas",
+    "name": "Alicate para Cutículas Premium Precision 735-PR",
+    "variants": [
+      {
+        "reference": "M013-735PR",
+        "ean": "7891060040586",
+        "priceCents": 1297,
+        "unitsPerBox": 12,
+        "image": "alicate-para-cuticulas-premium-precision-735-pr.webp"
+      }
+    ]
+  },
+  {
+    "line": "Mundial Personal Care",
+    "category": "unhas-pestanas",
+    "name": "Alicate para Cutículas 170-FR",
+    "variants": [
+      {
+        "reference": "M008-170FR",
+        "ean": "7891060906066",
+        "priceCents": 488,
+        "unitsPerBox": 12,
+        "image": "alicate-para-cuticulas-170-fr.webp"
+      }
+    ]
+  },
+  {
+    "line": "Mundial Personal Care",
+    "category": "unhas-pestanas",
+    "name": "Alicate para Unhas 770-PR",
+    "variants": [
+      {
+        "reference": "M010-770PR",
+        "ean": "7891060800425",
+        "priceCents": 2642,
+        "unitsPerBox": 12,
+        "image": "alicate-para-unhas-770-pr.webp"
+      }
+    ]
+  },
+  {
+    "line": "Mundial Personal Care",
+    "category": "unhas-pestanas",
+    "name": "Alicate para Unhas 776-PR",
+    "variants": [
+      {
+        "reference": "M011-776PR",
+        "ean": "7891060807530",
+        "priceCents": 2927,
+        "unitsPerBox": 12,
+        "image": "alicate-para-unhas-776-pr.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "unhas-pestanas",
+    "name": "Lixa Elétrica Pedicuro MS Professional",
+    "variants": [
+      {
+        "reference": "MS0001",
+        "ean": "5600307240007",
+        "priceCents": 3244,
+        "unitsPerBox": 24,
+        "image": "lixa-eletrica-pedicuro-ms-professional.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "unhas-pestanas",
+    "name": "Recarga Fina Lixa Pedicuro MS Professional",
+    "variants": [
+      {
+        "label": "12 peças",
+        "reference": "MS0002",
+        "ean": "5600307240014",
+        "priceCents": 691,
+        "image": "recarga-fina-lixa-pedicuro-ms-professional.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "unhas-pestanas",
+    "name": "Recarga Grossa Lixa Pedicuro MS Professional",
+    "variants": [
+      {
+        "label": "12 peças",
+        "reference": "MS0003",
+        "ean": "5600307240021",
+        "priceCents": 691,
+        "image": "recarga-grossa-lixa-pedicuro-ms-professional.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "unhas-pestanas",
+    "name": "Smart 2-em-1 Nail Lamp 72W MS Professional",
+    "variants": [
+      {
+        "reference": "MS0004",
+        "ean": "5600307240038",
+        "priceCents": 3163,
+        "unitsPerBox": 20,
+        "image": "smart-2-em-1-nail-lamp-72w-ms-professional.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "unhas-pestanas",
+    "name": "Smart 2-in-1 Nail Lamp 120W MS Pro",
+    "variants": [
+      {
+        "label": "Branco",
+        "reference": "MS0021",
+        "ean": "5600307240151",
+        "priceCents": 3862,
+        "unitsPerBox": 20,
+        "image": "smart-2-in-1-nail-lamp-120w-ms-pro.webp"
+      },
+      {
+        "label": "Rosa",
+        "reference": "MS0022",
+        "ean": "5600307240168",
+        "priceCents": 3862,
+        "unitsPerBox": 20,
+        "image": "smart-2-in-1-nail-lamp-120w-ms-pro.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "unhas-pestanas",
+    "name": "Set Manicure Digital 35.000 RPM MS Pro (3 Black Ceramic Bits)",
+    "variants": [
+      {
+        "reference": "MS0036",
+        "ean": "5600307240298",
+        "priceCents": 7114,
+        "unitsPerBox": 12,
+        "image": "set-manicure-digital-35-000-rpm-ms-pro-3-black-ceramic-bits.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "unhas-pestanas",
+    "name": "Set Manicure Compact 35.000 RPM MS Pro",
+    "variants": [
+      {
+        "reference": "MS0042",
+        "ean": "5600307240403",
+        "priceCents": 6707,
+        "unitsPerBox": 12,
+        "image": "set-manicure-compact-35-000-rpm-ms-pro.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "unhas-pestanas",
+    "name": "Set Manicure Plus 35.000 RPM MS Pro",
+    "variants": [
+      {
+        "reference": "MS0043",
+        "ean": "5600307240410",
+        "priceCents": 7724,
+        "unitsPerBox": 12,
+        "image": "set-manicure-plus-35-000-rpm-ms-pro.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "unhas-pestanas",
+    "name": "Caneta Set Manicure Digital 35.000 RPM MS Pro",
+    "variants": [
+      {
+        "reference": "MS0037",
+        "priceCents": 3049,
+        "image": "caneta-set-manicure-digital-35-000-rpm-ms-pro.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "aparelhos-acessorios",
+    "name": "Steril Quartz MS Professional",
+    "variants": [
+      {
+        "reference": "MS0007",
+        "ean": "5600307240069",
+        "priceCents": 1667,
+        "unitsPerBox": 12,
+        "image": "steril-quartz-ms-professional.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "depilacao",
+    "name": "Panela Topwax MS Professional",
+    "variants": [
+      {
+        "reference": "MS0008",
+        "ean": "5600307240076",
+        "priceCents": 1667,
+        "unitsPerBox": 12,
+        "image": "panela-topwax-ms-professional.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "depilacao",
+    "name": "Manípulo Singlewax MS Professional",
+    "variants": [
+      {
+        "reference": "MS0009",
+        "ean": "5600307240083",
+        "priceCents": 724,
+        "unitsPerBox": 50,
+        "image": "manipulo-singlewax-ms-professional.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "depilacao",
+    "name": "Manípulo Singlewax MS Professional Pink",
+    "variants": [
+      {
+        "reference": "MS0024",
+        "ean": "5600307240205",
+        "priceCents": 772,
+        "unitsPerBox": 50,
+        "image": "manipulo-singlewax-ms-professional-pink.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "depilacao",
+    "name": "Base Depiladora Basewax 2 MS Professional",
+    "variants": [
+      {
+        "reference": "MS0010",
+        "ean": "5600307240090",
+        "priceCents": 2033,
+        "unitsPerBox": 24,
+        "image": "base-depiladora-basewax-2-ms-professional.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "unhas-pestanas",
+    "name": "Ponteira de Cerâmica Cónica",
+    "variants": [
+      {
+        "reference": "MS0011",
+        "priceCents": 630,
+        "image": "ponteira-de-ceramica-conica.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "unhas-pestanas",
+    "name": "Ponteira de Cerâmica Cutícula",
+    "variants": [
+      {
+        "reference": "MS0012",
+        "priceCents": 630,
+        "image": "ponteira-de-ceramica-cuticula.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "unhas-pestanas",
+    "name": "Ponteira de Cerâmica Cilíndrica",
+    "variants": [
+      {
+        "reference": "MS0013",
+        "priceCents": 630,
+        "image": "ponteira-de-ceramica-cilindrica.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "unhas-pestanas",
+    "name": "Ponteira de Cerâmica Cónica Preta",
+    "variants": [
+      {
+        "reference": "MS0033",
+        "priceCents": 691,
+        "image": "ponteira-de-ceramica-conica-preta.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "unhas-pestanas",
+    "name": "Ponteira de Cerâmica Cutícula Preta",
+    "variants": [
+      {
+        "reference": "MS0034",
+        "priceCents": 691,
+        "image": "ponteira-de-ceramica-cuticula-preta.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "unhas-pestanas",
+    "name": "Ponteira de Cerâmica Cilíndrica Preta",
+    "variants": [
+      {
+        "reference": "MS0035",
+        "priceCents": 691,
+        "image": "ponteira-de-ceramica-cilindrica-preta.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "unhas-pestanas",
+    "name": "Ponteira de Cerâmica Cónica Vermelha",
+    "variants": [
+      {
+        "reference": "MS0039",
+        "priceCents": 752,
+        "image": "ponteira-de-ceramica-conica-vermelha.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "unhas-pestanas",
+    "name": "Ponteira de Cerâmica Cutícula Vermelha",
+    "variants": [
+      {
+        "reference": "MS0040",
+        "priceCents": 752,
+        "image": "ponteira-de-ceramica-cuticula-vermelha.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "unhas-pestanas",
+    "name": "Ponteira de Cerâmica Cilíndrica Vermelha",
+    "variants": [
+      {
+        "reference": "MS0041",
+        "priceCents": 752,
+        "image": "ponteira-de-ceramica-cilindrica-vermelha.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "barbearia",
+    "name": "Cordless Clipper Expert Style Black MS Barber Pro",
+    "variants": [
+      {
+        "reference": "MS0014",
+        "ean": "5600307240106",
+        "priceCents": 3659,
+        "unitsPerBox": 20,
+        "image": "cordless-clipper-expert-style-black-ms-barber-pro.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "barbearia",
+    "name": "Clipper Blade Expert Style MS Barber Pro",
+    "variants": [
+      {
+        "reference": "MS0023",
+        "ean": "5600307240199",
+        "priceCents": 691,
+        "image": "clipper-blade-expert-style-ms-barber-pro.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "barbearia",
+    "name": "Combs Clipper 8 Pcs MS Pro",
+    "variants": [
+      {
+        "label": "8 peças",
+        "reference": "MS0028",
+        "ean": "5600307240267",
+        "priceCents": 642,
+        "unitsPerBox": 60,
+        "image": "combs-clipper-8-pcs-ms-pro.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "barbearia",
+    "name": "Cordless Clipper Superhero Style MS Pro",
+    "variants": [
+      {
+        "reference": "MS0029",
+        "ean": "5600307240243",
+        "priceCents": 4675,
+        "unitsPerBox": 12,
+        "image": "cordless-clipper-superhero-style-ms-pro.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "barbearia",
+    "name": "Cordless Trimmer Superhero Finish MS Pro",
+    "variants": [
+      {
+        "reference": "MS0030",
+        "ean": "5600307240250",
+        "priceCents": 3862,
+        "unitsPerBox": 30,
+        "image": "cordless-trimmer-superhero-finish-ms-pro.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "aparelhos-acessorios",
+    "name": "Prancha Extreme Total Liss MS Pro",
+    "variants": [
+      {
+        "reference": "MS0025",
+        "ean": "5600307240236",
+        "priceCents": 8333,
+        "unitsPerBox": 20,
+        "image": "prancha-extreme-total-liss-ms-pro.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "aparelhos-acessorios",
+    "name": "Prancha Elegance LissCare Large MS Pro",
+    "variants": [
+      {
+        "reference": "MS0026",
+        "ean": "5600307240212",
+        "priceCents": 6707,
+        "unitsPerBox": 20,
+        "image": "prancha-elegance-lisscare-large-ms-pro.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "aparelhos-acessorios",
+    "name": "Prancha Elegance LissCare Slim MS Pro",
+    "variants": [
+      {
+        "reference": "MS0027",
+        "ean": "5600307240229",
+        "priceCents": 6707,
+        "unitsPerBox": 20,
+        "image": "prancha-elegance-lisscare-slim-ms-pro.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "aparelhos-acessorios",
+    "name": "Secador MS Pro 8900 Superstar",
+    "variants": [
+      {
+        "label": "Preto",
+        "reference": "MS0046",
+        "ean": "5600307240441",
+        "priceCents": 3659,
+        "unitsPerBox": 12,
+        "image": "secador-ms-pro-8900-superstar.webp"
+      },
+      {
+        "label": "Branco",
+        "reference": "MS0047",
+        "ean": "5600307240458",
+        "priceCents": 3659,
+        "unitsPerBox": 12,
+        "image": "secador-ms-pro-8900-superstar.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "aparelhos-acessorios",
+    "name": "Secador MS Pro 3900 Ironman",
+    "variants": [
+      {
+        "label": "Preto",
+        "reference": "MS0048",
+        "ean": "5600307240427",
+        "priceCents": 4268,
+        "unitsPerBox": 12,
+        "image": "secador-ms-pro-3900-ironman.webp"
+      },
+      {
+        "label": "Branco",
+        "reference": "MS0049",
+        "ean": "5600307240434",
+        "priceCents": 4268,
+        "unitsPerBox": 12,
+        "image": "secador-ms-pro-3900-ironman.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "barbearia",
+    "name": "Clipper MS Pro Ironman Vector Motor 10.000 RPM",
+    "variants": [
+      {
+        "reference": "MS0050",
+        "ean": "5600307240465",
+        "priceCents": 10163,
+        "unitsPerBox": 20,
+        "image": "clipper-ms-pro-ironman-vector-motor-10-000-rpm.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "barbearia",
+    "name": "Trimmer MS Pro Ironman Vector Motor 10.000 RPM",
+    "variants": [
+      {
+        "reference": "MS0051",
+        "ean": "5600307240472",
+        "priceCents": 9350,
+        "unitsPerBox": 20,
+        "image": "trimmer-ms-pro-ironman-vector-motor-10-000-rpm.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "barbearia",
+    "name": "Shaver MS Pro Ironman Vector Motor 10.000 RPM",
+    "variants": [
+      {
+        "reference": "MS0052",
+        "ean": "5600307240489",
+        "priceCents": 8943,
+        "unitsPerBox": 20,
+        "image": "shaver-ms-pro-ironman-vector-motor-10-000-rpm.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "descartaveis-texteis",
+    "name": "Spa Pedicure Liner 90 cm Clear MS Professional",
+    "variants": [
+      {
+        "label": "50 peças",
+        "reference": "MS0018",
+        "ean": "5600307240144",
+        "priceCents": 805,
+        "unitsPerBox": 20,
+        "image": "spa-pedicure-liner-90-cm-clear-ms-professional.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "descartaveis-texteis",
+    "name": "Spa Manicure Liner Clear MS Professional",
+    "variants": [
+      {
+        "label": "100 peças",
+        "reference": "MS0031",
+        "ean": "5600307240274",
+        "priceCents": 805,
+        "unitsPerBox": 20,
+        "image": "spa-manicure-liner-clear-ms-professional.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "descartaveis-texteis",
+    "name": "Sterilization Pouch MS Professional",
+    "variants": [
+      {
+        "label": "200 unidades",
+        "reference": "MS0032",
+        "ean": "5600307240281",
+        "priceCents": 833,
+        "unitsPerBox": 20,
+        "image": "sterilization-pouch-ms-professional.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "descartaveis-texteis",
+    "name": "Touca Metalizada com Isopor MS Pro",
+    "variants": [
+      {
+        "reference": "MS0038",
+        "ean": "5600307240366",
+        "priceCents": 646,
+        "unitsPerBox": 75,
+        "image": "touca-metalizada-com-isopor-ms-pro.webp"
+      }
+    ]
+  },
+  {
+    "line": "MS Professional",
+    "category": "estetica-pele",
+    "name": "Gel Hidroalcoólico Mãos",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "MS0019",
+        "ean": "5600307240175",
+        "priceCents": 200,
+        "unitsPerBox": 81,
+        "image": "gel-hidroalcoolico-maos.webp"
+      },
+      {
+        "label": "500 ml",
+        "reference": "MS0020",
+        "ean": "5600307240182",
+        "priceCents": 800,
+        "unitsPerBox": 12,
+        "image": "gel-hidroalcoolico-maos.webp"
+      }
+    ]
+  },
+  {
+    "line": "Eveline Nail Therapy Professional",
+    "category": "unhas-pestanas",
+    "name": "Nail Therapy 8 in 1 Total Action",
+    "variants": [
+      {
+        "label": "12 ml",
+        "reference": "EV0001",
+        "ean": "5901761971903",
+        "priceCents": 427,
+        "unitsPerBox": 12,
+        "image": "nail-therapy-8-in-1-total-action.webp"
+      }
+    ]
+  },
+  {
+    "line": "Eveline Hyaluron Clinic",
+    "category": "estetica-pele",
+    "name": "Hyaluron Clinic Day and Night Cream 30+",
+    "variants": [
+      {
+        "label": "50 ml",
+        "reference": "EV0036",
+        "ean": "5907609339942",
+        "priceCents": 809,
+        "unitsPerBox": 15
+      }
+    ]
+  },
+  {
+    "line": "Eveline Hyaluron Clinic",
+    "category": "estetica-pele",
+    "name": "Hyaluron Clinic Day and Night Cream 50+",
+    "variants": [
+      {
+        "label": "50 ml",
+        "reference": "EV0038",
+        "ean": "5907609336163",
+        "priceCents": 809,
+        "unitsPerBox": 15
+      }
+    ]
+  },
+  {
+    "line": "Eveline Hyaluron Clinic",
+    "category": "estetica-pele",
+    "name": "Hyaluron Clinic Day and Night Cream 60+",
+    "variants": [
+      {
+        "label": "50 ml",
+        "reference": "EV0039",
+        "ean": "5907609339959",
+        "priceCents": 809,
+        "unitsPerBox": 15
+      }
+    ]
+  },
+  {
+    "line": "Eveline Sweet Hand",
+    "category": "estetica-pele",
+    "name": "Banana Care Hand Balm",
+    "variants": [
+      {
+        "label": "50 ml",
+        "reference": "EV0041",
+        "ean": "5901761968569",
+        "priceCents": 264,
+        "unitsPerBox": 20,
+        "image": "banana-care-hand-balm.webp"
+      }
+    ]
+  },
+  {
+    "line": "Eveline Sweet Hand",
+    "category": "estetica-pele",
+    "name": "Sweet Coconut Hand Balm",
+    "variants": [
+      {
+        "label": "50 ml",
+        "reference": "EV0044",
+        "ean": "5901761983807",
+        "priceCents": 264,
+        "unitsPerBox": 20,
+        "image": "sweet-coconut-hand-balm.webp"
+      }
+    ]
+  },
+  {
+    "line": "Eveline Sweet Hand",
+    "category": "estetica-pele",
+    "name": "Strawberry Skin Hand Balm",
+    "variants": [
+      {
+        "label": "50 ml",
+        "reference": "EV0045",
+        "ean": "5901761968576",
+        "priceCents": 264,
+        "unitsPerBox": 20,
+        "image": "strawberry-skin-hand-balm.webp"
+      }
+    ]
+  },
+  {
+    "line": "Eveline I Love Vegan Food",
+    "category": "estetica-pele",
+    "name": "I Love Vegan Food Protective Hand Cream Raspberry & Coriander",
+    "variants": [
+      {
+        "label": "50 ml",
+        "reference": "EV0052",
+        "ean": "5901761999334",
+        "priceCents": 285,
+        "unitsPerBox": 30,
+        "image": "i-love-vegan-food-protective-hand-cream-raspberry-coriander.webp"
+      }
+    ]
+  },
+  {
+    "line": "Eveline Slim Extreme",
+    "category": "estetica-pele",
+    "name": "Slim Extreme 4D Scalpel Superconcentrated Serum Reducing Fatty Tissue",
+    "variants": [
+      {
+        "label": "250 ml",
+        "reference": "EV0061",
+        "ean": "5901761967708",
+        "priceCents": 996,
+        "unitsPerBox": 24,
+        "image": "slim-extreme-4d-scalpel-superconcentrated-serum-reducing-fatty-tissue.webp"
+      }
+    ]
+  },
+  {
+    "line": "Eveline Magic Skin CC",
+    "category": "estetica-pele",
+    "name": "Magic Skin CC Moisturising Cream Anti-Redness 8 in 1",
+    "variants": [
+      {
+        "label": "50 ml",
+        "reference": "EV0071",
+        "ean": "5901761967869",
+        "priceCents": 809,
+        "unitsPerBox": 12,
+        "image": "magic-skin-cc-moisturising-cream-anti-redness-8-in-1.webp"
+      }
+    ]
+  },
+  {
+    "line": "Eveline Eyelash Conditioner",
+    "category": "unhas-pestanas",
+    "name": "Lash Therapy Professional Concentrated Eyelash Serum 8 in 1",
+    "variants": [
+      {
+        "label": "10 ml",
+        "reference": "EV0081",
+        "ean": "5901761909982",
+        "priceCents": 646,
+        "unitsPerBox": 30,
+        "image": "lash-therapy-professional-concentrated-eyelash-serum-8-in-1.webp"
+      }
+    ]
+  },
+  {
+    "line": "Eveline C Sensation",
+    "category": "estetica-pele",
+    "name": "C Sensation Pure Vitality Micellar Water 3 in 1",
+    "variants": [
+      {
+        "label": "400 ml",
+        "reference": "EV0122",
+        "ean": "5903416026037",
+        "priceCents": 671,
+        "unitsPerBox": 12,
+        "image": "c-sensation-pure-vitality-micellar-water-3-in-1.webp"
+      }
+    ]
+  },
+  {
+    "line": "Eveline C Sensation",
+    "category": "estetica-pele",
+    "name": "C Sensation Cleansing Wash Gel 3 in 1",
+    "variants": [
+      {
+        "label": "150 ml",
+        "reference": "EV0123",
+        "ean": "5903416016168",
+        "priceCents": 610,
+        "unitsPerBox": 24,
+        "image": "c-sensation-cleansing-wash-gel-3-in-1.webp"
+      }
+    ]
+  },
+  {
+    "line": "Eveline C Sensation",
+    "category": "estetica-pele",
+    "name": "C Sensation Concentrated Anti-Wrinkle Serum",
+    "variants": [
+      {
+        "label": "18 ml",
+        "reference": "EV0124",
+        "ean": "5903416026044",
+        "priceCents": 809,
+        "unitsPerBox": 15,
+        "image": "c-sensation-concentrated-anti-wrinkle-serum.webp"
+      }
+    ]
+  },
+  {
+    "line": "Eveline C Sensation",
+    "category": "estetica-pele",
+    "name": "C Sensation Revitalizing A/R Cream 40+",
+    "variants": [
+      {
+        "label": "40 ml",
+        "reference": "EV0125",
+        "ean": "5903416025993",
+        "priceCents": 809,
+        "unitsPerBox": 15,
+        "image": "c-sensation-revitalizing-a-r-cream-40.webp"
+      }
+    ]
+  },
+  {
+    "line": "Eveline C Sensation",
+    "category": "estetica-pele",
+    "name": "C Sensation Intensely Firming Cream 50+",
+    "variants": [
+      {
+        "label": "40 ml",
+        "reference": "EV0126",
+        "ean": "5903416026006",
+        "priceCents": 809,
+        "unitsPerBox": 15,
+        "image": "c-sensation-intensely-firming-cream-50.webp"
+      }
+    ]
+  },
+  {
+    "line": "Eveline C Sensation",
+    "category": "estetica-pele",
+    "name": "C Sensation Rejuvenating Cream-Lifting Cream 60+",
+    "variants": [
+      {
+        "label": "40 ml",
+        "reference": "EV0127",
+        "ean": "5903416026013",
+        "priceCents": 809,
+        "unitsPerBox": 15
+      }
+    ]
+  },
+  {
+    "line": "Eveline Solares",
+    "category": "estetica-pele",
+    "name": "Amazing Oils Highly Water Resistant Sun Lotion SPF30",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "EV0131",
+        "ean": "5901761912326",
+        "priceCents": 1016,
+        "unitsPerBox": 24
+      }
+    ]
+  },
+  {
+    "line": "Eveline Solares",
+    "category": "estetica-pele",
+    "name": "Amazing Oils Highly Water Resistant Sun Lotion SPF20",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "EV0132",
+        "ean": "5901761945355",
+        "priceCents": 935,
+        "unitsPerBox": 24
+      }
+    ]
+  },
+  {
+    "line": "Eveline Solares",
+    "category": "estetica-pele",
+    "name": "Sun Care Oil with Tan Accelerator SPF6",
+    "variants": [
+      {
+        "label": "150 ml",
+        "reference": "EV0133",
+        "ean": "5901761912333",
+        "priceCents": 671,
+        "unitsPerBox": 24
+      }
+    ]
+  },
+  {
+    "line": "Eveline Solares",
+    "category": "estetica-pele",
+    "name": "Sun Care Oil with Tan Accelerator SPF10",
+    "variants": [
+      {
+        "label": "150 ml",
+        "reference": "EV0134",
+        "ean": "5901761913965",
+        "priceCents": 671,
+        "unitsPerBox": 24
+      }
+    ]
+  },
+  {
+    "line": "Eveline Solares",
+    "category": "estetica-pele",
+    "name": "Sun Protection Face Cream SPF30",
+    "variants": [
+      {
+        "label": "50 ml",
+        "reference": "EV0136",
+        "ean": "5907609330772",
+        "priceCents": 724,
+        "unitsPerBox": 12,
+        "image": "sun-protection-face-cream-spf30.webp"
+      }
+    ]
+  },
+  {
+    "line": "Eveline Solares",
+    "category": "estetica-pele",
+    "name": "Sun Protection Face Cream Whitening SPF50",
+    "variants": [
+      {
+        "label": "50 ml",
+        "reference": "EV0137",
+        "ean": "5907609380906",
+        "priceCents": 756,
+        "unitsPerBox": 12,
+        "image": "sun-protection-face-cream-whitening-spf50.webp"
+      }
+    ]
+  },
+  {
+    "line": "Eveline Solares",
+    "category": "estetica-pele",
+    "name": "D-Panthenol After Sun Cooling Body Gel",
+    "variants": [
+      {
+        "label": "150 ml",
+        "reference": "EV0138",
+        "ean": "5901761940787",
+        "priceCents": 642,
+        "unitsPerBox": 24
+      }
+    ]
+  },
+  {
+    "line": "Eveline Solares",
+    "category": "estetica-pele",
+    "name": "D-Panthenol After Sun Intense Repair Body Balm",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "EV0139",
+        "ean": "5901761929584",
+        "priceCents": 642,
+        "unitsPerBox": 24
+      }
+    ]
+  },
+  {
+    "line": "Eveline Solares",
+    "category": "estetica-pele",
+    "name": "Amazing Oils Dry Sun Bronze Tan Accelerator",
+    "variants": [
+      {
+        "label": "150 ml",
+        "reference": "EV0140",
+        "ean": "5901761940725",
+        "priceCents": 724,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Eveline Serum Shot",
+    "category": "estetica-pele",
+    "name": "Serum Shot 5% Cafeína",
+    "variants": [
+      {
+        "label": "30 ml",
+        "reference": "EV0151",
+        "ean": "5903416044178",
+        "priceCents": 1016,
+        "unitsPerBox": 24
+      }
+    ]
+  },
+  {
+    "line": "Eveline Serum Shot",
+    "category": "estetica-pele",
+    "name": "Serum Peel Shot 15% Glycolic Acid",
+    "variants": [
+      {
+        "label": "30 ml",
+        "reference": "EV0152",
+        "ean": "5903416039563",
+        "priceCents": 1016,
+        "unitsPerBox": 24
+      }
+    ]
+  },
+  {
+    "line": "Eveline Serum Shot",
+    "category": "estetica-pele",
+    "name": "Serum Shot 2% Hyaluronic Acid",
+    "variants": [
+      {
+        "label": "30 ml",
+        "reference": "EV0153",
+        "ean": "5903416039570",
+        "priceCents": 1016,
+        "unitsPerBox": 24
+      }
+    ]
+  },
+  {
+    "line": "Eveline Serum Shot",
+    "category": "estetica-pele",
+    "name": "Serum Shot Multi Peptides Rejuvenation",
+    "variants": [
+      {
+        "label": "30 ml",
+        "reference": "EV0154",
+        "ean": "5903416039587",
+        "priceCents": 1016,
+        "unitsPerBox": 24
+      }
+    ]
+  },
+  {
+    "line": "Eveline Serum Shot",
+    "category": "estetica-pele",
+    "name": "Serum Shot 10% Niacinamide Imperfections",
+    "variants": [
+      {
+        "label": "30 ml",
+        "reference": "EV0155",
+        "ean": "5903416039600",
+        "priceCents": 1016,
+        "unitsPerBox": 24
+      }
+    ]
+  },
+  {
+    "line": "Eveline Serum Shot",
+    "category": "estetica-pele",
+    "name": "Serum Shot 0.2% Retinol Wrinkles",
+    "variants": [
+      {
+        "label": "30 ml",
+        "reference": "EV0156",
+        "ean": "5903416044185",
+        "priceCents": 1016,
+        "unitsPerBox": 24
+      }
+    ]
+  },
+  {
+    "line": "Eveline Serum Shot",
+    "category": "estetica-pele",
+    "name": "Serum Shot 15% Vitamin C+CG Ilumin",
+    "variants": [
+      {
+        "label": "30 ml",
+        "reference": "EV0157",
+        "ean": "5903416039594",
+        "priceCents": 1016,
+        "unitsPerBox": 24
+      }
+    ]
+  },
+  {
+    "line": "Nanoplex",
+    "category": "tratamento-cuidado",
+    "name": "Nanoplex Shampoo Smoothing",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "N0001",
+        "ean": "8052400541630",
+        "priceCents": 976,
+        "unitsPerBox": 30,
+        "image": "nanoplex-shampoo-smoothing.webp"
+      }
+    ]
+  },
+  {
+    "line": "Higimask",
+    "category": "descartaveis-texteis",
+    "name": "Máscara Higiénica Branca",
+    "variants": [
+      {
+        "label": "1 caixa",
+        "reference": "H0001",
+        "priceCents": 805,
+        "unitsPerBox": 10,
+        "image": "mascara-higienica-branca.webp"
+      }
+    ]
+  }
+]

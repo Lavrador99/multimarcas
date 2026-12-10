@@ -1,0 +1,1844 @@
+[
+  {
+    "line": "Igora",
+    "category": "coloracao",
+    "name": "Igora Royal",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1200,
+        "image": "igora-royal.webp"
+      }
+    ]
+  },
+  {
+    "line": "Igora",
+    "category": "descoloracao-oxidantes",
+    "name": "Igora Royal Loção Ativadora 3%/6%/9%/12%",
+    "description": "Indique a percentagem pretendida no carrinho.",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 1380,
+        "image": "igora-royal-locao-ativadora-3-6-9-12.webp"
+      }
+    ]
+  },
+  {
+    "line": "Igora",
+    "category": "coloracao",
+    "name": "Igora Royal Fashion Lights",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1360,
+        "image": "igora-royal-fashion-lights.webp"
+      }
+    ]
+  },
+  {
+    "line": "Igora",
+    "category": "coloracao",
+    "name": "Igora Royal Absolutes",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1200,
+        "image": "igora-royal-absolutes.webp"
+      }
+    ]
+  },
+  {
+    "line": "Igora",
+    "category": "coloracao",
+    "name": "Igora Royal Absolutes Silverwhite",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1200,
+        "image": "igora-royal-absolutes-silverwhite.webp"
+      }
+    ]
+  },
+  {
+    "line": "Igora",
+    "category": "coloracao",
+    "name": "Igora Royal Highlifts",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1200,
+        "image": "igora-royal-highlifts.webp"
+      }
+    ]
+  },
+  {
+    "line": "Igora",
+    "category": "coloracao",
+    "name": "Igora Color 10",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1235,
+        "image": "igora-color-10.webp"
+      }
+    ]
+  },
+  {
+    "line": "Igora",
+    "category": "coloracao",
+    "name": "Igora Zero Amm",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1200,
+        "image": "igora-zero-amm.webp"
+      }
+    ]
+  },
+  {
+    "line": "Igora",
+    "category": "descoloracao-oxidantes",
+    "name": "Igora Vario Blond Plus",
+    "variants": [
+      {
+        "label": "450 g",
+        "priceCents": 3975,
+        "image": "igora-vario-blond-plus.webp"
+      }
+    ]
+  },
+  {
+    "line": "Igora",
+    "category": "descoloracao-oxidantes",
+    "name": "Igora Vario Blond Super Plus",
+    "variants": [
+      {
+        "label": "450 g",
+        "priceCents": 4220,
+        "image": "igora-vario-blond-super-plus.webp"
+      }
+    ]
+  },
+  {
+    "line": "Igora",
+    "category": "descoloracao-oxidantes",
+    "name": "Igora Vario Blond Cool Lift",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1225,
+        "image": "igora-vario-blond-cool-lift.webp"
+      }
+    ]
+  },
+  {
+    "line": "Igora",
+    "category": "coloracao",
+    "name": "Igora Vibrance",
+    "description": "Tom sobre tom. Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1180,
+        "image": "igora-vibrance.webp"
+      }
+    ]
+  },
+  {
+    "line": "Igora",
+    "category": "coloracao",
+    "name": "Igora Vibrance 0-00",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 4235
+      }
+    ]
+  },
+  {
+    "line": "Igora",
+    "category": "descoloracao-oxidantes",
+    "name": "Igora Vibrance Loção Ativadora 1,9%-4%",
+    "description": "Indique a percentagem pretendida no carrinho.",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 1315,
+        "image": "igora-vibrance-locao-ativadora-1-9-4.webp"
+      }
+    ]
+  },
+  {
+    "line": "Igora",
+    "category": "descoloracao-oxidantes",
+    "name": "Igora Vibrance Gel Ativador 1,9%",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 1315,
+        "image": "igora-vibrance-gel-ativador-1-9.webp"
+      }
+    ]
+  },
+  {
+    "line": "Igora",
+    "category": "coloracao",
+    "name": "Igora Hair Primer",
+    "description": "Potenciador de coloração: antes da coloração.",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1675,
+        "image": "igora-hair-primer.webp"
+      }
+    ]
+  },
+  {
+    "line": "Igora",
+    "category": "coloracao",
+    "name": "Igora Color Remover",
+    "description": "Potenciador de coloração: antes da coloração.",
+    "variants": [
+      {
+        "label": "10x30 g",
+        "priceCents": 3295
+      }
+    ]
+  },
+  {
+    "line": "Igora",
+    "category": "coloracao",
+    "name": "Fibreplex nº 1",
+    "description": "Potenciador de coloração: durante a coloração.",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 11340,
+        "image": "fibreplex-n-1.webp"
+      }
+    ]
+  },
+  {
+    "line": "Igora",
+    "category": "coloracao",
+    "name": "Igora Skin Protect",
+    "description": "Potenciador de coloração: durante a coloração.",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 1160
+      }
+    ]
+  },
+  {
+    "line": "Igora",
+    "category": "coloracao",
+    "name": "Igora Scalp Protect",
+    "description": "Potenciador de coloração: durante a coloração.",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 1160
+      }
+    ]
+  },
+  {
+    "line": "Igora",
+    "category": "coloracao",
+    "name": "Fibreplex nº 2",
+    "description": "Potenciador de coloração: depois da coloração.",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 11340
+      }
+    ]
+  },
+  {
+    "line": "Igora",
+    "category": "coloracao",
+    "name": "Igora Hair Sealer",
+    "description": "Potenciador de coloração: depois da coloração.",
+    "variants": [
+      {
+        "label": "750 ml",
+        "priceCents": 4300,
+        "image": "igora-hair-sealer.webp"
+      }
+    ]
+  },
+  {
+    "line": "Igora",
+    "category": "coloracao",
+    "name": "Igora Stain Remover",
+    "description": "Potenciador de coloração: depois da coloração.",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1365
+      }
+    ]
+  },
+  {
+    "line": "Chroma ID",
+    "category": "coloracao",
+    "name": "Chroma ID Máscara de Coloração Intensa Azul",
+    "description": "Coloração demi-permanente.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 2865,
+        "image": "chroma-id-mascara-de-coloracao-intensa-azul.webp"
+      }
+    ]
+  },
+  {
+    "line": "Chroma ID",
+    "category": "coloracao",
+    "name": "Chroma ID Máscara de Coloração Intensa Vermelha",
+    "description": "Coloração demi-permanente.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 2865
+      }
+    ]
+  },
+  {
+    "line": "Chroma ID",
+    "category": "coloracao",
+    "name": "Chroma ID Máscara de Coloração Intensa Rosa",
+    "description": "Coloração demi-permanente.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 2865
+      }
+    ]
+  },
+  {
+    "line": "Chroma ID",
+    "category": "coloracao",
+    "name": "Chroma ID Máscara de Coloração Intensa Roxa",
+    "description": "Coloração demi-permanente.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 2865
+      }
+    ]
+  },
+  {
+    "line": "Chroma ID",
+    "category": "coloracao",
+    "name": "Chroma ID Máscara de Coloração 6-46 Cacau Cru",
+    "description": "Coloração demi-permanente.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 2865
+      }
+    ]
+  },
+  {
+    "line": "Chroma ID",
+    "category": "coloracao",
+    "name": "Chroma ID Máscara de Coloração 6-88 Vermelho Rubi",
+    "description": "Coloração demi-permanente.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 2865
+      }
+    ]
+  },
+  {
+    "line": "Chroma ID",
+    "category": "coloracao",
+    "name": "Chroma ID Máscara de Coloração 7-77 Cobre Vívido",
+    "description": "Coloração demi-permanente.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 2865
+      }
+    ]
+  },
+  {
+    "line": "Chroma ID",
+    "category": "coloracao",
+    "name": "Chroma ID Máscara de Coloração 8-46 Caramelo Glacé",
+    "description": "Coloração demi-permanente.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 2865
+      }
+    ]
+  },
+  {
+    "line": "Chroma ID",
+    "category": "coloracao",
+    "name": "Chroma ID Máscara de Coloração 8-19 Lavanda Frio",
+    "description": "Coloração demi-permanente.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 2865
+      }
+    ]
+  },
+  {
+    "line": "Chroma ID",
+    "category": "coloracao",
+    "name": "Chroma ID Máscara de Coloração 9-12 Cinzento Platinado",
+    "description": "Coloração demi-permanente.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 2865
+      }
+    ]
+  },
+  {
+    "line": "Chroma ID",
+    "category": "coloracao",
+    "name": "Chroma ID Máscara de Coloração 9.5-1 Prata Perolado",
+    "description": "Coloração demi-permanente.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 2865,
+        "image": "chroma-id-mascara-de-coloracao-9-5-1-prata-perolado.webp"
+      }
+    ]
+  },
+  {
+    "line": "Chroma ID",
+    "category": "coloracao",
+    "name": "Chroma ID Máscara de Coloração 9.5-19 Rosa Velho",
+    "description": "Coloração demi-permanente.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 2865
+      }
+    ]
+  },
+  {
+    "line": "Chroma ID",
+    "category": "coloracao",
+    "name": "Chroma ID Máscara de Coloração 9.5-4 Bege Areia",
+    "description": "Coloração demi-permanente.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 2865
+      }
+    ]
+  },
+  {
+    "line": "Chroma ID",
+    "category": "coloracao",
+    "name": "Chroma ID Máscara de Coloração Nítido",
+    "description": "Coloração demi-permanente.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 2865
+      }
+    ]
+  },
+  {
+    "line": "Natural Styling",
+    "category": "styling",
+    "name": "Natural Styling Glamour Wave (0-2)",
+    "description": "Permanente.",
+    "variants": [
+      {
+        "label": "80 ml",
+        "priceCents": 1050
+      }
+    ]
+  },
+  {
+    "line": "Natural Styling",
+    "category": "styling",
+    "name": "Natural Styling Classic (0-2)",
+    "description": "Permanente.",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 4740
+      }
+    ]
+  },
+  {
+    "line": "Natural Styling",
+    "category": "styling",
+    "name": "Natural Styling Gel Creativo 1",
+    "description": "Permanente.",
+    "variants": [
+      {
+        "label": "50 ml",
+        "priceCents": 990
+      }
+    ]
+  },
+  {
+    "line": "Natural Styling",
+    "category": "styling",
+    "name": "Natural Styling Neutralizante",
+    "description": "Permanente.",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 3110
+      }
+    ]
+  },
+  {
+    "line": "Natural Styling",
+    "category": "styling",
+    "name": "Natural Styling Neutralizante +",
+    "description": "Permanente.",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 3110
+      }
+    ]
+  },
+  {
+    "line": "Natural Styling",
+    "category": "styling",
+    "name": "Natural Styling Pré-Tratamento Spray Protetor",
+    "description": "Permanente.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1555,
+        "image": "natural-styling-pre-tratamento-spray-protetor.webp"
+      }
+    ]
+  },
+  {
+    "line": "Strait Styling",
+    "category": "styling",
+    "name": "Strait Styling Glatt (0-1)",
+    "description": "Alisamento.",
+    "variants": [
+      {
+        "label": "82 ml + 2x40 ml",
+        "priceCents": 2005
+      }
+    ]
+  },
+  {
+    "line": "Strait Styling",
+    "category": "styling",
+    "name": "Strait Styling Creme Alisante (0-1)",
+    "description": "Alisamento.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 4060
+      }
+    ]
+  },
+  {
+    "line": "Strait Styling",
+    "category": "styling",
+    "name": "Strait Styling Neutralizante",
+    "description": "Alisamento.",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 3405
+      }
+    ]
+  },
+  {
+    "line": "Strait Styling",
+    "category": "styling",
+    "name": "Strait Styling Máscara Pós-Tratamento",
+    "description": "Alisamento.",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 4045
+      }
+    ]
+  },
+  {
+    "line": "Goodbye",
+    "category": "tratamento-cuidado",
+    "name": "Champô Goodbye Yellow",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1825,
+        "image": "champo-goodbye-yellow.webp"
+      },
+      {
+        "label": "1.000 ml",
+        "priceCents": 4520,
+        "image": "champo-goodbye-yellow.webp"
+      }
+    ]
+  },
+  {
+    "line": "BlondMe",
+    "category": "descoloracao-oxidantes",
+    "name": "BlondMe Descoloração Premium 9+",
+    "variants": [
+      {
+        "label": "450 g",
+        "priceCents": 5050,
+        "image": "blondme-descoloracao-premium-9.webp"
+      }
+    ]
+  },
+  {
+    "line": "BlondMe",
+    "category": "descoloracao-oxidantes",
+    "name": "BlondMe Descoloração de Argila",
+    "variants": [
+      {
+        "label": "350 g",
+        "priceCents": 4575,
+        "image": "blondme-descoloracao-de-argila.webp"
+      }
+    ]
+  },
+  {
+    "line": "BlondMe",
+    "category": "descoloracao-oxidantes",
+    "name": "BlondMe Bleach & Tone",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1345
+      }
+    ]
+  },
+  {
+    "line": "BlondMe",
+    "category": "coloracao",
+    "name": "BlondMe Tonalizantes Glow",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1360,
+        "image": "blondme-tonalizantes-glow.webp"
+      }
+    ]
+  },
+  {
+    "line": "BlondMe",
+    "category": "coloracao",
+    "name": "BlondMe Lifting",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1360
+      }
+    ]
+  },
+  {
+    "line": "BlondMe",
+    "category": "coloracao",
+    "name": "BlondMe Lift & Blend",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1360,
+        "image": "blondme-lift-blend.webp"
+      }
+    ]
+  },
+  {
+    "line": "BlondMe",
+    "category": "descoloracao-oxidantes",
+    "name": "BlondMe Loção Ativadora Premium 2%/6%/9%/12%",
+    "description": "Indique a percentagem pretendida no carrinho.",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 1430,
+        "image": "blondme-locao-ativadora-premium-2-6-9-12.webp"
+      }
+    ]
+  },
+  {
+    "line": "BlondMe",
+    "category": "descoloracao-oxidantes",
+    "name": "BlondMe Loção Ativadora Premium Gel 2%",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 1430,
+        "image": "blondme-locao-ativadora-premium-gel-2.webp"
+      }
+    ]
+  },
+  {
+    "line": "BlondMe",
+    "category": "tratamento-cuidado",
+    "name": "BlondMe Champô de Brilho",
+    "description": "Blonde Essentials · Bond Repair.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1595,
+        "image": "blondme-champo-de-brilho.webp"
+      },
+      {
+        "label": "1.000 ml",
+        "priceCents": 4250,
+        "image": "blondme-champo-de-brilho.webp"
+      }
+    ]
+  },
+  {
+    "line": "BlondMe",
+    "category": "tratamento-cuidado",
+    "name": "BlondMe Champô Nutritivo",
+    "description": "Blonde Essentials · Bond Repair.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1595
+      },
+      {
+        "label": "1.000 ml",
+        "priceCents": 4250
+      }
+    ]
+  },
+  {
+    "line": "BlondMe",
+    "category": "tratamento-cuidado",
+    "name": "BlondMe Condicionador Nutritivo",
+    "description": "Blonde Essentials · Bond Repair.",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1865,
+        "image": "blondme-condicionador-nutritivo.webp"
+      },
+      {
+        "label": "1.000 ml",
+        "priceCents": 4385,
+        "image": "blondme-condicionador-nutritivo.webp"
+      }
+    ]
+  },
+  {
+    "line": "BlondMe",
+    "category": "tratamento-cuidado",
+    "name": "BlondMe Máscara Nutritiva",
+    "description": "Blonde Essentials · Bond Repair.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 2100
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 3995
+      }
+    ]
+  },
+  {
+    "line": "BlondMe",
+    "category": "tratamento-cuidado",
+    "name": "BlondMe Bálsamo Selante",
+    "description": "Blonde Essentials · Bondfinity.",
+    "variants": [
+      {
+        "label": "75 ml",
+        "priceCents": 1730,
+        "image": "blondme-balsamo-selante.webp"
+      }
+    ]
+  },
+  {
+    "line": "BlondMe",
+    "category": "tratamento-cuidado",
+    "name": "BlondMe Máscara de Reparação Profunda",
+    "description": "Blonde Essentials · Bondfinity.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 2100,
+        "image": "blondme-mascara-de-reparacao-profunda.webp"
+      },
+      {
+        "label": "1.000 ml",
+        "priceCents": 3995,
+        "image": "blondme-mascara-de-reparacao-profunda.webp"
+      }
+    ]
+  },
+  {
+    "line": "BlondMe",
+    "category": "tratamento-cuidado",
+    "name": "BlondMe Óleo Reparação Profunda",
+    "description": "Blonde Essentials · Bondfinity.",
+    "variants": [
+      {
+        "label": "50 ml",
+        "priceCents": 1910,
+        "image": "blondme-oleo-reparacao-profunda.webp"
+      }
+    ]
+  },
+  {
+    "line": "BlondMe",
+    "category": "tratamento-cuidado",
+    "name": "BlondMe Champô Roxo",
+    "description": "Tonalização com pigmentos roxos.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1595,
+        "image": "blondme-champo-roxo.webp"
+      },
+      {
+        "label": "1.000 ml",
+        "priceCents": 4250,
+        "image": "blondme-champo-roxo.webp"
+      }
+    ]
+  },
+  {
+    "line": "BlondMe",
+    "category": "tratamento-cuidado",
+    "name": "BlondMe Condicionador Roxo",
+    "description": "Tonalização com pigmentos roxos.",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1865
+      }
+    ]
+  },
+  {
+    "line": "BlondMe",
+    "category": "tratamento-cuidado",
+    "name": "BlondMe Máscara Roxa",
+    "description": "Tonalização com pigmentos roxos.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 2100
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 3995
+      }
+    ]
+  },
+  {
+    "line": "BlondMe",
+    "category": "tratamento-cuidado",
+    "name": "BlondMe Spray Condicionador Roxo",
+    "description": "Tonalização com pigmentos roxos.",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 1845,
+        "image": "blondme-spray-condicionador-roxo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Scalp Care Champô Anti-Caspa",
+    "description": "BC Scalp Care: para problemas de couro cabeludo.",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1315,
+        "image": "bc-scalp-care-champo-anti-caspa.webp"
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Scalp Care Champô Ativador de Raízes",
+    "description": "BC Scalp Care: para problemas de couro cabeludo.",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1315
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Scalp Care Champô Suavizante",
+    "description": "BC Scalp Care: para problemas de couro cabeludo.",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1315
+      },
+      {
+        "label": "1.000 ml (salão)",
+        "priceCents": 3805
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Scalp Care Sérum Anti-Caspa",
+    "description": "BC Scalp Care: para problemas de couro cabeludo.",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 2805
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Scalp Care Sérum Ativador de Raízes",
+    "description": "BC Scalp Care: para problemas de couro cabeludo.",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 2805
+      },
+      {
+        "label": "8 x 7 ml",
+        "priceCents": 3100
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Scalp Care Sérum Suavizante",
+    "description": "BC Scalp Care: para problemas de couro cabeludo.",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 2805
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Sun Champô 3 em 1",
+    "description": "BC Sun: para cabelo exposto ao sol, mar e cloro.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1315
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Sun Máscara 2 em 1",
+    "description": "BC Sun: para cabelo exposto ao sol, mar e cloro.",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 1875
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Sun Bálsamo de Verão 10 em 1",
+    "description": "BC Sun: para cabelo exposto ao sol, mar e cloro.",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 1600,
+        "image": "bc-sun-balsamo-de-verao-10-em-1.webp"
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Sun Spray Protetor",
+    "description": "BC Sun: para cabelo exposto ao sol, mar e cloro.",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 1600
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Sun Spray de Ondas",
+    "description": "BC Sun: para cabelo exposto ao sol, mar e cloro.",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 1600
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Volume Boost Champô",
+    "description": "BC Volume Boost: para cabelo fino.",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1200,
+        "image": "bc-volume-boost-champo.webp"
+      },
+      {
+        "label": "1.000 ml (salão)",
+        "priceCents": 3190,
+        "image": "bc-volume-boost-champo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Volume Boost Condicionador em Gel",
+    "description": "BC Volume Boost: para cabelo fino.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1555
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Volume Boost Espuma de Perfeição",
+    "description": "BC Volume Boost: para cabelo fino.",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 1390
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Color Freeze Champô",
+    "description": "BC Color Freeze: para cabelo com coloração e aclarado.",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1200,
+        "image": "bc-color-freeze-champo.webp"
+      },
+      {
+        "label": "500 ml (salão)",
+        "priceCents": 1740,
+        "image": "bc-color-freeze-champo.webp"
+      },
+      {
+        "label": "1.000 ml (salão)",
+        "priceCents": 3190,
+        "image": "bc-color-freeze-champo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Color Freeze Champô Silver",
+    "description": "BC Color Freeze: para cabelo com coloração e aclarado.",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1200
+      },
+      {
+        "label": "1.000 ml (salão)",
+        "priceCents": 3190
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Color Freeze Condicionador",
+    "description": "BC Color Freeze: para cabelo com coloração e aclarado.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1555
+      },
+      {
+        "label": "1.000 ml (salão)",
+        "priceCents": 3900
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Color Freeze Spray Condicionador",
+    "description": "BC Color Freeze: para cabelo com coloração e aclarado.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1555
+      },
+      {
+        "label": "400 ml (salão)",
+        "priceCents": 2265
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Color Freeze Máscara",
+    "description": "BC Color Freeze: para cabelo com coloração e aclarado.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1865
+      },
+      {
+        "label": "500 ml (salão)",
+        "priceCents": 2960
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Color Freeze Máscara Silver",
+    "description": "BC Color Freeze: para cabelo com coloração e aclarado.",
+    "variants": [
+      {
+        "label": "500 ml (salão)",
+        "priceCents": 2960
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Moisture Kick Champô",
+    "description": "BC Moisture Kick: para cabelo normal a seco.",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1200,
+        "image": "bc-moisture-kick-champo.webp"
+      },
+      {
+        "label": "500 ml (salão)",
+        "priceCents": 1740,
+        "image": "bc-moisture-kick-champo.webp"
+      },
+      {
+        "label": "1.000 ml (salão)",
+        "priceCents": 3190,
+        "image": "bc-moisture-kick-champo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Moisture Kick Condicionador",
+    "description": "BC Moisture Kick: para cabelo normal a seco.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1555
+      },
+      {
+        "label": "1.000 ml (salão)",
+        "priceCents": 3900
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Moisture Kick Spray Condicionador",
+    "description": "BC Moisture Kick: para cabelo normal a seco.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1555
+      },
+      {
+        "label": "400 ml (salão)",
+        "priceCents": 2265
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Moisture Kick Máscara",
+    "description": "BC Moisture Kick: para cabelo normal a seco.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 2100
+      },
+      {
+        "label": "500 ml (salão)",
+        "priceCents": 2960
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Moisture Kick Sérum de Ácido Hialurónico",
+    "description": "BC Moisture Kick: para cabelo normal a seco.",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 1450
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Repair Rescue Champô",
+    "description": "BC Repair Rescue: para cabelo danificado e demasiado processado.",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1200,
+        "image": "bc-repair-rescue-champo.webp"
+      },
+      {
+        "label": "500 ml (salão)",
+        "priceCents": 1740,
+        "image": "bc-repair-rescue-champo.webp"
+      },
+      {
+        "label": "1.000 ml (salão)",
+        "priceCents": 3190,
+        "image": "bc-repair-rescue-champo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Repair Rescue Condicionador",
+    "description": "BC Repair Rescue: para cabelo danificado e demasiado processado.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1555
+      },
+      {
+        "label": "1.000 ml (salão)",
+        "priceCents": 3900
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Repair Rescue Spray Condicionador",
+    "description": "BC Repair Rescue: para cabelo danificado e demasiado processado.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1555
+      },
+      {
+        "label": "400 ml (salão)",
+        "priceCents": 2265
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Repair Rescue Máscara",
+    "description": "BC Repair Rescue: para cabelo danificado e demasiado processado.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1865
+      },
+      {
+        "label": "500 ml (salão)",
+        "priceCents": 2960
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Repair Rescue Tratamento de Brilho",
+    "description": "BC Repair Rescue: para cabelo danificado e demasiado processado.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 2070
+      }
+    ]
+  },
+  {
+    "line": "Bonacure",
+    "category": "tratamento-cuidado",
+    "name": "BC Repair Rescue Sealed Ends+",
+    "description": "BC Repair Rescue: para cabelo danificado e demasiado processado.",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 2070
+      }
+    ]
+  },
+  {
+    "line": "Oil Ultime",
+    "category": "tratamento-cuidado",
+    "name": "Oil Ultime Óleo Finalizador de Argão",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 2140
+      }
+    ]
+  },
+  {
+    "line": "Oil Ultime",
+    "category": "tratamento-cuidado",
+    "name": "Oil Ultime Óleo Finalizador de Figo da Índia",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 2140,
+        "image": "oil-ultime-oleo-finalizador-de-figo-da-india.webp"
+      }
+    ]
+  },
+  {
+    "line": "Oil Ultime",
+    "category": "tratamento-cuidado",
+    "name": "Oil Ultime Óleo Finalizador de Rosas",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 2140
+      }
+    ]
+  },
+  {
+    "line": "Silhouette",
+    "category": "styling",
+    "name": "Silhouette Laca de Fixação Extra Forte",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1175,
+        "image": "silhouette-laca-de-fixacao-extra-forte.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 1575,
+        "image": "silhouette-laca-de-fixacao-extra-forte.webp"
+      },
+      {
+        "label": "750 ml",
+        "priceCents": 1965,
+        "image": "silhouette-laca-de-fixacao-extra-forte.webp"
+      }
+    ]
+  },
+  {
+    "line": "Silhouette",
+    "category": "styling",
+    "name": "Silhouette Laca de Fixação Extra Forte Não Aerossol",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1175
+      },
+      {
+        "label": "1.000 ml",
+        "priceCents": 3470
+      }
+    ]
+  },
+  {
+    "line": "Silhouette",
+    "category": "styling",
+    "name": "Silhouette Espuma de Fixação Extra Forte",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1185
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 1965
+      }
+    ]
+  },
+  {
+    "line": "Silhouette",
+    "category": "styling",
+    "name": "Silhouette Gel de Fixação Extra Forte",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1650
+      }
+    ]
+  },
+  {
+    "line": "Silhouette",
+    "category": "styling",
+    "name": "Silhouette Espuma de Fixação Flexível",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1185
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 1965
+      }
+    ]
+  },
+  {
+    "line": "Silhouette",
+    "category": "styling",
+    "name": "Silhouette Laca de Fixação Flexível",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1175,
+        "image": "silhouette-laca-de-fixacao-flexivel.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 1575,
+        "image": "silhouette-laca-de-fixacao-flexivel.webp"
+      },
+      {
+        "label": "750 ml",
+        "priceCents": 1965,
+        "image": "silhouette-laca-de-fixacao-flexivel.webp"
+      }
+    ]
+  },
+  {
+    "line": "Silhouette",
+    "category": "styling",
+    "name": "Silhouette Loção de Mise",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1370
+      }
+    ]
+  },
+  {
+    "line": "Professionnelle",
+    "category": "styling",
+    "name": "Professionnelle Lacque",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 1345,
+        "image": "professionnelle-lacque.webp"
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Flatliner",
+    "description": "Finalização · Brilho e suavidade.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1625,
+        "image": "osis-flatliner.webp"
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Super Shield",
+    "description": "Finalização · Brilho e suavidade.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1600
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Glow",
+    "description": "Finalização · Brilho e suavidade.",
+    "variants": [
+      {
+        "label": "50 ml",
+        "priceCents": 1600
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Sparkler",
+    "description": "Finalização · Brilho e suavidade.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1600
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Bounty Balm",
+    "description": "Finalização · Ondas e caracóis.",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 1600
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Curl Jam",
+    "description": "Finalização · Ondas e caracóis.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1625
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Tipsy Twirl",
+    "description": "Finalização · Ondas e caracóis.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1625
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Curl Retouch",
+    "description": "Finalização · Ondas e caracóis.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1360
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Curl Soufflé",
+    "description": "Finalização · Ondas e caracóis.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1360,
+        "image": "osis-curl-souffle.webp"
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Hairbody",
+    "description": "Finalização · Volume e corpo.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1625
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Upload",
+    "description": "Finalização · Volume e corpo.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1625
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Air Whip",
+    "description": "Finalização · Volume e corpo.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1360
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Soft Dust",
+    "description": "Finalização · Volume e corpo.",
+    "variants": [
+      {
+        "label": "10 g",
+        "priceCents": 1600
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Grip",
+    "description": "Finalização · Volume e corpo.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1360
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Volume Up",
+    "description": "Finalização · Volume e corpo.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1600,
+        "image": "osis-volume-up.webp"
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Velvet",
+    "description": "Finalização · Textura.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1600,
+        "image": "osis-velvet.webp"
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Texture Craft",
+    "description": "Finalização · Textura.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1600
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Dust It",
+    "description": "Finalização · Textura.",
+    "variants": [
+      {
+        "label": "10 g",
+        "priceCents": 1600
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Mess Up",
+    "description": "Finalização · Textura.",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 1600
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Mighty Matte",
+    "description": "Finalização · Textura.",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 1600
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Flexwax",
+    "description": "Finalização · Textura.",
+    "variants": [
+      {
+        "label": "85 ml",
+        "priceCents": 1600
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Thrill",
+    "description": "Finalização · Textura.",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 1600
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Rock Hard",
+    "description": "Finalização · Textura.",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 1600
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Refresh Dust",
+    "description": "Finalização · Segundo dia.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1600,
+        "image": "osis-refresh-dust.webp"
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Elastic",
+    "description": "Finalização · Fixação.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1360,
+        "image": "osis-elastic.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 1875,
+        "image": "osis-elastic.webp"
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Freeze",
+    "description": "Finalização · Fixação.",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1360
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 1875
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Freeze Pump",
+    "description": "Finalização · Fixação.",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1355
+      }
+    ]
+  },
+  {
+    "line": "OSiS+",
+    "category": "styling",
+    "name": "OSiS+ Session",
+    "description": "Finalização · Fixação.",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 565
+      },
+      {
+        "label": "300 ml",
+        "priceCents": 1360
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 1875
+      }
+    ]
+  }
+]

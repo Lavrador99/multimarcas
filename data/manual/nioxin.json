@@ -1,0 +1,344 @@
+[
+  {
+    "line": "Nioxin Sistema Anti-Queda",
+    "category": "tratamento-cuidado",
+    "name": "Nioxin Antihairloss Shampoo",
+    "variants": [
+      {
+        "label": "475 ml",
+        "priceCents": 4160,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "240 ml",
+        "priceCents": 2600,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Nioxin Sistema Anti-Queda",
+    "category": "tratamento-cuidado",
+    "name": "Nioxin Serum Antihairloss",
+    "variants": [
+      {
+        "label": "70 ml",
+        "priceCents": 5810,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Nioxin Tratamentos",
+    "category": "tratamento-cuidado",
+    "name": "Nioxin Serum Night Density Rescue",
+    "variants": [
+      {
+        "label": "70 ml",
+        "priceCents": 5810,
+        "unitsPerBox": 12,
+        "image": "nioxin-serum-night-density-rescue.webp"
+      }
+    ]
+  },
+  {
+    "line": "Nioxin Tratamentos",
+    "category": "tratamento-cuidado",
+    "name": "Nioxin Diaboost",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 5810,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Nioxin Tratamentos",
+    "category": "tratamento-cuidado",
+    "name": "Nioxin Hair Booster",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 5810,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Nioxin Tratamentos",
+    "category": "tratamento-cuidado",
+    "name": "Nioxin Deep Repair Mask",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 5210,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "150 ml",
+        "priceCents": 2080,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Nioxin Dermabrasion",
+    "category": "tratamento-cuidado",
+    "name": "Nioxin Dermabrasion",
+    "variants": [
+      {
+        "label": "75 ml",
+        "priceCents": 2250,
+        "unitsPerBox": 12,
+        "image": "nioxin-dermabrasion.webp"
+      }
+    ]
+  },
+  {
+    "line": "Nioxin Anti-Envelhecimento",
+    "category": "tratamento-cuidado",
+    "name": "Nioxin Age Defense Shampoo",
+    "variants": [
+      {
+        "label": "475 ml",
+        "priceCents": 4160,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "240 ml",
+        "priceCents": 2600,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "50 ml",
+        "priceCents": 490,
+        "unitsPerBox": 60
+      }
+    ]
+  },
+  {
+    "line": "Nioxin Anti-Envelhecimento",
+    "category": "tratamento-cuidado",
+    "name": "Nioxin Age Defense Conditioner",
+    "variants": [
+      {
+        "label": "475 ml",
+        "priceCents": 4160,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "240 ml",
+        "priceCents": 2600,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "30 ml",
+        "priceCents": 490,
+        "unitsPerBox": 60
+      }
+    ]
+  },
+  {
+    "line": "Nioxin Anti-Envelhecimento",
+    "category": "tratamento-cuidado",
+    "name": "Nioxin Age Defense Serum",
+    "variants": [
+      {
+        "label": "70 ml",
+        "priceCents": 5810,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Nioxin Sistema 1",
+    "category": "tratamento-cuidado",
+    "name": "Nioxin Sistema 1 Shampoo",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 4160,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "300 ml",
+        "priceCents": 2080,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Nioxin Sistema 1",
+    "category": "tratamento-cuidado",
+    "name": "Nioxin Sistema 1 Conditioner",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 4140,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "300 ml",
+        "priceCents": 2080,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Nioxin Sistema 1",
+    "category": "tratamento-cuidado",
+    "name": "Nioxin Sistema 1 Tratamento",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 2080,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Nioxin Sistema 1",
+    "category": "tratamento-cuidado",
+    "name": "Nioxin Sistema 1 Trial Kit",
+    "variants": [
+      {
+        "label": "150 + 150 + 50 ml",
+        "priceCents": 4160,
+        "unitsPerBox": 12,
+        "image": "nioxin-sistema-1-trial-kit.webp"
+      }
+    ]
+  },
+  {
+    "line": "Nioxin Sistema 1",
+    "category": "tratamento-cuidado",
+    "name": "Nioxin Sistema 1 Loyalty Kit",
+    "variants": [
+      {
+        "label": "300 + 300 + 150 ml",
+        "priceCents": 4990,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Nioxin Scalp Recovery",
+    "category": "tratamento-cuidado",
+    "name": "Nioxin Scalp Recovery Shampoo",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 4160,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "200 ml",
+        "priceCents": 2080,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Nioxin Scalp Recovery",
+    "category": "tratamento-cuidado",
+    "name": "Nioxin Scalp Recovery Conditioner",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 4160,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "200 ml",
+        "priceCents": 2080,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Nioxin Scalp Recovery",
+    "category": "tratamento-cuidado",
+    "name": "Nioxin Scalp Recovery Kit",
+    "variants": [
+      {
+        "label": "200 + 200 + 100 ml",
+        "priceCents": 6180,
+        "unitsPerBox": 6,
+        "image": "nioxin-scalp-recovery-kit.webp"
+      }
+    ]
+  },
+  {
+    "line": "Nioxin Scalp Recovery",
+    "category": "tratamento-cuidado",
+    "name": "Nioxin Scalp Recovery Serum",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 2600,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Nioxin Scalp Recovery",
+    "category": "tratamento-cuidado",
+    "name": "Nioxin Purifying Exfoliator",
+    "variants": [
+      {
+        "label": "50 ml",
+        "priceCents": 2600,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Nioxin Styling",
+    "category": "styling",
+    "name": "Nioxin Strong Hold Spray",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 2600,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Nioxin Styling",
+    "category": "styling",
+    "name": "Nioxin Instant Fullness",
+    "variants": [
+      {
+        "label": "180 ml",
+        "priceCents": 2600,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Nioxin Styling",
+    "category": "styling",
+    "name": "Nioxin Thickening Spray",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 2600,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Nioxin Styling",
+    "category": "styling",
+    "name": "Nioxin Thickening Gel",
+    "variants": [
+      {
+        "label": "140 ml",
+        "priceCents": 2450,
+        "unitsPerBox": 12
+      }
+    ]
+  }
+]

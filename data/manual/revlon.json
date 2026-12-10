@@ -1,0 +1,2147 @@
+[
+  {
+    "line": "Revlonissimo Colorsmetique",
+    "category": "coloracao",
+    "name": "Revlonissimo CC Colorsmetique",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1190,
+        "unitsPerBox": 36
+      }
+    ]
+  },
+  {
+    "line": "Revlonissimo Colorsmetique",
+    "category": "coloracao",
+    "name": "Revlonissimo CC Colorsmetique Intense Blonde",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1190,
+        "unitsPerBox": 36
+      }
+    ]
+  },
+  {
+    "line": "Revlonissimo Colorsmetique",
+    "category": "coloracao",
+    "name": "Revlonissimo CC Colorsmetique High Coverage (HC)",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1265,
+        "unitsPerBox": 36
+      }
+    ]
+  },
+  {
+    "line": "Revlonissimo Colorsmetique",
+    "category": "coloracao",
+    "name": "Revlonissimo Cromatics",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1375,
+        "unitsPerBox": 36
+      }
+    ]
+  },
+  {
+    "line": "Revlonissimo Colorsmetique",
+    "category": "coloracao",
+    "name": "Revlonissimo Colorsmetique Pure Colors",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1375,
+        "unitsPerBox": 36
+      }
+    ]
+  },
+  {
+    "line": "Revlonissimo Colorsmetique",
+    "category": "coloracao",
+    "name": "Revlonissimo Colorsmetique Satinescent",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1375,
+        "unitsPerBox": 36
+      }
+    ]
+  },
+  {
+    "line": "Nutri Color Filters",
+    "category": "coloracao",
+    "name": "Nutri Color Filters",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "240 ml (boião)",
+        "reference": "7258709",
+        "priceCents": 2915,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "100 ml (tubo)",
+        "reference": "7258708",
+        "priceCents": 1310,
+        "unitsPerBox": 36
+      }
+    ]
+  },
+  {
+    "line": "Revlon Professional",
+    "category": "coloracao",
+    "name": "Color Clean",
+    "variants": [
+      {
+        "label": "250 ml",
+        "reference": "7244979",
+        "ean": "8432225097008",
+        "priceCents": 1315,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Revlon Professional",
+    "category": "coloracao",
+    "name": "Barrier Cream",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "7244978",
+        "ean": "8432225096995",
+        "priceCents": 1615,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Revlon Professional",
+    "category": "coloracao",
+    "name": "Color Remover",
+    "variants": [
+      {
+        "label": "2 x 100 ml",
+        "reference": "7244977",
+        "ean": "8432225096988",
+        "priceCents": 4125,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Color Excel",
+    "category": "coloracao",
+    "name": "Color Excel",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "70 ml",
+        "reference": "7270040",
+        "priceCents": 1275,
+        "unitsPerBox": 36
+      }
+    ]
+  },
+  {
+    "line": "Color Excel",
+    "category": "descoloracao-oxidantes",
+    "name": "Color Excel Energizer",
+    "variants": [
+      {
+        "label": "6 vol (1,8%) 900 ml",
+        "reference": "7269931",
+        "ean": "8007376064799",
+        "priceCents": 1365,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "10 vol (3%) 900 ml",
+        "reference": "7270098",
+        "ean": "8007376064140",
+        "priceCents": 1365,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "15 vol (4,5%) 900 ml",
+        "reference": "7269930",
+        "ean": "8007376064133",
+        "priceCents": 1365,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "10 vol (3%) 70 ml",
+        "reference": "7270092000",
+        "ean": "8007376064782",
+        "priceCents": 650,
+        "unitsPerBox": 24
+      }
+    ]
+  },
+  {
+    "line": "Color Excel",
+    "category": "coloracao",
+    "name": "Color Excel Gloss",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "70 ml",
+        "reference": "7269831",
+        "priceCents": 1275,
+        "unitsPerBox": 36
+      }
+    ]
+  },
+  {
+    "line": "Color Excel",
+    "category": "descoloracao-oxidantes",
+    "name": "Color Excel Gloss Developer 4 vol (1,2%)",
+    "variants": [
+      {
+        "label": "900 ml",
+        "reference": "7269929",
+        "ean": "8007376064126",
+        "priceCents": 1365,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "70 ml",
+        "reference": "7270083001",
+        "ean": "8007376064621",
+        "priceCents": 650,
+        "unitsPerBox": 24
+      }
+    ]
+  },
+  {
+    "line": "Color Sublime",
+    "category": "coloracao",
+    "name": "Revlonissimo Color Sublime",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "75 ml",
+        "reference": "7260742",
+        "priceCents": 1275,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Color Sublime",
+    "category": "coloracao",
+    "name": "Revlonissimo Color Sublime Mix",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "75 ml",
+        "reference": "7260742",
+        "priceCents": 1275,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Color Sublime",
+    "category": "descoloracao-oxidantes",
+    "name": "Color Sublime Developer",
+    "variants": [
+      {
+        "label": "15 vol 900 ml",
+        "reference": "7271971",
+        "ean": "8007376067493",
+        "priceCents": 1365,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "25 vol 900 ml",
+        "reference": "7271972",
+        "ean": "8007376067509",
+        "priceCents": 1365,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "35 vol 900 ml",
+        "reference": "7271973",
+        "ean": "8007376067516",
+        "priceCents": 1365,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "25 vol 75 ml",
+        "reference": "7272018",
+        "ean": "8007376067783",
+        "priceCents": 710,
+        "unitsPerBox": 24
+      }
+    ]
+  },
+  {
+    "line": "Oxidantes",
+    "category": "descoloracao-oxidantes",
+    "name": "Creme Peroxide",
+    "variants": [
+      {
+        "label": "10 vol 900 ml",
+        "reference": "7266839",
+        "ean": "8007376059047",
+        "priceCents": 1335,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "20 vol 900 ml",
+        "reference": "7266839",
+        "ean": "8007376059054",
+        "priceCents": 1335,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "30 vol 900 ml",
+        "reference": "7266839",
+        "ean": "8007376059078",
+        "priceCents": 1335,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "40 vol 900 ml",
+        "reference": "7266839",
+        "ean": "8007376059092",
+        "priceCents": 1335,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "20 vol 90 ml",
+        "reference": "7272633",
+        "ean": "8007376069664",
+        "priceCents": 650,
+        "unitsPerBox": 24
+      }
+    ]
+  },
+  {
+    "line": "Magnet",
+    "category": "descoloracao-oxidantes",
+    "name": "Magnet Clay 8 Powder",
+    "variants": [
+      {
+        "label": "400 g",
+        "reference": "7272168",
+        "ean": "8432225141916",
+        "priceCents": 4310,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Magnet",
+    "category": "descoloracao-oxidantes",
+    "name": "Magnet Blondes Clay Sachets",
+    "variants": [
+      {
+        "label": "20 x 30 g",
+        "reference": "7272170",
+        "priceCents": 7440,
+        "unitsPerBox": 5
+      }
+    ]
+  },
+  {
+    "line": "Magnet",
+    "category": "descoloracao-oxidantes",
+    "name": "Magnet Blondes 9 Powder",
+    "variants": [
+      {
+        "label": "750 g",
+        "reference": "7260037",
+        "ean": "8432225126777",
+        "priceCents": 7290,
+        "unitsPerBox": 6
+      },
+      {
+        "label": "20 x 45 g",
+        "reference": "7260034",
+        "ean": "8432225126746",
+        "priceCents": 10140,
+        "unitsPerBox": 5
+      }
+    ]
+  },
+  {
+    "line": "Magnet",
+    "category": "descoloracao-oxidantes",
+    "name": "Magnet Blondes 7 Powder",
+    "variants": [
+      {
+        "label": "750 g",
+        "reference": "7266698",
+        "ean": "8432225126760",
+        "priceCents": 7290,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Magnet",
+    "category": "descoloracao-oxidantes",
+    "name": "Magnet Blondes Soft Light",
+    "variants": [
+      {
+        "label": "60 ml",
+        "reference": "7260046",
+        "ean": "8007376048690",
+        "priceCents": 1415,
+        "unitsPerBox": 36
+      }
+    ]
+  },
+  {
+    "line": "Magnet",
+    "category": "descoloracao-oxidantes",
+    "name": "Magnet Blondes Developer",
+    "variants": [
+      {
+        "label": "10 vol 900 ml",
+        "reference": "7270370",
+        "ean": "8007376065307",
+        "priceCents": 1370,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "20 vol 900 ml",
+        "reference": "7270371",
+        "ean": "8007376065352",
+        "priceCents": 1370,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "30 vol 900 ml",
+        "reference": "7270372",
+        "ean": "8007376065369",
+        "priceCents": 1370,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "20 vol 90 ml",
+        "reference": "7270373000",
+        "ean": "8007376065376",
+        "priceCents": 745,
+        "unitsPerBox": 24
+      }
+    ]
+  },
+  {
+    "line": "Magnet",
+    "category": "descoloracao-oxidantes",
+    "name": "Magnet Pigmented Oil",
+    "variants": [
+      {
+        "label": "50 ml",
+        "reference": "7272167",
+        "ean": "8432225141909",
+        "priceCents": 2475,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Magnet",
+    "category": "tratamento-cuidado",
+    "name": "Magnet Post-Technical Shampoo",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "reference": "72744450",
+        "ean": "8432225145365",
+        "priceCents": 4585,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Magnet",
+    "category": "tratamento-cuidado",
+    "name": "Magnet Post-Technical Treatment",
+    "variants": [
+      {
+        "label": "500 ml",
+        "reference": "7274251",
+        "ean": "8432225144818",
+        "priceCents": 4600,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Magnet",
+    "category": "tratamento-cuidado",
+    "name": "Magnet Blondes Ultimate Repair",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "7274252",
+        "ean": "8432225144825",
+        "priceCents": 1835,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Lasting Shape",
+    "category": "styling",
+    "name": "Lasting Shape Smooth Sensitised",
+    "variants": [
+      {
+        "label": "250 ml",
+        "reference": "7221274",
+        "ean": "8432225078113",
+        "priceCents": 3180,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Lasting Shape",
+    "category": "styling",
+    "name": "Lasting Shape Smooth Neutralizer",
+    "variants": [
+      {
+        "label": "850 ml",
+        "reference": "7221275",
+        "ean": "8432225078120",
+        "priceCents": 2050,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Lasting Shape",
+    "category": "styling",
+    "name": "Lasting Shape Curly Resistant Hair",
+    "variants": [
+      {
+        "label": "3 x 100 ml",
+        "reference": "7269449",
+        "ean": "8007376063402",
+        "priceCents": 4590,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Lasting Shape",
+    "category": "styling",
+    "name": "Lasting Shape Curly Natural Hair",
+    "variants": [
+      {
+        "label": "3 x 100 ml",
+        "reference": "7269451",
+        "ean": "8007376063426",
+        "priceCents": 4590,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Lasting Shape",
+    "category": "styling",
+    "name": "Lasting Shape Curly Sensitive Hair",
+    "variants": [
+      {
+        "label": "3 x 100 ml",
+        "reference": "7269450",
+        "ean": "8007376063419",
+        "priceCents": 4590,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Lasting Shape",
+    "category": "styling",
+    "name": "Lasting Shape Curly Neutralizer",
+    "variants": [
+      {
+        "label": "850 ml",
+        "reference": "7222605",
+        "ean": "8432225078168",
+        "priceCents": 2050,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Color Protective Shampoo",
+    "variants": [
+      {
+        "label": "250 ml",
+        "reference": "7271364",
+        "ean": "8432225114750",
+        "priceCents": 1470,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "1.000 ml",
+        "reference": "7271405",
+        "ean": "8432225114606",
+        "priceCents": 4095,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Color Shampoo sem Sulfatos",
+    "variants": [
+      {
+        "label": "250 ml",
+        "reference": "7255971",
+        "ean": "8432225114736",
+        "priceCents": 1470,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "1.000 ml",
+        "reference": "7255972",
+        "ean": "8432225114743",
+        "priceCents": 4095,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Color Purple Cleanser",
+    "variants": [
+      {
+        "label": "250 ml",
+        "reference": "7270334",
+        "ean": "8432225139371",
+        "priceCents": 1605,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "1.000 ml",
+        "reference": "7270331",
+        "ean": "8432225139340",
+        "priceCents": 4425,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Color Melting Conditioner",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "7271132",
+        "ean": "8432225114712",
+        "priceCents": 1470,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "750 ml",
+        "reference": "7271133",
+        "ean": "8432225114729",
+        "priceCents": 3980,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Color Protective Mask",
+    "variants": [
+      {
+        "label": "250 ml",
+        "reference": "7260768",
+        "ean": "8432225127514",
+        "priceCents": 2500,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "500 ml",
+        "reference": "7255964",
+        "ean": "8432225114668",
+        "priceCents": 4190,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Color Purple Drops",
+    "variants": [
+      {
+        "label": "50 ml",
+        "reference": "7255995",
+        "ean": "8432225114903",
+        "priceCents": 2365,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Balayage Care Cream",
+    "variants": [
+      {
+        "label": "150 ml",
+        "reference": "7270887",
+        "ean": "8432225140643",
+        "priceCents": 2400,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Repair Pre-Wash Leave-In",
+    "variants": [
+      {
+        "label": "150 ml",
+        "reference": "7272658",
+        "ean": "8432225142920",
+        "priceCents": 2400,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Repair Shampoo",
+    "variants": [
+      {
+        "label": "250 ml",
+        "reference": "7272653",
+        "ean": "8432225142876",
+        "priceCents": 1470,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "1.000 ml",
+        "reference": "7272684",
+        "ean": "8432225142968",
+        "priceCents": 4095,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Repair Melting Conditioner",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "7272655",
+        "ean": "8432225142890",
+        "priceCents": 1470,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "750 ml",
+        "reference": "7272656",
+        "ean": "8432225142906",
+        "priceCents": 3980,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Repair Mask",
+    "variants": [
+      {
+        "label": "250 ml",
+        "reference": "7272654",
+        "ean": "8432225142883",
+        "priceCents": 2500,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "500 ml",
+        "reference": "7272659",
+        "ean": "8432225142937",
+        "priceCents": 4190,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Repair Sealing Drops",
+    "variants": [
+      {
+        "label": "50 ml",
+        "reference": "7272657",
+        "ean": "8432225114910",
+        "priceCents": 2365,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Hydration Shampoo",
+    "variants": [
+      {
+        "label": "250 ml",
+        "reference": "7255904",
+        "ean": "8432225114521",
+        "priceCents": 1470,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "1.000 ml",
+        "reference": "7255905",
+        "ean": "8432225114538",
+        "priceCents": 4095,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Hydration Melting Conditioner",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "7255906",
+        "ean": "8432225114545",
+        "priceCents": 1470,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "750 ml",
+        "reference": "7255907",
+        "ean": "8432225114552",
+        "priceCents": 3980,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Hydration Rich Mask",
+    "variants": [
+      {
+        "label": "250 ml",
+        "reference": "7260766",
+        "ean": "8432225127491",
+        "priceCents": 2500,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "500 ml",
+        "reference": "7255909",
+        "ean": "8432225114576",
+        "priceCents": 4190,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Hydration Scalp Moist Lotion",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "7268698",
+        "ean": "8432225137339",
+        "priceCents": 3195,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Hydration Drops",
+    "variants": [
+      {
+        "label": "50 ml",
+        "reference": "7255911",
+        "ean": "8432225114590",
+        "priceCents": 2365,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Volume Magnifying Shampoo",
+    "variants": [
+      {
+        "label": "250 ml",
+        "reference": "7255892",
+        "ean": "8432225114378",
+        "priceCents": 1470,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "1.000 ml",
+        "reference": "7255893",
+        "ean": "8432225114385",
+        "priceCents": 4095,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Volume Melting Conditioner",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "7255894",
+        "ean": "8432225114392",
+        "priceCents": 1470,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "styling",
+    "name": "Re/Start Volume Body Foam",
+    "variants": [
+      {
+        "label": "165 ml",
+        "reference": "7255943",
+        "ean": "8432225114613",
+        "priceCents": 2265,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Balance Anti-Dandruff Shampoo",
+    "variants": [
+      {
+        "label": "250 ml",
+        "reference": "7255898",
+        "ean": "8432225114446",
+        "priceCents": 1470,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Balance Soothing Shampoo",
+    "variants": [
+      {
+        "label": "250 ml",
+        "reference": "7255900",
+        "ean": "8432225114460",
+        "priceCents": 1470,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Balance Purifying Shampoo",
+    "variants": [
+      {
+        "label": "250 ml",
+        "reference": "7255902",
+        "ean": "8432225114507",
+        "priceCents": 1470,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Density Anti Hair Loss Shampoo",
+    "variants": [
+      {
+        "label": "250 ml",
+        "reference": "7260653",
+        "ean": "8432225127378",
+        "priceCents": 1605,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Density Fortifying Conditioner",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "7260655",
+        "ean": "8432225127392",
+        "priceCents": 1645,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Density Anti Hair Loss Treatment",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "7260657",
+        "ean": "8432225127415",
+        "priceCents": 3195,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "12 x 5 ml",
+        "reference": "7260658",
+        "ean": "8432225127422",
+        "priceCents": 3315,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Curls Nourishing Cleanser",
+    "variants": [
+      {
+        "label": "250 ml",
+        "reference": "7264694",
+        "ean": "8432225132785",
+        "priceCents": 1470,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "1.000 ml",
+        "reference": "7264695",
+        "ean": "8432225132792",
+        "priceCents": 4095,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Curls Nourishing Conditioner",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "7264696",
+        "ean": "8432225132808",
+        "priceCents": 1470,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "750 ml",
+        "reference": "7264697",
+        "ean": "8432225132815",
+        "priceCents": 3980,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Curls Nourishing Mask",
+    "variants": [
+      {
+        "label": "250 ml",
+        "reference": "7264698",
+        "ean": "8432225132822",
+        "priceCents": 2500,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "500 ml",
+        "reference": "7264699",
+        "ean": "8432225132839",
+        "priceCents": 4190,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "styling",
+    "name": "Re/Start Curls Defining Cream",
+    "variants": [
+      {
+        "label": "150 ml",
+        "reference": "7264700",
+        "ean": "8432225132846",
+        "priceCents": 2400,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "styling",
+    "name": "Re/Start Curls Refreshing Tonic",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "7264701",
+        "ean": "8432225132853",
+        "priceCents": 2400,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Curls Multipurpose Gel-to-Oil",
+    "variants": [
+      {
+        "label": "150 ml",
+        "reference": "7264702",
+        "ean": "8432225132860",
+        "priceCents": 2400,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Color & Shine Sealer Shot",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "7268279",
+        "ean": "8432225136851",
+        "priceCents": 2850,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Density Fortifying Shot",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "7268280",
+        "ean": "8432225136868",
+        "priceCents": 2850,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Repair Bonding Shot",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "7268278",
+        "ean": "8432225136844",
+        "priceCents": 2850,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Re/Start",
+    "category": "tratamento-cuidado",
+    "name": "Re/Start Powder Primer Sachets",
+    "variants": [
+      {
+        "label": "30 x 5 g",
+        "reference": "7268281",
+        "ean": "8432225136875",
+        "priceCents": 6105,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Equave",
+    "category": "tratamento-cuidado",
+    "name": "Equave Hydro Detangling Conditioner",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "7268563",
+        "ean": "8432225137018",
+        "priceCents": 1820,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "500 ml",
+        "reference": "7268562",
+        "ean": "8432225137001",
+        "priceCents": 2645,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Equave",
+    "category": "tratamento-cuidado",
+    "name": "Equave Anti-Brassiness Detangling Conditioner",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "7268564",
+        "ean": "8432225137025",
+        "priceCents": 1820,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Equave",
+    "category": "tratamento-cuidado",
+    "name": "Equave Strengthening Detangling Conditioner",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "7268565",
+        "ean": "8432225137032",
+        "priceCents": 1820,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Equave",
+    "category": "tratamento-cuidado",
+    "name": "Equave Curls Detangling Conditioner",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "7268566",
+        "ean": "8432225137049",
+        "priceCents": 1820,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Equave",
+    "category": "tratamento-cuidado",
+    "name": "Equave Color Detangling Conditioner",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "7268568",
+        "ean": "8432225137056",
+        "priceCents": 1820,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Equave",
+    "category": "tratamento-cuidado",
+    "name": "Equave 3 Phases",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "7268571",
+        "ean": "8432225137087",
+        "priceCents": 1920,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Equave",
+    "category": "tratamento-cuidado",
+    "name": "Equave Shampoo",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "7268570",
+        "ean": "8432225137070",
+        "priceCents": 650,
+        "unitsPerBox": 21
+      },
+      {
+        "label": "485 ml",
+        "reference": "7268569",
+        "ean": "8432225137063",
+        "priceCents": 2040,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Equave",
+    "category": "tratamento-cuidado",
+    "name": "Equave Kids Detangling Conditioner",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "7255222",
+        "ean": "8432225113319",
+        "priceCents": 1795,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Equave",
+    "category": "tratamento-cuidado",
+    "name": "Equave Kids Shampoo Apple",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "7255221",
+        "ean": "8432225113302",
+        "priceCents": 1910,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Equave",
+    "category": "tratamento-cuidado",
+    "name": "Equave Kids Princess Conditioner",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "7244915",
+        "ean": "8432225096568",
+        "priceCents": 1795,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Equave",
+    "category": "tratamento-cuidado",
+    "name": "Equave Kids Princess Shampoo",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "7252733",
+        "ean": "8432225111445",
+        "priceCents": 1910,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Equave",
+    "category": "tratamento-cuidado",
+    "name": "Equave Sun Detangling Conditioner",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "7268575",
+        "ean": "8432225137131",
+        "priceCents": 1070,
+        "unitsPerBox": 21
+      }
+    ]
+  },
+  {
+    "line": "Revlonissimo Color Care",
+    "category": "tratamento-cuidado",
+    "name": "Revlonissimo Color Care Conditioning Shampoo Brave Reds",
+    "variants": [
+      {
+        "label": "275 ml",
+        "reference": "7241822",
+        "ean": "8432225091518",
+        "priceCents": 1300,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Revlonissimo Color Care",
+    "category": "tratamento-cuidado",
+    "name": "Revlonissimo Color Care Conditioning Shampoo Golden Blondes",
+    "variants": [
+      {
+        "label": "275 ml",
+        "reference": "7241818",
+        "ean": "8432225091471",
+        "priceCents": 1300,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Revlonissimo Color Care",
+    "category": "tratamento-cuidado",
+    "name": "Revlonissimo Color Care Conditioning Shampoo Intense Coppers",
+    "variants": [
+      {
+        "label": "275 ml",
+        "reference": "7241821",
+        "ean": "8432225091501",
+        "priceCents": 1300,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Revlonissimo Color Care",
+    "category": "tratamento-cuidado",
+    "name": "Revlonissimo Color Care Conditioning Shampoo Stunning Highlights",
+    "variants": [
+      {
+        "label": "275 ml",
+        "reference": "7270335",
+        "ean": "8432225139388",
+        "priceCents": 1300,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Orofluido",
+    "category": "tratamento-cuidado",
+    "name": "Orofluido Original Elixir",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "7261034",
+        "ean": "8432225127859",
+        "priceCents": 2965,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Orofluido",
+    "category": "tratamento-cuidado",
+    "name": "Orofluido Radiance Argan Shampoo",
+    "variants": [
+      {
+        "label": "50 ml",
+        "reference": "7262482",
+        "ean": "8432225128603",
+        "priceCents": 560,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "240 ml",
+        "reference": "7261035",
+        "ean": "8432225127866",
+        "priceCents": 1865,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "1.000 ml",
+        "reference": "7261036",
+        "ean": "8432225127873",
+        "priceCents": 3940,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Orofluido",
+    "category": "tratamento-cuidado",
+    "name": "Orofluido Radiance Argan Conditioner",
+    "variants": [
+      {
+        "label": "50 ml",
+        "reference": "7262483",
+        "ean": "8432225128610",
+        "priceCents": 560,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "240 ml",
+        "reference": "7261037",
+        "ean": "8432225127880",
+        "priceCents": 1900,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "1.000 ml",
+        "reference": "7261038",
+        "ean": "8432225127897",
+        "priceCents": 3940,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Orofluido",
+    "category": "tratamento-cuidado",
+    "name": "Orofluido Original Mask",
+    "variants": [
+      {
+        "label": "250 ml",
+        "reference": "7261039",
+        "ean": "8432225127903",
+        "priceCents": 1820,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "500 ml",
+        "reference": "7261040",
+        "ean": "8432225127910",
+        "priceCents": 4175,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Orofluido",
+    "category": "estetica-pele",
+    "name": "Orofluido Body Cream",
+    "variants": [
+      {
+        "label": "50 ml",
+        "reference": "7262484",
+        "ean": "8432225128627",
+        "priceCents": 690,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "200 ml",
+        "reference": "7269849",
+        "ean": "8432225127927",
+        "priceCents": 2005,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Uniq One",
+    "category": "tratamento-cuidado",
+    "name": "Uniq One Hair Treatment",
+    "variants": [
+      {
+        "label": "50 ml",
+        "reference": "7270475",
+        "ean": "8411126072925",
+        "priceCents": 810,
+        "unitsPerBox": 24
+      },
+      {
+        "label": "150 ml",
+        "reference": "7262868",
+        "ean": "8432225129778",
+        "priceCents": 1990,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Uniq One",
+    "category": "tratamento-cuidado",
+    "name": "Uniq One AB Edition",
+    "variants": [
+      {
+        "label": "150 ml",
+        "reference": "7274009",
+        "ean": "8432225144085",
+        "priceCents": 1990,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Uniq One",
+    "category": "tratamento-cuidado",
+    "name": "Uniq One Hair Treatment Green Tea",
+    "variants": [
+      {
+        "label": "150 ml",
+        "reference": "7262876",
+        "ean": "8432225129853",
+        "priceCents": 1990,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Uniq One",
+    "category": "tratamento-cuidado",
+    "name": "Uniq One Hair Treatment Coco",
+    "variants": [
+      {
+        "label": "150 ml",
+        "reference": "7262881",
+        "ean": "8432225129907",
+        "priceCents": 1990,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Uniq One",
+    "category": "tratamento-cuidado",
+    "name": "Uniq One Hair Treatment Lotus",
+    "variants": [
+      {
+        "label": "150 ml",
+        "reference": "7262878",
+        "ean": "8432225129877",
+        "priceCents": 1990,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Uniq One",
+    "category": "tratamento-cuidado",
+    "name": "Uniq One Hair Treatment Mental Wellness",
+    "variants": [
+      {
+        "label": "150 ml",
+        "reference": "7269208",
+        "ean": "8432225137490",
+        "priceCents": 1990,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Uniq One",
+    "category": "tratamento-cuidado",
+    "name": "Uniq One Curls",
+    "variants": [
+      {
+        "label": "230 ml",
+        "reference": "7269209",
+        "ean": "8432225137506",
+        "priceCents": 2500,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Uniq One",
+    "category": "tratamento-cuidado",
+    "name": "Uniq One Curls Shampoo",
+    "variants": [
+      {
+        "label": "230 ml",
+        "reference": "7272938",
+        "ean": "8432225143293",
+        "priceCents": 1610,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Uniq One",
+    "category": "tratamento-cuidado",
+    "name": "Uniq One Shampoo",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "7262874",
+        "ean": "8432225129839",
+        "priceCents": 615,
+        "unitsPerBox": 24
+      },
+      {
+        "label": "490 ml",
+        "reference": "7262875",
+        "ean": "8432225129846",
+        "priceCents": 2465,
+        "unitsPerBox": 6
+      }
+    ]
+  },
+  {
+    "line": "Uniq One",
+    "category": "tratamento-cuidado",
+    "name": "Uniq One Supermask",
+    "variants": [
+      {
+        "label": "300 ml",
+        "reference": "7262873",
+        "ean": "8432225129822",
+        "priceCents": 2310,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "tratamento-cuidado",
+    "name": "Pro You The Cleanser Neutral Shampoo",
+    "variants": [
+      {
+        "label": "5 L",
+        "reference": "7255987",
+        "ean": "8432225114897",
+        "priceCents": 6010,
+        "unitsPerBox": 1,
+        "image": "pro-you-the-cleanser-neutral-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "tratamento-cuidado",
+    "name": "Pro You The Fixer Shampoo",
+    "variants": [
+      {
+        "label": "350 ml",
+        "reference": "7255870",
+        "ean": "8432225114200",
+        "priceCents": 1305,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-fixer-shampoo.webp"
+      },
+      {
+        "label": "1.000 ml",
+        "reference": "7255871",
+        "ean": "8432225114217",
+        "priceCents": 2780,
+        "unitsPerBox": 6,
+        "image": "pro-you-the-fixer-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "tratamento-cuidado",
+    "name": "Pro You The Fixer Mask",
+    "variants": [
+      {
+        "label": "500 ml",
+        "reference": "7255874",
+        "ean": "8432225114255",
+        "priceCents": 2375,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-fixer-mask.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "tratamento-cuidado",
+    "name": "Pro You The Keeper Shampoo",
+    "variants": [
+      {
+        "label": "350 ml",
+        "reference": "7255441",
+        "ean": "8432225113678",
+        "priceCents": 1305,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-keeper-shampoo.webp"
+      },
+      {
+        "label": "1.000 ml",
+        "reference": "7255439",
+        "ean": "8432225113654",
+        "priceCents": 2780,
+        "unitsPerBox": 6,
+        "image": "pro-you-the-keeper-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "tratamento-cuidado",
+    "name": "Pro You The Keeper Conditioner",
+    "variants": [
+      {
+        "label": "350 ml",
+        "reference": "7255444",
+        "ean": "8432225113708",
+        "priceCents": 1310,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-keeper-conditioner.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "tratamento-cuidado",
+    "name": "Pro You The Keeper Mask",
+    "variants": [
+      {
+        "label": "500 ml",
+        "reference": "7255442",
+        "ean": "8432225113685",
+        "priceCents": 2375,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-keeper-mask.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "tratamento-cuidado",
+    "name": "Pro You The Moisturizer Shampoo",
+    "variants": [
+      {
+        "label": "350 ml",
+        "reference": "7255433",
+        "ean": "8432225113593",
+        "priceCents": 1305,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-moisturizer-shampoo.webp"
+      },
+      {
+        "label": "1.000 ml",
+        "reference": "7255432",
+        "ean": "8432225113586",
+        "priceCents": 2780,
+        "unitsPerBox": 6,
+        "image": "pro-you-the-moisturizer-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "tratamento-cuidado",
+    "name": "Pro You The Moisturizer Conditioner",
+    "variants": [
+      {
+        "label": "350 ml",
+        "reference": "7255437",
+        "ean": "8432225113630",
+        "priceCents": 1310,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-moisturizer-conditioner.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "tratamento-cuidado",
+    "name": "Pro You The Moisturizer Mask",
+    "variants": [
+      {
+        "label": "500 ml",
+        "reference": "7255435",
+        "ean": "8432225113616",
+        "priceCents": 2375,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-moisturizer-mask.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "tratamento-cuidado",
+    "name": "Pro You The Amplifier Shampoo",
+    "variants": [
+      {
+        "label": "350 ml",
+        "reference": "7255447",
+        "ean": "8432225113739",
+        "priceCents": 1305,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-amplifier-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "tratamento-cuidado",
+    "name": "Pro You The Toner Shampoo",
+    "variants": [
+      {
+        "label": "350 ml",
+        "reference": "7270330",
+        "ean": "8432225139333",
+        "priceCents": 1305,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-toner-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "tratamento-cuidado",
+    "name": "Pro You The Tamer Shampoo",
+    "variants": [
+      {
+        "label": "350 ml",
+        "reference": "7255450",
+        "ean": "8432225113760",
+        "priceCents": 1305,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-tamer-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "tratamento-cuidado",
+    "name": "Pro You The Tamer Conditioner",
+    "variants": [
+      {
+        "label": "350 ml",
+        "reference": "7255451",
+        "ean": "8432225113777",
+        "priceCents": 1310,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-tamer-conditioner.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "tratamento-cuidado",
+    "name": "Pro You The Twister Shampoo",
+    "variants": [
+      {
+        "label": "350 ml",
+        "reference": "7255540",
+        "ean": "8432225113920",
+        "priceCents": 1305,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-twister-shampoo.webp"
+      },
+      {
+        "label": "1.000 ml",
+        "reference": "7255541",
+        "ean": "8432225113937",
+        "priceCents": 2780,
+        "unitsPerBox": 6,
+        "image": "pro-you-the-twister-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "tratamento-cuidado",
+    "name": "Pro You The Twister Conditioner",
+    "variants": [
+      {
+        "label": "350 ml",
+        "reference": "7255542",
+        "ean": "8432225113944",
+        "priceCents": 1310,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-twister-conditioner.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "tratamento-cuidado",
+    "name": "Pro You The Winner Anti Hair Loss Invigorating Shampoo",
+    "variants": [
+      {
+        "label": "350 ml",
+        "reference": "7255984",
+        "ean": "8432225114866",
+        "priceCents": 1305,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-winner-anti-hair-loss-invigorating-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "tratamento-cuidado",
+    "name": "Pro You The Winner Anti Hair Loss Treatment",
+    "variants": [
+      {
+        "label": "12 x 6 ml",
+        "reference": "7256169",
+        "ean": "7501015914137",
+        "priceCents": 3735,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-winner-anti-hair-loss-treatment.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "tratamento-cuidado",
+    "name": "Pro You The Balancer Shampoo",
+    "variants": [
+      {
+        "label": "350 ml",
+        "reference": "7264726",
+        "ean": "8432225132884",
+        "priceCents": 1305,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-balancer-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "styling",
+    "name": "Pro You The Fixer Shield",
+    "variants": [
+      {
+        "label": "250 ml",
+        "reference": "7256001",
+        "ean": "8432225114965",
+        "priceCents": 2075,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-fixer-shield.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "styling",
+    "name": "Pro You The Amplifier Bump Up",
+    "variants": [
+      {
+        "label": "250 ml",
+        "reference": "7256002",
+        "ean": "8432225114972",
+        "priceCents": 1915,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-amplifier-bump-up.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "styling",
+    "name": "Pro You The Amplifier Substance Up",
+    "variants": [
+      {
+        "label": "350 ml",
+        "reference": "7256004",
+        "ean": "8432225114996",
+        "priceCents": 2505,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-amplifier-substance-up.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "styling",
+    "name": "Pro You The Tamer Sleek Balm",
+    "variants": [
+      {
+        "label": "350 ml",
+        "reference": "7256034",
+        "ean": "8432225115092",
+        "priceCents": 2535,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-tamer-sleek-balm.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "styling",
+    "name": "Pro You The Twister Scrunch",
+    "variants": [
+      {
+        "label": "350 ml",
+        "reference": "7255978",
+        "ean": "8432225114804",
+        "priceCents": 2525,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-twister-scrunch.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "styling",
+    "name": "Pro You The Twister Waves Spray",
+    "variants": [
+      {
+        "label": "250 ml",
+        "reference": "7256007",
+        "ean": "8432225115023",
+        "priceCents": 2075,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-twister-waves-spray.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "styling",
+    "name": "Pro You The Setter Hairspray Strong",
+    "variants": [
+      {
+        "label": "500 ml",
+        "reference": "7255981",
+        "ean": "8432225114835",
+        "priceCents": 1865,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-setter-hairspray-strong.webp"
+      },
+      {
+        "label": "750 ml",
+        "reference": "7255982",
+        "ean": "8432225114842",
+        "priceCents": 2235,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-setter-hairspray-strong.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "styling",
+    "name": "Pro You The Setter Hairspray Medium",
+    "variants": [
+      {
+        "label": "500 ml",
+        "reference": "7255976",
+        "ean": "8432225114781",
+        "priceCents": 1865,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-setter-hairspray-medium.webp"
+      }
+    ]
+  },
+  {
+    "line": "Pro You",
+    "category": "styling",
+    "name": "Pro You The Definer Medium Mousse",
+    "variants": [
+      {
+        "label": "400 ml",
+        "reference": "7256036",
+        "ean": "8432225115115",
+        "priceCents": 1760,
+        "unitsPerBox": 12,
+        "image": "pro-you-the-definer-medium-mousse.webp"
+      }
+    ]
+  }
+]

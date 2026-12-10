@@ -1,0 +1,590 @@
+[
+  {
+    "line": "Vegetal Cebola e Bambu",
+    "category": "tratamento-cuidado",
+    "name": "Champô Cebola",
+    "variants": [
+      {
+        "label": "1 L",
+        "reference": "419432",
+        "ean": "5600439419432",
+        "priceCents": 409,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "5 L",
+        "reference": "419449",
+        "ean": "5600439419449",
+        "priceCents": 790,
+        "unitsPerBox": 4
+      }
+    ]
+  },
+  {
+    "line": "Vegetal Cebola e Bambu",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Cebola",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "419456",
+        "ean": "5600439419456",
+        "priceCents": 515,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Vegetal Alho e Queratina",
+    "category": "tratamento-cuidado",
+    "name": "Champô Alho",
+    "variants": [
+      {
+        "label": "1 L",
+        "reference": "419395",
+        "ean": "5600439419395",
+        "priceCents": 409,
+        "unitsPerBox": 12
+      },
+      {
+        "label": "5 L",
+        "reference": "419401",
+        "ean": "5600439419401",
+        "priceCents": 790,
+        "unitsPerBox": 4
+      }
+    ]
+  },
+  {
+    "line": "Vegetal Alho e Queratina",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Alho",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "419418",
+        "ean": "5600439419418",
+        "priceCents": 515,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Vegetal Alho e Queratina",
+    "category": "tratamento-cuidado",
+    "name": "Tónico Capilar Alho",
+    "variants": [
+      {
+        "label": "70 ml",
+        "reference": "419425",
+        "ean": "5600439419425",
+        "priceCents": 399,
+        "unitsPerBox": 48
+      }
+    ]
+  },
+  {
+    "line": "Coco",
+    "category": "tratamento-cuidado",
+    "name": "Champô Coco",
+    "variants": [
+      {
+        "label": "1 L",
+        "reference": "419463",
+        "ean": "5600439419463",
+        "priceCents": 409,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Coco",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Coco",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "419487",
+        "ean": "5600439419487",
+        "priceCents": 515,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Gengibre",
+    "category": "tratamento-cuidado",
+    "name": "Champô Gengibre",
+    "variants": [
+      {
+        "label": "1 L",
+        "reference": "419524",
+        "ean": "5600439419524",
+        "priceCents": 409,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Gengibre",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Gengibre",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "419548",
+        "ean": "5600439419548",
+        "priceCents": 515,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Abacate",
+    "category": "tratamento-cuidado",
+    "name": "Champô Abacate",
+    "variants": [
+      {
+        "label": "1 L",
+        "reference": "419494",
+        "ean": "5600439419494",
+        "priceCents": 409,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Abacate",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Abacate",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "419517",
+        "ean": "5600439419517",
+        "priceCents": 515,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Parafina",
+    "category": "estetica-pele",
+    "name": "Parafina Bronzeadora de Coco e Urucum",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "420070",
+        "ean": "5600439420070",
+        "priceCents": 795,
+        "unitsPerBox": 48
+      }
+    ]
+  },
+  {
+    "line": "Solar",
+    "category": "estetica-pele",
+    "name": "Óleo Bronzeador Urucum & Cenoura",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "419364",
+        "ean": "5600439419364",
+        "priceCents": 450,
+        "unitsPerBox": 60
+      }
+    ]
+  },
+  {
+    "line": "Solar",
+    "category": "estetica-pele",
+    "name": "Óleo Bronzeador Coco & Urucum",
+    "variants": [
+      {
+        "label": "200 ml",
+        "reference": "419371",
+        "ean": "5600439419371",
+        "priceCents": 450,
+        "unitsPerBox": 60
+      }
+    ]
+  },
+  {
+    "line": "Meus Cachos",
+    "category": "tratamento-cuidado",
+    "name": "Champô Meus Cachos",
+    "variants": [
+      {
+        "label": "1 L",
+        "reference": "419661",
+        "ean": "5600439419661",
+        "priceCents": 579,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Meus Cachos",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Meus Cachos",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "419678",
+        "ean": "5600439419678",
+        "priceCents": 579,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Meus Cachos",
+    "category": "styling",
+    "name": "Activador de Cachos Meus Cachos",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "419685",
+        "ean": "5600439419685",
+        "priceCents": 609,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Argan",
+    "category": "tratamento-cuidado",
+    "name": "Champô Argan",
+    "variants": [
+      {
+        "label": "1 L",
+        "reference": "419692",
+        "ean": "5600439419692",
+        "priceCents": 409,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Argan",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Argan",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "419708",
+        "ean": "5600439419708",
+        "priceCents": 515,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Argan",
+    "category": "tratamento-cuidado",
+    "name": "Sérum Reparador Argan",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "419722",
+        "ean": "5600439419722",
+        "priceCents": 589,
+        "unitsPerBox": 40
+      }
+    ]
+  },
+  {
+    "line": "Rapunzel",
+    "category": "tratamento-cuidado",
+    "name": "Champô Crescimento Rapunzel",
+    "variants": [
+      {
+        "label": "1 L",
+        "reference": "419739",
+        "ean": "5600439419739",
+        "priceCents": 579,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Rapunzel",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Crescimento Rapunzel",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "419746",
+        "ean": "5600439419746",
+        "priceCents": 579,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Rapunzel",
+    "category": "tratamento-cuidado",
+    "name": "Tónico Capilar Crescimento Rapunzel",
+    "variants": [
+      {
+        "label": "70 ml",
+        "reference": "419845",
+        "ean": "5600439419845",
+        "priceCents": 399,
+        "unitsPerBox": 48
+      }
+    ]
+  },
+  {
+    "line": "Pós-Química",
+    "category": "tratamento-cuidado",
+    "name": "Champô Pós-Química",
+    "variants": [
+      {
+        "label": "1 L",
+        "reference": "419770",
+        "ean": "5600439419770",
+        "priceCents": 409,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Pós-Química",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Pós-Química",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "419777",
+        "ean": "5600439419777",
+        "priceCents": 515,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Neutro",
+    "category": "tratamento-cuidado",
+    "name": "Champô Neutro",
+    "variants": [
+      {
+        "label": "1 L",
+        "reference": "419630",
+        "ean": "5600439419630",
+        "priceCents": 409,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Óleos 100 ml",
+    "category": "tratamento-cuidado",
+    "name": "Óleo de Ojon",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "206883",
+        "ean": "8435638206883",
+        "priceCents": 399,
+        "unitsPerBox": 48
+      }
+    ]
+  },
+  {
+    "line": "Óleos 100 ml",
+    "category": "tratamento-cuidado",
+    "name": "Óleo de Coco",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "206890",
+        "ean": "8435638206890",
+        "priceCents": 399,
+        "unitsPerBox": 48
+      }
+    ]
+  },
+  {
+    "line": "Óleos 100 ml",
+    "category": "tratamento-cuidado",
+    "name": "Óleo de Karité",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "206906",
+        "ean": "8435638206906",
+        "priceCents": 399,
+        "unitsPerBox": 48
+      }
+    ]
+  },
+  {
+    "line": "Óleos 100 ml",
+    "category": "tratamento-cuidado",
+    "name": "Óleo de Baobab",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "206913",
+        "ean": "8435638206913",
+        "priceCents": 399,
+        "unitsPerBox": 48
+      }
+    ]
+  },
+  {
+    "line": "Óleos 100 ml",
+    "category": "tratamento-cuidado",
+    "name": "Óleo de Abacate",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "206944",
+        "ean": "8435638206944",
+        "priceCents": 399,
+        "unitsPerBox": 48
+      }
+    ]
+  },
+  {
+    "line": "Óleos 100 ml",
+    "category": "tratamento-cuidado",
+    "name": "Óleo de Aloe Vera",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "206920",
+        "ean": "8435638206920",
+        "priceCents": 399,
+        "unitsPerBox": 48
+      }
+    ]
+  },
+  {
+    "line": "Óleos 100 ml",
+    "category": "tratamento-cuidado",
+    "name": "Óleo de Alecrim",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "206937",
+        "ean": "8435638206937",
+        "priceCents": 399,
+        "unitsPerBox": 48
+      }
+    ]
+  },
+  {
+    "line": "Rícino",
+    "category": "tratamento-cuidado",
+    "name": "Óleo Reparador Rícino",
+    "variants": [
+      {
+        "label": "70 ml",
+        "reference": "419913",
+        "ean": "5600439419913",
+        "priceCents": 269,
+        "unitsPerBox": 48
+      }
+    ]
+  },
+  {
+    "line": "Platino",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Matizadora Platino",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "419708",
+        "ean": "5600439419708",
+        "priceCents": 515,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Platino",
+    "category": "tratamento-cuidado",
+    "name": "Champô Matizador Platino",
+    "variants": [
+      {
+        "label": "1 L",
+        "reference": "419692",
+        "ean": "5600439419692",
+        "priceCents": 409,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Não+Queda",
+    "category": "tratamento-cuidado",
+    "name": "Champô Antiqueda Não+Queda",
+    "variants": [
+      {
+        "label": "1 L",
+        "reference": "420162",
+        "ean": "5600439420162",
+        "priceCents": 579,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Não+Queda",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Antiqueda Não+Queda",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "420179",
+        "ean": "5600439420179",
+        "priceCents": 579,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Não+Queda",
+    "category": "tratamento-cuidado",
+    "name": "Tónico Capilar Antiqueda Não+Queda",
+    "variants": [
+      {
+        "label": "100 ml",
+        "reference": "420186",
+        "ean": "5600439420186",
+        "priceCents": 499,
+        "unitsPerBox": 40
+      }
+    ]
+  },
+  {
+    "line": "Super Nutrição",
+    "category": "tratamento-cuidado",
+    "name": "Champô Super Nutrição",
+    "variants": [
+      {
+        "label": "1 L",
+        "reference": "420193",
+        "ean": "5600439420193",
+        "priceCents": 579,
+        "unitsPerBox": 12
+      }
+    ]
+  },
+  {
+    "line": "Super Nutrição",
+    "category": "tratamento-cuidado",
+    "name": "Máscara Super Nutrição",
+    "variants": [
+      {
+        "label": "1 kg",
+        "reference": "420209",
+        "ean": "5600439420209",
+        "priceCents": 579,
+        "unitsPerBox": 12
+      }
+    ]
+  }
+]

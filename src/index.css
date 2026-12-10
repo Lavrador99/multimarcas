@@ -1,0 +1,21 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Jost', ui-sans-serif, system-ui, sans-serif;
+
+  --color-cream: #f7f1ea;
+  --color-sand: #efe5da;
+  --color-line: #e3d6c8;
+  --color-ink: #1d1b1a;
+  --color-muted: #6f655d;
+  --color-bronze: #a67c5b;
+  --color-bronze-dark: #84603f;
+  --color-whatsapp: #1f9d55;
+}
+
+@layer base {
+  body {
+    @apply bg-cream font-sans text-ink antialiased;
+  }
+}

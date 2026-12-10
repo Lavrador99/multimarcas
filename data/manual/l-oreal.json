@@ -1,0 +1,1762 @@
+[
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Metal Detox Spray Pré-Coloração",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 7090,
+        "image": "serie-expert-metal-detox-spray-pre-coloracao.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Metal Detox Tratamento Pré-Shampoo",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 2080,
+        "image": "serie-expert-metal-detox-tratamento-pre-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Metal Detox Shampoo sem Sulfatos",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 860,
+        "image": "serie-expert-metal-detox-shampoo-sem-sulfatos.webp"
+      },
+      {
+        "label": "300 ml",
+        "priceCents": 1810,
+        "image": "serie-expert-metal-detox-shampoo-sem-sulfatos.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2715,
+        "image": "serie-expert-metal-detox-shampoo-sem-sulfatos.webp"
+      },
+      {
+        "label": "1.500 ml",
+        "priceCents": 4220,
+        "image": "serie-expert-metal-detox-shampoo-sem-sulfatos.webp"
+      },
+      {
+        "label": "500 ml (recarga)",
+        "priceCents": 2315,
+        "image": "serie-expert-metal-detox-shampoo-sem-sulfatos.webp"
+      },
+      {
+        "label": "1.000 ml (recarga)",
+        "priceCents": 2395,
+        "image": "serie-expert-metal-detox-shampoo-sem-sulfatos.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Metal Detox Máscara",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 1610,
+        "image": "serie-expert-metal-detox-mascara.webp"
+      },
+      {
+        "label": "250 ml",
+        "priceCents": 2100,
+        "image": "serie-expert-metal-detox-mascara.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 3010,
+        "image": "serie-expert-metal-detox-mascara.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Metal Detox Condicionador",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 3010,
+        "image": "serie-expert-metal-detox-condicionador.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Metal Detox Creme Leave-In",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 2120,
+        "image": "serie-expert-metal-detox-creme-leave-in.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Metal Detox Óleo Concentrado",
+    "variants": [
+      {
+        "label": "50 ml",
+        "priceCents": 2120,
+        "image": "serie-expert-metal-detox-oleo-concentrado.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Absolut Repair Molecular Tratamento Pré-Shampoo",
+    "variants": [
+      {
+        "label": "190 ml",
+        "priceCents": 4435,
+        "image": "serie-expert-absolut-repair-molecular-tratamento-pre-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Absolut Repair Molecular Sérum",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 2080,
+        "image": "serie-expert-absolut-repair-molecular-serum.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Absolut Repair Molecular Shampoo sem Sulfatos",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1810,
+        "image": "serie-expert-absolut-repair-molecular-shampoo-sem-sulfatos.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2715,
+        "image": "serie-expert-absolut-repair-molecular-shampoo-sem-sulfatos.webp"
+      },
+      {
+        "label": "1.500 ml",
+        "priceCents": 4220,
+        "image": "serie-expert-absolut-repair-molecular-shampoo-sem-sulfatos.webp"
+      },
+      {
+        "label": "500 ml (recarga)",
+        "priceCents": 2315,
+        "image": "serie-expert-absolut-repair-molecular-shampoo-sem-sulfatos.webp"
+      },
+      {
+        "label": "1.000 ml (recarga)",
+        "priceCents": 2395,
+        "image": "serie-expert-absolut-repair-molecular-shampoo-sem-sulfatos.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Absolut Repair Molecular Máscara",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 2100,
+        "image": "serie-expert-absolut-repair-molecular-mascara.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 3010,
+        "image": "serie-expert-absolut-repair-molecular-mascara.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Absolut Repair Molecular Máscara Leave-In",
+    "variants": [
+      {
+        "label": "50 ml",
+        "priceCents": 1380,
+        "image": "serie-expert-absolut-repair-molecular-mascara-leave-in.webp"
+      },
+      {
+        "label": "100 ml",
+        "priceCents": 2265,
+        "image": "serie-expert-absolut-repair-molecular-mascara-leave-in.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Absolut Repair Molecular Óleo Bifásico",
+    "variants": [
+      {
+        "label": "30 ml",
+        "priceCents": 1380,
+        "image": "serie-expert-absolut-repair-molecular-oleo-bifasico.webp"
+      },
+      {
+        "label": "90 ml",
+        "priceCents": 3300,
+        "image": "serie-expert-absolut-repair-molecular-oleo-bifasico.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Scalp Advanced Shampoo Antidesconforto",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1470,
+        "image": "serie-expert-scalp-advanced-shampoo-antidesconforto.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2205,
+        "image": "serie-expert-scalp-advanced-shampoo-antidesconforto.webp"
+      },
+      {
+        "label": "1.500 ml",
+        "priceCents": 3820,
+        "image": "serie-expert-scalp-advanced-shampoo-antidesconforto.webp"
+      },
+      {
+        "label": "500 ml (recarga)",
+        "priceCents": 1880,
+        "image": "serie-expert-scalp-advanced-shampoo-antidesconforto.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Scalp Advanced Condicionador Antidesconforto",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1790,
+        "image": "serie-expert-scalp-advanced-condicionador-antidesconforto.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Scalp Advanced Shampoo Antioleosidade",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1470,
+        "image": "serie-expert-scalp-advanced-shampoo-antioleosidade.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2205,
+        "image": "serie-expert-scalp-advanced-shampoo-antioleosidade.webp"
+      },
+      {
+        "label": "1.500 ml",
+        "priceCents": 3820,
+        "image": "serie-expert-scalp-advanced-shampoo-antioleosidade.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Scalp Advanced Argila 2-em-1",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1960,
+        "image": "serie-expert-scalp-advanced-argila-2-em-1.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Scalp Advanced Shampoo Anticaspa",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1470,
+        "image": "serie-expert-scalp-advanced-shampoo-anticaspa.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2205,
+        "image": "serie-expert-scalp-advanced-shampoo-anticaspa.webp"
+      },
+      {
+        "label": "1.500 ml",
+        "priceCents": 3820,
+        "image": "serie-expert-scalp-advanced-shampoo-anticaspa.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Aminexil Advanced Ampolas Antiqueda",
+    "variants": [
+      {
+        "label": "10x6 ml",
+        "priceCents": 3190,
+        "image": "serie-expert-aminexil-advanced-ampolas-antiqueda.webp"
+      },
+      {
+        "label": "42x6 ml",
+        "priceCents": 8895,
+        "image": "serie-expert-aminexil-advanced-ampolas-antiqueda.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Aminexil Advanced Sérum Fuller & Stronger",
+    "variants": [
+      {
+        "label": "90 ml",
+        "priceCents": 3190,
+        "image": "serie-expert-aminexil-advanced-serum-fuller-stronger.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Serioxyl Advanced Shampoo",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1470,
+        "image": "serie-expert-serioxyl-advanced-shampoo.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2205,
+        "image": "serie-expert-serioxyl-advanced-shampoo.webp"
+      },
+      {
+        "label": "1.500 ml",
+        "priceCents": 3820,
+        "image": "serie-expert-serioxyl-advanced-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Serioxyl Advanced Sérum Density Activator",
+    "variants": [
+      {
+        "label": "90 ml",
+        "priceCents": 3190,
+        "image": "serie-expert-serioxyl-advanced-serum-density-activator.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Vitamino Color Spectrum Shampoo",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1810,
+        "image": "serie-expert-vitamino-color-spectrum-shampoo.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2715,
+        "image": "serie-expert-vitamino-color-spectrum-shampoo.webp"
+      },
+      {
+        "label": "1.500 ml",
+        "priceCents": 4220,
+        "image": "serie-expert-vitamino-color-spectrum-shampoo.webp"
+      },
+      {
+        "label": "500 ml (recarga)",
+        "priceCents": 2315,
+        "image": "serie-expert-vitamino-color-spectrum-shampoo.webp"
+      },
+      {
+        "label": "1.000 ml (recarga)",
+        "priceCents": 2395,
+        "image": "serie-expert-vitamino-color-spectrum-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Vitamino Color Spectrum Shampoo Neutralizador Verde",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1810,
+        "image": "serie-expert-vitamino-color-spectrum-shampoo-neutralizador-verde.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Vitamino Color Spectrum Shampoo Neutralizador Azul",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1810,
+        "image": "serie-expert-vitamino-color-spectrum-shampoo-neutralizador-azul.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Vitamino Color Spectrum Shampoo Neutralizador Morango",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1810,
+        "image": "serie-expert-vitamino-color-spectrum-shampoo-neutralizador-morango.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Vitamino Color Spectrum Condicionador",
+    "variants": [
+      {
+        "label": "75 ml",
+        "priceCents": 1090,
+        "image": "serie-expert-vitamino-color-spectrum-condicionador.webp"
+      },
+      {
+        "label": "200 ml",
+        "priceCents": 1810,
+        "image": "serie-expert-vitamino-color-spectrum-condicionador.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2805,
+        "image": "serie-expert-vitamino-color-spectrum-condicionador.webp"
+      },
+      {
+        "label": "750 ml",
+        "priceCents": 2985,
+        "image": "serie-expert-vitamino-color-spectrum-condicionador.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Vitamino Color Spectrum Máscara",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 2100,
+        "image": "serie-expert-vitamino-color-spectrum-mascara.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 3010,
+        "image": "serie-expert-vitamino-color-spectrum-mascara.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Vitamino Color Spectrum Sérum Glass Shine",
+    "variants": [
+      {
+        "label": "30 ml",
+        "priceCents": 1090,
+        "image": "serie-expert-vitamino-color-spectrum-serum-glass-shine.webp"
+      },
+      {
+        "label": "50 ml",
+        "priceCents": 1865,
+        "image": "serie-expert-vitamino-color-spectrum-serum-glass-shine.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Pro Longer Shampoo",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1270,
+        "image": "serie-expert-pro-longer-shampoo.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 1900,
+        "image": "serie-expert-pro-longer-shampoo.webp"
+      },
+      {
+        "label": "1.500 ml",
+        "priceCents": 3450,
+        "image": "serie-expert-pro-longer-shampoo.webp"
+      },
+      {
+        "label": "1.000 ml (recarga)",
+        "priceCents": 1955,
+        "image": "serie-expert-pro-longer-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Pro Longer Condicionador",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1410,
+        "image": "serie-expert-pro-longer-condicionador.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2805,
+        "image": "serie-expert-pro-longer-condicionador.webp"
+      },
+      {
+        "label": "750 ml",
+        "priceCents": 2685,
+        "image": "serie-expert-pro-longer-condicionador.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Pro Longer Máscara",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1910,
+        "image": "serie-expert-pro-longer-mascara.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2545,
+        "image": "serie-expert-pro-longer-mascara.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Pro Longer Leave-In",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 1570,
+        "image": "serie-expert-pro-longer-leave-in.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Curl Expression Shampoo Gel Antirresíduos",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1470,
+        "image": "serie-expert-curl-expression-shampoo-gel-antirresiduos.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2205,
+        "image": "serie-expert-curl-expression-shampoo-gel-antirresiduos.webp"
+      },
+      {
+        "label": "1.500 ml",
+        "priceCents": 3820,
+        "image": "serie-expert-curl-expression-shampoo-gel-antirresiduos.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Curl Expression Shampoo Creme",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1470,
+        "image": "serie-expert-curl-expression-shampoo-creme.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2205,
+        "image": "serie-expert-curl-expression-shampoo-creme.webp"
+      },
+      {
+        "label": "1.500 ml",
+        "priceCents": 3820,
+        "image": "serie-expert-curl-expression-shampoo-creme.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Curl Expression Máscara Hidratante",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1980,
+        "image": "serie-expert-curl-expression-mascara-hidratante.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 3025,
+        "image": "serie-expert-curl-expression-mascara-hidratante.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Curl Expression Máscara Hidratante Rica Intensiva",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1980,
+        "image": "serie-expert-curl-expression-mascara-hidratante-rica-intensiva.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 3025,
+        "image": "serie-expert-curl-expression-mascara-hidratante-rica-intensiva.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "styling",
+    "name": "Serie Expert Curl Expression Mousse em Creme 10-em-1",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1870,
+        "image": "serie-expert-curl-expression-mousse-em-creme-10-em-1.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Curl Expression Leave-In Hidratante Intensivo",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1870,
+        "image": "serie-expert-curl-expression-leave-in-hidratante-intensivo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "styling",
+    "name": "Serie Expert Curl Expression Água Reativadora de Caracóis",
+    "variants": [
+      {
+        "label": "190 ml",
+        "priceCents": 1870,
+        "image": "serie-expert-curl-expression-agua-reativadora-de-caracois.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "styling",
+    "name": "Serie Expert Curl Expression Creme em Gel de Definição",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1870,
+        "image": "serie-expert-curl-expression-creme-em-gel-de-definicao.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Vitamino Color Shampoo",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1270,
+        "image": "serie-expert-vitamino-color-shampoo.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 1900,
+        "image": "serie-expert-vitamino-color-shampoo.webp"
+      },
+      {
+        "label": "1.500 ml",
+        "priceCents": 3450,
+        "image": "serie-expert-vitamino-color-shampoo.webp"
+      },
+      {
+        "label": "500 ml (recarga)",
+        "priceCents": 1610,
+        "image": "serie-expert-vitamino-color-shampoo.webp"
+      },
+      {
+        "label": "1.000 ml (recarga)",
+        "priceCents": 1955,
+        "image": "serie-expert-vitamino-color-shampoo.webp"
+      },
+      {
+        "label": "1.500 ml (recarga)",
+        "priceCents": 2930,
+        "image": "serie-expert-vitamino-color-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Vitamino Color Condicionador",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1410,
+        "image": "serie-expert-vitamino-color-condicionador.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2805,
+        "image": "serie-expert-vitamino-color-condicionador.webp"
+      },
+      {
+        "label": "750 ml",
+        "priceCents": 2685,
+        "image": "serie-expert-vitamino-color-condicionador.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Vitamino Color Máscara",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1910,
+        "image": "serie-expert-vitamino-color-mascara.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2545,
+        "image": "serie-expert-vitamino-color-mascara.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Vitamino Color Leite 10-em-1",
+    "variants": [
+      {
+        "label": "190 ml",
+        "priceCents": 1570,
+        "image": "serie-expert-vitamino-color-leite-10-em-1.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Blondifier Shampoo",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1270,
+        "image": "serie-expert-blondifier-shampoo.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 1900,
+        "image": "serie-expert-blondifier-shampoo.webp"
+      },
+      {
+        "label": "1.500 ml",
+        "priceCents": 3450,
+        "image": "serie-expert-blondifier-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Blondifier Condicionador",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1410,
+        "image": "serie-expert-blondifier-condicionador.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2805,
+        "image": "serie-expert-blondifier-condicionador.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Blondifier Máscara",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1910,
+        "image": "serie-expert-blondifier-mascara.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2545,
+        "image": "serie-expert-blondifier-mascara.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Absolut Repair Shampoo",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1270,
+        "image": "serie-expert-absolut-repair-shampoo.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 1900,
+        "image": "serie-expert-absolut-repair-shampoo.webp"
+      },
+      {
+        "label": "1.500 ml",
+        "priceCents": 3450,
+        "image": "serie-expert-absolut-repair-shampoo.webp"
+      },
+      {
+        "label": "500 ml (recarga)",
+        "priceCents": 1610,
+        "image": "serie-expert-absolut-repair-shampoo.webp"
+      },
+      {
+        "label": "1.000 ml (recarga)",
+        "priceCents": 1955,
+        "image": "serie-expert-absolut-repair-shampoo.webp"
+      },
+      {
+        "label": "1.500 ml (recarga)",
+        "priceCents": 2930,
+        "image": "serie-expert-absolut-repair-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Absolut Repair Condicionador",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1410,
+        "image": "serie-expert-absolut-repair-condicionador.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2805,
+        "image": "serie-expert-absolut-repair-condicionador.webp"
+      },
+      {
+        "label": "750 ml",
+        "priceCents": 2685,
+        "image": "serie-expert-absolut-repair-condicionador.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Absolut Repair Máscara",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1910,
+        "image": "serie-expert-absolut-repair-mascara.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2545,
+        "image": "serie-expert-absolut-repair-mascara.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Absolut Repair Máscara Golden",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1910,
+        "image": "serie-expert-absolut-repair-mascara-golden.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2545,
+        "image": "serie-expert-absolut-repair-mascara-golden.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Absolut Repair Óleo 10-em-1",
+    "variants": [
+      {
+        "label": "90 ml",
+        "priceCents": 1950,
+        "image": "serie-expert-absolut-repair-oleo-10-em-1.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Silver Shampoo",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1270,
+        "image": "serie-expert-silver-shampoo.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 1900,
+        "image": "serie-expert-silver-shampoo.webp"
+      },
+      {
+        "label": "1.500 ml",
+        "priceCents": 3450,
+        "image": "serie-expert-silver-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Silver Condicionador",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1410,
+        "image": "serie-expert-silver-condicionador.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Liss Unlimited Shampoo",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1270,
+        "image": "serie-expert-liss-unlimited-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Liss Unlimited Máscara",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1910,
+        "image": "serie-expert-liss-unlimited-mascara.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Liss Unlimited Óleo",
+    "variants": [
+      {
+        "label": "125 ml",
+        "priceCents": 1570,
+        "image": "serie-expert-liss-unlimited-oleo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Keratin Alpha Sleek Shampoo",
+    "variants": [
+      {
+        "label": "300 ml",
+        "priceCents": 1810,
+        "image": "serie-expert-keratin-alpha-sleek-shampoo.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 2715,
+        "image": "serie-expert-keratin-alpha-sleek-shampoo.webp"
+      },
+      {
+        "label": "1.500 ml",
+        "priceCents": 4220,
+        "image": "serie-expert-keratin-alpha-sleek-shampoo.webp"
+      },
+      {
+        "label": "500 ml (recarga)",
+        "priceCents": 2315,
+        "image": "serie-expert-keratin-alpha-sleek-shampoo.webp"
+      },
+      {
+        "label": "1.000 ml (recarga)",
+        "priceCents": 2395,
+        "image": "serie-expert-keratin-alpha-sleek-shampoo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Keratin Alpha Sleek Máscara",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 2100,
+        "image": "serie-expert-keratin-alpha-sleek-mascara.webp"
+      },
+      {
+        "label": "500 ml",
+        "priceCents": 3010,
+        "image": "serie-expert-keratin-alpha-sleek-mascara.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Keratin Alpha Sleek Tratamento Progressivo",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1810,
+        "image": "serie-expert-keratin-alpha-sleek-tratamento-progressivo.webp"
+      }
+    ]
+  },
+  {
+    "line": "Serie Expert",
+    "category": "tratamento-cuidado",
+    "name": "Serie Expert Keratin Alpha Sleek Sérum Mirror Sleek",
+    "variants": [
+      {
+        "label": "50 ml",
+        "priceCents": 1865,
+        "image": "serie-expert-keratin-alpha-sleek-serum-mirror-sleek.webp"
+      }
+    ]
+  },
+  {
+    "line": "Inoa",
+    "category": "coloracao",
+    "name": "Inoa",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 g",
+        "priceCents": 1330,
+        "image": "inoa.webp"
+      }
+    ]
+  },
+  {
+    "line": "Inoa",
+    "category": "tratamento-cuidado",
+    "name": "Inoa Shampoo Pós-Coloração",
+    "variants": [
+      {
+        "label": "1.500 ml",
+        "priceCents": 3065,
+        "image": "inoa-shampoo-pos-coloracao.webp"
+      }
+    ]
+  },
+  {
+    "line": "Dia",
+    "category": "coloracao",
+    "name": "Dia Light",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1120,
+        "image": "dia-light.webp"
+      }
+    ]
+  },
+  {
+    "line": "Majirel",
+    "category": "coloracao",
+    "name": "Majirel",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1155,
+        "image": "majirel.webp"
+      }
+    ]
+  },
+  {
+    "line": "Dia",
+    "category": "coloracao",
+    "name": "Dia Color",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "60 ml",
+        "priceCents": 1240,
+        "image": "dia-color.webp"
+      }
+    ]
+  },
+  {
+    "line": "Blond Studio",
+    "category": "descoloracao-oxidantes",
+    "name": "Blond Studio Pasta de Descoloração Platinium Plus",
+    "variants": [
+      {
+        "label": "500 g",
+        "priceCents": 5350,
+        "image": "blond-studio-pasta-de-descoloracao-platinium-plus.webp"
+      }
+    ]
+  },
+  {
+    "line": "Blond Studio",
+    "category": "descoloracao-oxidantes",
+    "name": "Blond Studio Purple Lightening Balm 8 Tons Bonder Inside",
+    "variants": [
+      {
+        "label": "500 g",
+        "priceCents": 5350,
+        "image": "blond-studio-purple-lightening-balm-8-tons-bonder-inside.webp"
+      }
+    ]
+  },
+  {
+    "line": "Blond Studio",
+    "category": "descoloracao-oxidantes",
+    "name": "Blond Studio Pó de Descoloração 8 Tons Multitechniques",
+    "variants": [
+      {
+        "label": "500 g",
+        "priceCents": 2455,
+        "image": "blond-studio-po-de-descoloracao-8-tons-multitechniques.webp"
+      }
+    ]
+  },
+  {
+    "line": "Blond Studio",
+    "category": "descoloracao-oxidantes",
+    "name": "Blond Studio Pó de Descoloração 9 Tons Bonder Inside",
+    "variants": [
+      {
+        "label": "500 g",
+        "priceCents": 5350,
+        "image": "blond-studio-po-de-descoloracao-9-tons-bonder-inside.webp"
+      }
+    ]
+  },
+  {
+    "line": "Blond Studio",
+    "category": "descoloracao-oxidantes",
+    "name": "Blond Studio Pó de Descoloração 9 Tons",
+    "variants": [
+      {
+        "label": "500 g",
+        "priceCents": 4325,
+        "image": "blond-studio-po-de-descoloracao-9-tons.webp"
+      }
+    ]
+  },
+  {
+    "line": "Blond Studio",
+    "category": "descoloracao-oxidantes",
+    "name": "Blond Studio Oxidante 9 Tons 20/30 Vol.",
+    "description": "Indique o volume pretendido no carrinho.",
+    "variants": [
+      {
+        "priceCents": 1480,
+        "image": "blond-studio-oxidante-9-tons-20-30-vol.webp"
+      }
+    ]
+  },
+  {
+    "line": "Blond Studio",
+    "category": "descoloracao-oxidantes",
+    "name": "Blond Studio Nutri-Revelador Platinium 20/30/40 Vol.",
+    "description": "Indique o volume pretendido no carrinho.",
+    "variants": [
+      {
+        "priceCents": 1480,
+        "image": "blond-studio-nutri-revelador-platinium-20-30-40-vol.webp"
+      }
+    ]
+  },
+  {
+    "line": "Inoa",
+    "category": "descoloracao-oxidantes",
+    "name": "Inoa Oxidante 10/20/30 Vol.",
+    "description": "Indique o volume pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 1480,
+        "image": "inoa-oxidante-10-20-30-vol.webp"
+      }
+    ]
+  },
+  {
+    "line": "Majirel",
+    "category": "descoloracao-oxidantes",
+    "name": "Majirel Oxidante 12,5/20/30 Vol.",
+    "description": "Indique o volume pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 1450,
+        "image": "majirel-oxidante-12-5-20-30-vol.webp"
+      }
+    ]
+  },
+  {
+    "line": "Dia",
+    "category": "descoloracao-oxidantes",
+    "name": "Diactivateur 6/9/15 Vol.",
+    "description": "Indique o volume pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 1450,
+        "image": "diactivateur-6-9-15-vol.webp"
+      }
+    ]
+  },
+  {
+    "category": "descoloracao-oxidantes",
+    "name": "Pó Efassor",
+    "variants": [
+      {
+        "label": "12 saquetas de 28 g",
+        "priceCents": 4410,
+        "image": "po-efassor.webp"
+      }
+    ]
+  },
+  {
+    "category": "aparelhos-acessorios",
+    "name": "Sweet Mèches",
+    "variants": [
+      {
+        "priceCents": 2070,
+        "image": "sweet-meches.webp"
+      }
+    ]
+  },
+  {
+    "category": "aparelhos-acessorios",
+    "name": "Folhas de Alumínio Termorresistente",
+    "variants": [
+      {
+        "priceCents": 2070,
+        "image": "folhas-de-aluminio-termorresistente.webp"
+      }
+    ]
+  },
+  {
+    "line": "Hair Touch Up",
+    "category": "coloracao",
+    "name": "Hair Touch Up Spray",
+    "description": "Coloração em várias tonalidades: indique o tom pretendido no carrinho.",
+    "variants": [
+      {
+        "label": "75 ml",
+        "priceCents": 1285,
+        "image": "hair-touch-up-spray.webp"
+      }
+    ]
+  },
+  {
+    "line": "Tecni.Art",
+    "category": "styling",
+    "name": "Tecni.Art Fix Design",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1440,
+        "image": "tecni-art-fix-design.webp"
+      },
+      {
+        "label": "1.000 ml",
+        "priceCents": 3395,
+        "image": "tecni-art-fix-design.webp"
+      }
+    ]
+  },
+  {
+    "line": "Tecni.Art",
+    "category": "styling",
+    "name": "Tecni.Art Fix Max",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1345,
+        "image": "tecni-art-fix-max.webp"
+      }
+    ]
+  },
+  {
+    "line": "Tecni.Art",
+    "category": "styling",
+    "name": "Tecni.Art Fix Anti-Frizz",
+    "variants": [
+      {
+        "label": "400 ml",
+        "priceCents": 1480,
+        "image": "tecni-art-fix-anti-frizz.webp"
+      }
+    ]
+  },
+  {
+    "line": "Tecni.Art",
+    "category": "styling",
+    "name": "Tecni.Art All-in-1 Performer",
+    "variants": [
+      {
+        "label": "190 ml",
+        "priceCents": 1440,
+        "image": "tecni-art-all-in-1-performer.webp"
+      }
+    ]
+  },
+  {
+    "line": "Tecni.Art",
+    "category": "styling",
+    "name": "Tecni.Art Volume Rootlift",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1440,
+        "image": "tecni-art-volume-rootlift.webp"
+      }
+    ]
+  },
+  {
+    "line": "Tecni.Art",
+    "category": "styling",
+    "name": "Tecni.Art Volume Extra Full",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 1440,
+        "image": "tecni-art-volume-extra-full.webp"
+      }
+    ]
+  },
+  {
+    "line": "Tecni.Art",
+    "category": "styling",
+    "name": "Tecni.Art Volume Panache",
+    "variants": [
+      {
+        "label": "400 ml",
+        "priceCents": 1480,
+        "image": "tecni-art-volume-panache.webp"
+      }
+    ]
+  },
+  {
+    "line": "Tecni.Art",
+    "category": "styling",
+    "name": "Tecni.Art Volume Dust",
+    "variants": [
+      {
+        "label": "7 g",
+        "priceCents": 1345,
+        "image": "tecni-art-volume-dust.webp"
+      }
+    ]
+  },
+  {
+    "line": "Tecni.Art",
+    "category": "styling",
+    "name": "Tecni.Art Volume Refresh",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1480,
+        "image": "tecni-art-volume-refresh.webp"
+      }
+    ]
+  },
+  {
+    "line": "Tecni.Art",
+    "category": "styling",
+    "name": "Tecni.Art Flex Pli",
+    "variants": [
+      {
+        "label": "190 ml",
+        "priceCents": 1440,
+        "image": "tecni-art-flex-pli.webp"
+      }
+    ]
+  },
+  {
+    "line": "Tecni.Art",
+    "category": "styling",
+    "name": "Tecni.Art Flex Web",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 1345,
+        "image": "tecni-art-flex-web.webp"
+      }
+    ]
+  },
+  {
+    "line": "Tecni.Art",
+    "category": "styling",
+    "name": "Tecni.Art Flex Curl Bounce",
+    "variants": [
+      {
+        "label": "200 ml",
+        "priceCents": 1345,
+        "image": "tecni-art-flex-curl-bounce.webp"
+      }
+    ]
+  },
+  {
+    "line": "Tecni.Art",
+    "category": "styling",
+    "name": "Tecni.Art Flex Beach Waves",
+    "variants": [
+      {
+        "label": "190 ml",
+        "priceCents": 1440,
+        "image": "tecni-art-flex-beach-waves.webp"
+      }
+    ]
+  },
+  {
+    "line": "Tecni.Art",
+    "category": "styling",
+    "name": "Tecni.Art Flex Depolish",
+    "variants": [
+      {
+        "label": "100 ml",
+        "priceCents": 1320,
+        "image": "tecni-art-flex-depolish.webp"
+      }
+    ]
+  },
+  {
+    "line": "Tecni.Art",
+    "category": "styling",
+    "name": "Tecni.Art Flex Liss Control",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 1345,
+        "image": "tecni-art-flex-liss-control.webp"
+      }
+    ]
+  },
+  {
+    "line": "Tecni.Art",
+    "category": "styling",
+    "name": "Tecni.Art Flex Blowdry",
+    "variants": [
+      {
+        "label": "150 ml",
+        "priceCents": 1495,
+        "image": "tecni-art-flex-blowdry.webp"
+      }
+    ]
+  },
+  {
+    "line": "Infinium",
+    "category": "styling",
+    "name": "Infinium Suave",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 1430,
+        "image": "infinium-suave.webp"
+      }
+    ]
+  },
+  {
+    "line": "Infinium",
+    "category": "styling",
+    "name": "Infinium Forte",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 1390,
+        "image": "infinium-forte.webp"
+      }
+    ]
+  },
+  {
+    "line": "Infinium",
+    "category": "styling",
+    "name": "Infinium Extra Forte",
+    "variants": [
+      {
+        "label": "500 ml",
+        "priceCents": 1430,
+        "image": "infinium-extra-forte.webp"
+      }
+    ]
+  },
+  {
+    "line": "Dulcia Advanced",
+    "category": "styling",
+    "name": "Dulcia Advanced Cabelo Natural",
+    "variants": [
+      {
+        "label": "12x75 ml",
+        "priceCents": 9165,
+        "image": "dulcia-advanced-cabelo-natural.webp"
+      }
+    ]
+  },
+  {
+    "line": "Dulcia Advanced",
+    "category": "styling",
+    "name": "Dulcia Advanced Cabelo Sensibilizado",
+    "variants": [
+      {
+        "label": "12x75 ml",
+        "priceCents": 9165,
+        "image": "dulcia-advanced-cabelo-sensibilizado.webp"
+      }
+    ]
+  },
+  {
+    "line": "Dulcia Advanced",
+    "category": "styling",
+    "name": "Dulcia Advanced Cabelo Muy Sensibilizado",
+    "variants": [
+      {
+        "label": "12x75 ml",
+        "priceCents": 9165,
+        "image": "dulcia-advanced-cabelo-muy-sensibilizado.webp"
+      }
+    ]
+  },
+  {
+    "line": "Dulcia Advanced",
+    "category": "styling",
+    "name": "Dulcia Advanced Tonique F.1",
+    "variants": [
+      {
+        "label": "12x75 ml",
+        "priceCents": 9165,
+        "image": "dulcia-advanced-tonique-f-1.webp"
+      }
+    ]
+  },
+  {
+    "line": "Dulcia Advanced",
+    "category": "styling",
+    "name": "Dulcia Advanced Tonique F.2",
+    "variants": [
+      {
+        "label": "12x75 ml",
+        "priceCents": 9165,
+        "image": "dulcia-advanced-tonique-f-2.webp"
+      }
+    ]
+  },
+  {
+    "line": "Dulcia Advanced",
+    "category": "styling",
+    "name": "Dulcia Advanced",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 3095,
+        "image": "dulcia-advanced.webp"
+      }
+    ]
+  },
+  {
+    "line": "X-Tenso Moisturist",
+    "category": "styling",
+    "name": "X-Tenso Moisturist Cabelos Naturales",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 3865,
+        "image": "x-tenso-moisturist-cabelos-naturales.webp"
+      }
+    ]
+  },
+  {
+    "line": "X-Tenso Moisturist",
+    "category": "styling",
+    "name": "X-Tenso Moisturist Cabelos Resistentes",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 3865,
+        "image": "x-tenso-moisturist-cabelos-resistentes.webp"
+      }
+    ]
+  },
+  {
+    "line": "X-Tenso Moisturist",
+    "category": "styling",
+    "name": "X-Tenso Moisturist Cabelos Sensibilizados",
+    "variants": [
+      {
+        "label": "250 ml",
+        "priceCents": 3865,
+        "image": "x-tenso-moisturist-cabelos-sensibilizados.webp"
+      }
+    ]
+  },
+  {
+    "line": "X-Tenso Moisturist",
+    "category": "styling",
+    "name": "Fijador X-Tenso Moisturist",
+    "variants": [
+      {
+        "label": "1.000 ml",
+        "priceCents": 2540,
+        "image": "fijador-x-tenso-moisturist.webp"
+      }
+    ]
+  },
+  {
+    "line": "SteamPod",
+    "category": "styling",
+    "name": "Sérum 3-em-1 SteamPod",
+    "variants": [
+      {
+        "label": "50 ml",
+        "priceCents": 2745,
+        "image": "serum-3-em-1-steampod.webp"
+      }
+    ]
+  },
+  {
+    "line": "SteamPod",
+    "category": "aparelhos-acessorios",
+    "name": "SteamPod 4.0",
+    "description": "Placa profissional com tecnologia a vapor.",
+    "variants": [
+      {
+        "priceCents": 27000,
+        "image": "steampod-4-0.webp"
+      }
+    ]
+  },
+  {
+    "line": "SteamPod",
+    "category": "aparelhos-acessorios",
+    "name": "SteamPod 3.0",
+    "description": "Placa profissional com tecnologia a vapor.",
+    "variants": [
+      {
+        "priceCents": 19500,
+        "image": "steampod-3-0.webp"
+      }
+    ]
+  },
+  {
+    "line": "AirLight Pro",
+    "category": "aparelhos-acessorios",
+    "name": "AirLight Pro",
+    "variants": [
+      {
+        "priceCents": 36500,
+        "image": "airlight-pro.webp"
+      }
+    ]
+  },
+  {
+    "line": "AirLight Pro",
+    "category": "aparelhos-acessorios",
+    "name": "Filtros AirLight Pro",
+    "description": "Inclui 2 kits com 2 unidades.",
+    "variants": [
+      {
+        "priceCents": 2775
+      }
+    ]
+  },
+  {
+    "category": "aparelhos-acessorios",
+    "name": "Water Saver",
+    "variants": [
+      {
+        "priceCents": 12900
+      }
+    ]
+  }
+]
